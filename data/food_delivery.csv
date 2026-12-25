@@ -1,0 +1,1561 @@
+Order ID,order_date,Order Time,Zone ,restaurant_type,Distance (km),items_count,Order Value,Weather,traffic,Vehicle Type,rider_experience_yrs,Rider Rating,prep_time_min,Delivery_Time_min
+ORD10250,2026-09-25,12:25,Central,Fast Food,3.3,1,178,Clear,Medium,Scooter,6.4,4.9,9,21
+ORD10466,2026-01-09,19:31,South,Chinese,2.8,2,366,Stormy,Jam,Electric Scooter ,4.8,4.9,19,54 min
+ORD10347,2026-06-18,20:53,  West,South Indian,2.4,4,439,Cloudy,Jam,Bike,5.5,3.8,11,30 min
+ORD10044,18/05/2026,17:46,Central,Biryani,4.9,2,308.00,Clear,Medium,Scooter,7.4,4.7,28,37
+ORD10514,2026-07-09,21:59,North,North Indian,4.9,3,546,Rainy,High,Scooter ,0.4,4.1,26,62
+ORD11472,2026-03-29,14:30,South,Fast Food,1.1,4,1022,Stormy,medium,Bicycle,0.3,4.1,14,35
+ORD10716,2026-08-08,20:19,East,FAST FOOD,2800 m,3,328,Clear,Low,Bike,0.7,4.4,16,26
+ORD11292,2026-07-16,17:36,  South,South Indian,7.9,2,409,,Low,Bicycle,1.1,4.5,22,52
+ORD10721,2026-03-18,11:02,West ,Fast Food,6.7,2,516,Foggy,Low,Bike,3.8,?,12,38
+ORD11154,2026-06-23,20:52,North,CHINESE,4.9,4,839,Stormy,Medium,Bicycle,5.6,5.0,20,51
+ORD11094,2026-02-21,20:33,South,Fast Food,3.2,5,1106,Clear,  Medium,Bike,,4.2,17,30
+ORD11188,02/01/2026,20:01,South,North Indian,4.8,2,432,Cloudy,High,Scooter,3.5,4.6,27,47 min
+ORD10452,2026-06-23,14:12,West,Biryani,2.8,3,₹740,Cloudy,Medium,bike,7.0,4.3,28,42
+ORD11348,2026-07-27,19:09,North,Cafe,4.3,3,716,Clear,Medium,Bike,6.5,4.9,17,31
+ORD10286,2026-02-18,19:21,South,Chinese,2.4,4,710,Rainy,High,Scooter,1.1,4.1,NA,51
+ORD11430,2026-06-07,20:37,North,Biryani,1.8,3,658,Cloudy,Low,Electric Scooter,6.0,4.6,25,28
+ORD10168,17 Jan 2026,18:21,South,South Indian,8.5,2,145,Clear,High,Scooter,?,4.7,15,47
+ORD10147,2026-02-04,20:16,Central,South Indian ,3.1,1,₹209,N/A,High,Bike,5.4,4.7,13,28
+ORD10596,2026-07-02,20:35,West,Biryani,8.6,3,550,Cloudy,HIGH,Bike,5.1,4.6,25,57
+ORD10446,2026-09-01,21:55,Central,Biryani,4.2,4,627,Clear,Jam,Bike,4.0,4.3,27,49
+ORD10572,2026-06-19,21:45,South,Fast Food,4.2,1,212,Clear,High,Motorbike,3.6,4.2,14,34
+ORD10587,2026-06-28,16:22,Central,Cafe,2.6,2,252,Clear,Medium,Bike,1.3,4.6,11,28
+ORD10773,2026-08-01,11:48,South,Chinese,3.2,2,298,Clear,null,Electric Scooter,7.2,3.7,20,34
+ORD10211,10 Mar 2026,19:28,South,Fast Food,8.0,4,₹817,Rainy,High,Electric Scooter,4.9,4.5,22,68
+ORD10757,2026-01-23,12:46,East,South Indian,7.3,4,768,Clear,,Scooter,1.5,?,,54
+ORD10112,28/07/2026,21:59,North,Biryani,6.9,2,Rs. 482,Foggy,Medium,Scooter,2.4,4.5,22,49
+ORD10651,13 Jan 2026,20:29,  South,Fast Food,5.3,2,240.00,Rainy,Jam,Scooter,4.9,,14,44
+ORD10766,21/09/2026,12:57,North,North Indian,2.6,3,339,Cloudy,High,Bike,6.1,4.4,26,42
+ORD10670,08/02/2026,18:32,south,North Indian,4.3,3,517,  Clear,Low,Bike,4.7,4.7,25,35
+ORD10758,2026-06-09,19:38,  North,Cafe,5.6,1,211,Clear,High,Scooter,0.1,4.6,14,42
+ORD11038,2026-02-21,11:30,west,South Indian,3.9,1,300,Clear,Low,Scooter,3.7,4.7,19,28
+ORD11444,2026-04-28,13:02,East,North Indian,6.9,3,442,NA,Low,Motorbike,3.7,4.5,27,48
+ORD10464,2026-07-13,13:31,North,Biryani,2.3,3,609,Rainy,Medium,Electric Scooter,0.6,4.5,27,41
+ORD10205,2026-04-21,21:01,South,Fast Food,4.3,6,1599,Cloudy,Jam,Bike,,4.7,16,0
+ORD10312,30/07/2026,11:44,East,North Indian,7.8,5,902,Rainy,Low,Bike,0.4,3.6,28,60
+ORD10102,29 Jun 2026,22:56,North,North Indian,3.5,1,153,CLOUDY,HIGH,Scooter,5.0,,21,46
+ORD10747,2026-02-28,11:55,North,Cafe,2.8,1,134,Rainy,Low,Bike,6.5,4.5,11,25
+ORD10508,2026-09-25,17:35,north,Chinese,2.0,2,250,Clear,Medium,Bike,4.0,4.6,23,31
+ORD11286,22 Jul 2026,20:50,South,South Indian,5.2 km,4,745,Clear,High,Scooter,4.3,4.6,18,48
+ORD10260,02/04/2026,12:12,Central,South Indian,-3.0,3,567.00,Clear,Jam,E-Scooter,2.6,5.0,20,47
+ORD11029,2026-06-11,21:59,Central,Cafe,3.5,3,544,Clear,High,Bike,0.3,4.6,15,31
+ORD10952,2026-04-23,16:03,East,Chinese,7.8,1,201,Clear,High,Scooter,3.9,4.6,17,47
+ORD10207,2026-02-01,12:27,Central,North Indian,8.9 km,3,752,Clear,Medium,Scooter,0.5,3.9,27,57
+ORD10096,2026-07-10,21:18,North,fast food,5300 m,3,437,Cloudy,High,Scooter,0.3,,16,37
+ORD11229,2026-08-23,16:29,West,Cafe,5.9,3,428,Foggy,Medium,Electric Scooter,6.4,9.9,15,35
+ORD10413,2026-04-03,20:31,South,Cafe,6.2,3,486,CLEAR,Jam,Bike,3.8,,14,45
+ORD10261,2026-01-17,13:44,Central,South Indian,250,1,288,Foggy,High,Bike,0.3,3.8,20,39
+ORD10594,10/03/2026,18:38,South ,Cafe,2.7,2,525,Cloudy,Low,Bike,1.4,4.4,9,27
+ORD11248,2026-01-10,12:53,West,North Indian,4.6,2,387,Clear,High,Motorbike,6.8,4.8,17,40
+ORD10501,19/01/2026,12:16,South,  South Indian,7.4,5,589,RAINY,High,bike,2.4,4.3,18,54
+ORD11055,24/03/2026,16:06,Central,Chinese,null,3,548,Clear,Low,SCOOTER,2.0,4.1,17,26
+ORD10038,23 Jul 2026,19:23,South,Fast Food,6.7,1,149,Rainy,Jam,Scooter,6.7,4.9,11,57
+ORD10929,2026-05-05,15:32,Central,Biryani,3.0,3,524,Cloudy,Low,Scooter,6.4,,27,44
+ORD11170,2026-09-06,21:48,North,North Indian,3.6,5,800,Clear,Jam,Bike,2.7,4.5,27,44
+ORD11089,26/06/2026,13:28,north,Biryani,5.7,5,593,Clear,Jam,BIKE,2.3,4.4,29,58
+ORD10849,30/06/2026,12:21,South,Cafe,3.0,4,374,Cloudy,High,Bike,7.9,4.1,15,20
+ORD10072,2026-09-24,11:50,Central,South Indian,5.2,6,998,Cloudy,Low,Electric Scooter,2.9,4.9,23,40
+ORD10708,2026-02-14,17:22,NORTH,Cafe,8.0 km,1,203.00,Clear,Medium,Bicycle,1.4,3.8,5,45
+ORD10061,2026-04-22,20:31,West,Cafe,5.4,1,162,Rainy ,Jam,Bike,1.6,5.0,10,55
+ORD10611,21 Aug 2026,12:04,Central,Chinese,null,1,Rs. 138,Foggy,High,Bike,5.4,4.8,19,52
+ORD11228,2026-09-04,21:52,North,Fast Food,9.1,4,672,Foggy,Low,Scooter,2.2,4.9,18,42
+ORD11315,2026-02-11,11:03,West,Fast Food,4.4,2,332,Clear,Low,bike,1.5,4.0,15,28
+ORD10118,2026-04-28,13:46,South,Biryani,8000 m,2,393,Rainy,Medium,Scooter,6.1,4.4,27,63
+ORD10729,2026-04-27,20:39,Central,South Indian,2.5,2,Rs. 235,CLOUDY,High,ELECTRIC SCOOTER,4.8,4.5,24,40
+ORD10923,2026-08-14,12:37,West,Biryani,7.8 km,1,147,Stormy,Jam,Scooter ,4.9,4.9,22,74
+ORD10654,2026-07-15,22:09,Central,North Indian,9.8,1,Rs. 209,Stormy,High,Scooter,3.1,4.2,20,75
+ORD10657,2026-04-28,19:06,South,Biryani,3500 m,2,400,Foggy,Jam,Bike,,4.6,29,58
+ORD10705,24/03/2026,17:40,North,Cafe,3.9,2,570,Clear,Low,Bicycle,0.1,4.4,8,36
+ORD11222,2026-02-06,16:28,Central,Chinese,2.9,2,399,Clear,High,Bicycle,0.0,4.2,22,41
+ORD10287,2026-06-28,13:14,South,South Indian,7.4,2,477,Rainy,Medium ,Bicycle,3.2,4.1,14,53
+ORD11201,2026-04-23,21:58,East,Fast Food,12.0,1,149,Rainy,Medium,Bike,0.5,4.1,17,62
+ORD10342,2026-09-20,20:24,West,Biryani,7.9,3,760,Clear,Jam,bike,0.1,3.4,25,72
+ORD11347,2026-04-27,18:06,South,Cafe,2.9,3,599,Clear,High,Scooter,2.3,4.0,11,31
+ORD10907,2026-08-13,19:17,North,Chinese,5.8,1,108,Foggy,Traffic Jam,Bike,4.2,9.9,17,55
+ORD10276,2026-05-19,19:08,East,Chinese,5.1,3,427,Clear,Medium,Bike,,4.3,19,38
+ORD10719,2026-01-25,17:20,North,Cafe,7.0,1,237,Clear,MEDIUM,Bike,7.6,4.3,12,35
+ORD11466,2026-06-07,20:41,East,Fast Food,2100 m,6,"1,015.00",Clear,High,BIKE,0.2,4.3,21,37
+ORD11450,2026-05-29,18:12,Central,Chineese,5.8,2,440,Clear,High,Electric Scooter,5.9,4.7,N/A,39
+ORD10180,17/02/2026,15:46,South,Fast Food,4.0,2,483,Clear,Medium,Bike,7.8,4.2,16,27
+ORD11096,06/03/2026,19:53,West,Fast Food,4.7,2,398,Rainy,Medium,Bike,1.3,4.9,10,32
+ORD10141,2026-02-03,19:15,West,Biryani,3.3 km,3,417,Clear ,High,Scooter ,2.3,3.8,26,45
+ORD11278,2026-03-11,18:10,Central,Biryani,,5,543,Clear,Medium,Scooter,3.5,4.0,33,54
+ORD11449,2026-05-17,20:54,Central,Cafe,6.6,2,410,Clear,Medium,Bike,3.0,4.6,10,30
+ORD11124,2026-05-22,19:40,East,Biryani,7.2,1,234,Cloudy,Medium,Scooter,6.2,4.6,23,51
+ORD10653,29/07/2026,19:50,Central,South Indian,1.3 km,5,Rs. 922,Clear,Medium,Bike,6.0,4.8,30,37
+ORD10621,2026-02-25,12:49,Central,North Indian,4.8,2,444,cloudy,Medium,Bike ,5.3,4.4,22,43
+ORD10841,11 Jul 2026,19:37,Central,Cafe,6.0,2,333,Stormy ,Medium,Scooter,0.1,4.8,13,46 min
+ORD11107,2026-02-07,18:08,South,Cafe,9.1,3,527,Rainy,Low,Bike,4.9,NA,15,49
+ORD10667,26 Apr 2026,17:31,West,CAFE,0.9,1,99,Cloudy,Medium,Bike,2.0,4.0,12,18
+ORD10669,2026-07-25,17:35,Central,Cafe,3.1 km,4,757,Clear,Medium,Electric Scooter,5.6,4.1,12,23
+ORD10064,03/01/2026,21:28,South,Chinese,1.0,2,340.00,Rainy,Jam,electric scooter,7.9,4.0,16,26
+ORD10709,2026-01-06,12:02,South,Biryani,11.3 km,4,755,Rainy,Medium,  Bike,2.5,3.8,24,69
+ORD11488,2026-01-12,20:24,East,chinese,5.1,6,958,Clear,Jam,Scooter,0.7,3.9,25,60
+ORD10059,2026-02-20,15:33,West,Cafe,8.6 km,4,496,Clear,Med,Bike,,4.5,14,39
+ORD10173,2026-04-22,20:26,South ,Biryani,6.4,3,420,Cloudy,Low,Bike,4.7,4.6,26,47
+ORD11260,2026-05-17,17:52,West,South Indian,1.0,3,917,Clear,Medium,Scooter,1.6,4.3,22,27
+ORD10955,19/09/2026,19:24,West ,South Indian,4.6,99,Rs. 134,Rainy,Medium,Scooter,1.9,,14,40
+ORD11428,2026-09-20,20:40,South,North Indian,8.0,4,693,Foggy,Medium,Electric Scooter,0.9,4.9,25,64
+ORD11317,2026-02-16,14:33,South ,Fast Food,1.4,4,863,Rainy,Low,Scooter,3.2,4.9,15,23
+ORD10475,10/05/2026,19:07,East,Chinese,8.0,6,₹1461,Clear,High,Bike,4.3,3.9,27,64
+ORD11329,2026-05-31,11:10,Central,North Indian,5.9,1,134.00,Rainy,Med,NA,5.0,4.8,22,42 min
+ORD11037,2026-09-24,19:39,West,Fast Food ,6.7,1,135,Stormy,Medium,Bike,2.0,4.3,8,999
+ORD10700,2026-04-06,20:13,  South,Cafe,3.2,5,1178,Cloudy,Low,Electric Scooter,4.4,4.2,17,26
+ORD10978,2026-05-14,13:50,North,Cafe,0.9,2,430,Clear,High,Bike,5.3,4.5,12,24
+ORD11385,2026-08-29,20:45,South,Chinese,2.8,4,725,Clear,Medium,Motorbike,3.2,4.6,21,32
+ORD11474,2026-05-17,21:21,South,South Indian,11.0,2,316,rainy,Jam,Scooter,7.1,4.0,18,81
+ORD11393,2026-09-17,12:24,North,South Indian,2.0,2,346.00,Foggy,High,Bike,6.2,4.5,14,29
+ORD10937,2026-09-04,12:12,South,Cafe,1.7,1,126,Stormy,Med,Bike,7.4,4.7,6,24
+ORD11328,2026-08-08,21:40,East,South Indian,6.6,3,462,Clear,Medium,Bike,0.1,4.7,13,34
+ORD10285,08 Aug 2026,12:27,South,Cafe,1.5 km,2,427,rainy,Jam,Scooter,5.3,4.8,14,31
+ORD10117,27/02/2026,20:54,West,North Indian,3.6 km,1,Rs. 149,  Clear,Medium,E-Scooter,3.2,4.1,24,39
+ORD10433,2026-01-12,19:22,West,Fast Food,4.0,5,998,Rainy,High,Bike,6.9,4.4,16,38
+ORD10028,2026-01-02,21:43,East,Fast Food,13.7 km,1,252,Cloudy,Low,Bike,6.6,4.0,7,38
+ORD10128,2026-06-16,19:40,West,FastFood,2.1,1,217,Clear,High,BIKE,6.6,4.2,12,18
+ORD10010,02/07/2026,18:06,  West,North Indian,2.3,2,₹417,Clear,Jam,Bike,6.3,4.7,29,52
+ORD10847,2026-04-21,19:06,Central,north indian,5.1,4,₹980,Foggy,Medium,Bike,1.9,4.1,28,53
+ORD10314,2026-03-19,14:01,Central,BIRYANI,5.9,3,379,Rainny,Low,Bike,2.4,4.5,26,50
+ORD11299,10/04/2026,19:36,Central,Fast Food,2.8,2,507,Clouds,Low,bike,5.4,4.8,16,28
+ORD11035,2026-08-22,22:31,South,Cafe,17.0 km,4,₹770,Rainy,Medium,Bike,0.4,,11,72
+ORD11341,2026-04-07,11:55,Central,  Cafe,2.8,1,139,Clear,Low,Bike,6.2,4.1,6,13
+ORD10644,2026-07-22,14:01,West,South Indian,9.3,1,174,Clear,Low,Scooter,4.2,4.1,14,38
+ORD11227,2026-02-21,11:34,Central,North Indian,5.9,1,180,CLEAR,Medium,Scooter,,4.9,23,54
+ORD11484,2026-06-06,12:17,East,Biryani,3.4,2,₹577,  Rainy,null,Scooter,3.9,4.5,28,44
+ORD11103,30 Jun 2026,18:47,West,Fast Food,2.9,3,489,Clear,Medium,Scooter,5.3,4.3,10,19
+ORD10142,2026-03-27,17:50,central,Biryani,3.6,5,755,Clear,  Low,Scooter,0.4,4.5,30,42
+ORD11499,2026-03-03,20:01,West,Fast Food,3.5,4,474,clear,High,Electric Scooter,5.5,?,14,24
+ORD10782,2026-06-29,15:26,West,North Indian,4.4,4,651,Clear,Medium,Bike,2.1,4.2,25,41
+ORD11090,2026-03-15,21:33,East,North Indian,2.5,1,233,Rainy,Traffic Jam,SCOOTER,1.9,4.4,24,44
+ORD10397,20/03/2026,21:53,East,Chinese,3.3,3,420,Rainy,Low,scooter,2.3,4.2,21,45
+ORD11295,08/04/2026,20:44,North,Chinese,3.4,2,Rs. 380,Clear,High,Bike,0.3,4.7,21,36
+ORD11468,2026-06-16,13:59,Central,Fast Food,3.1,1,185,Rainy,High,Bicycle,0.3,5.0,15,46
+ORD10359,2026-09-22,14:37,South,north indian,4.2 km,2,285,Cloudy,Jam,Bike,3.9,4.4,17,45
+ORD10983,2026-04-05,12:41,East,Biryani,4.1,2,387,Rainy,High,Bike,3.1,4.2,21,43
+ORD10018,2026-03-09,13:47,South,Chinese,2.0,3,468,Clear,High,Scooter ,6.9,3.9,27,33
+ORD10836,11/07/2026,20:11,East,Biryani,11.0 km,6,1408,null,HIGH,Bike,0.4,4.1,34,94
+ORD10859,23/01/2026,21:48,North,Chinese ,2.7,4,741,Clear,High,Electric Scooter,1.2,4.5,25,42
+ORD10936,26 Aug 2026,19:40,South,North Indian,3.3,3,428,Clear,High,Bike,4.4,4.2,23,31
+ORD10519,07 Jun 2026,20:10,North,Biryani,1.6,1,220,Clear,Jam,Scooter,2.8,4.7,26,36
+ORD11039,2026-05-08,12:43,Central,Chinese,9.0,2,414,Clear,High,Scooter,7.0,4.5,24,63
+ORD10119,29/01/2026,17:43,North,Biryani,3.8,4,285,Clear ,Low,null,4.0,4.8,29,38
+ORD11493,2026-01-31,17:57,South,Biryani,6.6,2,485,Clear,Medium,Bike,7.7,4.7,26,44
+ORD10325,2026-07-21,19:58,EAST,Cafe,4.2,3,547,Clear,High,Scooter,1.6,4.3,19,37
+ORD10814,16 Mar 2026,15:32,West,Chinese,3.0,3,559,Clear,Medium,Bike,6.9,4.6,19,22
+ORD11153,21/05/2026,13:20,West,North Indian,4.0,2,349,Stormy,Medium,Bike,1.5,4.8,27,-15
+ORD11376,2026-09-06,12:32,East,Chinese,4.7,5,598,Rainy,Low,Scooter,1.4,4.2,23,46
+ORD10526,11/04/2026,13:50,North,Biryani,11.1,1,137,Clear,High,Scooter,1.5,3.9,26,77
+ORD10739,2026-09-13,14:25,East,South Indian,-3.0,3,465,Rainy,NA,Bike,2.2,5.0,18,33 min
+ORD10957,2026-08-21,18:50,east,North Indian,3.9,3,₹810,Cloudy,Medium,Scooter,NA,4.7,25,48
+ORD10455,2026-03-28,21:12,West,Cafe,2.2,3,496,Clear,Low,  Bike,3.2,4.8,13,20
+ORD10201,2026-02-04,17:13,East,South Indian,7.3,3,517,Clear,Medium,Bike,6.3,4.6,16,44
+ORD11414,2026-09-19,14:42,Central,north indian,4.9,2,Rs. 372,Clear,High,  Scooter,4.6,4.5,25,49
+ORD10253,05/01/2026,20:28,South,North Indian,4.5,2,274,Clear,high,Electric Scooter,2.1,4.8,27,47
+ORD10024,2026-07-26,13:37,North,Cafe,1.9,4,732,Clouds,Medium,Scooter,0.7,3.8,15,24
+ORD10349,2026-08-18,17:12,South,Cafe,2.9,3,487.00,Clear,Medium,Bike,2.9,5.0,13,27
+ORD10493,14/08/2026,19:53,West,Biryani,8.1,3,747,Clear,High,Bike,7.3,3.9,26,62
+ORD10641,2026-05-30,18:54,Central,South Indian,6300 m,1,127,null,Low,  Bike,2.1,4.3,11,33
+ORD11017,2026-06-25,19:54,Central,South Indian,2.7,1,129,Clear,High,electric scooter,3.9,4.0,18,27
+ORD10737,24/07/2026,12:01,West,Chinese,3.2,2,170,clear,High ,Motorbike,,0,19,40
+ORD10375,2026-05-27,19:51,Central,Cafe,3.2 km,2,343,Clear,High,Scooter,,4.2,12,27
+ORD10371,2026-07-16,12:11,West,South Indian,6.7,2,418,Clear,High,Scooter,4.1,4.2,22,53
+ORD10352,2026-06-06,19:01,  East,Chinese,3.5,4,402,Clear,High,Bike,6.5,4.2,21,31
+ORD10684,2026-01-16,20:27,Central,Cafe ,3.3,4,543,Clear,Low,Electric Scooter,3.2,4.7,16,26
+ORD10894,02 May 2026,13:31,Central,North Indian,8.6,3,647,Clear,Medium,Scooter,0.1,,23,49
+ORD11436,2026-09-21,15:47,South,Cafe,4.4,1,217,Clear,Low,Electric Scooter,8.0,4.5,9,24
+ORD10743,2026-07-31,14:52,South,CAFE,5.3,2,432,Clear,Medium,Scooter,6.0,3.9,14,32 min
+ORD11272,08/09/2026,20:55,West,chinese,999,2,240,Rainny,Low,Bike,5.4,4.6,20,39 min
+ORD10693,2026-03-27,13:48,West,Chinese,3.3,2,343,,High ,Bike,7.2,NA,16,34
+ORD11313,05 Mar 2026,20:18,east,South Indian,9.0,1,232.00,Cloudy,High,  Bike,6.5,4.1,16,61
+ORD10678,25/05/2026,19:03,Central,Chinese,2.9,4,651.00,Cloudy,Medium,Scooter,3.3,4.0,23,35
+ORD11146,15/09/2026,20:59,East,South Indian,2.1,2,201,Clear,,Scooter,2.5,5.0,13,21
+ORD10014,2026-01-06,19:46,East,South Indian,NA,2,₹249,Clear,Medium,Electric Scooter,1.2,4.3,22,40
+ORD10109,2026-03-06,20:46,North,Cafe,999,2,479,Clear,High,Bike ,1.9,4.4,18,31
+ORD10326,2026-02-28,14:10,North,South Indian,1.6,6,"1,144.00",Cloudy,Low ,Electric Scooter,1.7,4.7,21,36
+ORD11496,21/04/2026,17:58,Central,Biryani,3.2,4,605,,Medium,Scooter,0.1,4.5,31,49
+ORD11368,2026-08-14,19:38,South,South Indian ,2.7,4,658,Rainy,High,Scooter,4.2,4.3,15,36
+ORD10285,08 Aug 2026,12:27,South,Cafe,1.5 km,2,427,rainy,Jam,Scooter,5.3,4.8,14,31
+ORD10035,2026-01-26,18:34,East,Cafe,3.6,2,Rs. 329,Cloudy,Medium,Scooter,2.9,4.5,17,33
+ORD11083,21/05/2026,20:23,West,Chinese,3.7,4,248,Rainy,High,Scooter,5.9,4.6,19,38
+ORD10099,2026-07-14,21:32,Central,Chinese,3.6,1,102,clear,Medium ,Bike,7.7,4.9,22,36
+ORD10877,2026-03-09,20:35,East,Cafe,1.7,4,819,Clear,High,Bike,3.0,4.5,19,25
+ORD10408,2026-03-02,17:08,east,  North Indian,3.1,5,99,Clear,Medium,Scooter,2.8,3.4,30,45 min
+ORD11253,2026-08-07,19:30,SOUTH,Cafe,13.5,2,511,Rainy,Low,Scooter,2.4,4.4,8,41
+ORD11086,2026-03-14,13:27,North,Fast Food,2.5 km,3,Rs. 659,Clear,Low,Bike,NA,NA,19,34
+ORD11481,27/06/2026,18:26,Central,South Indian,8.2,5,966,Foggy,Medium,Scooter,1.3,5.0,25,58
+ORD10735,2026-09-02,20:49,North,North Indian,,1,200,Cloudy ,Jam,Scooter,4.5,4.5,25,53
+ORD10857,2026-09-23,19:38,North,Fast Food,3.1,2,402,Rainy,Medium,Scooter,2.5,4.4,8,29
+ORD11384,2026-04-30,11:13,Central,Biryani,2.6,1,155,Clear,Medium,BIKE,4.7,4.1,,49
+ORD10341,2026-04-15,16:56,North,Fast Food,7.8,3,473,N/A,Low,Scooter,5.6,4.5,14,38
+ORD10187,2026-07-08,16:31,south,South Indian,null,1,223,Rainy,Medium,Electric Scooter,2.3,4.4,20,57
+ORD10977,2026-01-08,19:33,East,Fast Food,6.0,3,714,Clear,High,Scooter,null,4.3,16,42
+ORD11232,2026-01-08,12:26,South,Cafe,2.6,3,554,Clear,LOW,Electric Scooter,7.4,?,,27
+ORD10025,2026-02-15,19:48,East,Cafe,2.7,2,250,Clear,High,Bike,4.5,4.6,5,19 min
+ORD10111,17 May 2026,17:47,West,Fast Food,3.8,2,Rs. 409,Cloudy,Medium,Electric Scooter,0.9,4.1,16,28
+ORD10016,22/08/2026,19:48,  North,Cafe,4.3,5,791,  Clear,High,Scooter,7.6,4.3,14,31
+ORD10649,2026-02-28,14:06,South,South Indian,4.1,2,281,Clear,low,Bike,3.3,4.8,21,37
+ORD11218,25/05/2026,18:12,West,North Indian,1.7,2,Rs. 340,Clear,Low,Bike,5.7,4.4,25,34
+ORD10870,09 Feb 2026,21:46,West,South Indian,7.3,2,362,Cloudy,,Bicycle,0.3,4.0,17,66
+ORD10263,2026-08-09,20:26,West,Biryani,4.1,4,553,Rainy,High,?,7.5,4.2,29,53
+ORD10148,17/05/2026,14:21,South,CAFE,2.6,4,838,Clear,High,bike,0.3,4.0,19,46
+ORD11121,2026-01-02,12:25,East,Biryani,9200 m,1,99.00,Foggy,  Medium,Bike,6.4,4.3,NA,65
+ORD10451,06/02/2026,18:38,East,Fast Food,1.3,2,Rs. 452,Cloudy ,medium,Electric Scooter,0.4,4.8,16,26
+ORD10242,2026-08-25,12:30,WEST,Chinese,4.4,1,201,Clear,High,Scooter,0.5,5.0,20,36
+ORD10867,2026-04-07,18:33,East,CAFE,5.2,1,180,Rainy,?,Bike,7.2,4.8,11,27
+ORD10405,2026-06-22,13:06,East,Cafe,9.5,1,187,Clear,Low,Electric Scooter,6.4,4.4,11,37
+ORD10778,2026-07-30,18:42,East,North Indian,1.5,2,339,Cloudy,High,SCOOTER,0.3,,20,28
+ORD10186,2026-04-05,21:52,South,North Indian,8000 m,2,399,Clear ,Medium,Bike,0.7,4.9,24,52
+ORD10279,2026-03-05,11:30,West,South Indian,4.5,3,909,Clear,Low ,Bike,1.5,3.9,18,34
+ORD10749,2026-03-02,16:46,East,Chinese,1.6,3,Rs. 754,Stormy,Low,SCOOTER,0.5,4.2,26,48
+ORD10846,02 Sep 2026,12:26,East,biryani,3.6 km,4,728,Rainy,Medium,Motorbike,1.4,4.4,25,48
+ORD10264,02 Jul 2026,16:51,West,Cafe,4.9 km,2,509,Rainy,High,Electric Scooter,4.6,4.9,11,44
+ORD10100,27 May 2026,22:49,West,Biryani,1300 m,4,820,Cloudy,  High,Bicycle,5.6,3.4,28,40
+ORD10005,2026-01-11,12:08,East,Cafe,7300 m,4,749,Cloudy,  High,Bike,0.2,4.2,18,52
+ORD10603,2026-09-06,20:01,West,Fast Food,7.9,2,388,Clear,Jam,,2.3,4.2,13,53
+ORD10047,2026-08-22,12:11,West,SOUTH INDIAN,1.4,6,1126,Clear,Medium,Scooter,8.0,4.0,18,25
+ORD10490,2026-08-13,22:48,West,South Indian,1.6,3,739.00,,High,Bike,5.2,4.3,21,37
+ORD10295,29/06/2026,13:31,East,Biryani,4.1,2,340,Clear,High,Bike,7.7,4.1,18,34
+ORD10194,2026-02-23,14:33,East,North Indian,5.7,3,751,  Cloudy,Low ,Electric Scooter,1.4,4.3,28,44
+ORD10547,11 Apr 2026,16:46,  South,NORTH INDIAN,3.2,3,₹772,Rainy,Medium,Bike,6.9,4.5,,55
+ORD10485,05/03/2026,22:38,Central,Biryani,5.8,3,809.00,Cloudy,,Bike,3.3,4.6,33,52
+ORD10699,2026-09-11,11:25,South,Cafe,3.0,3,387,Clear,High,Electric Scooter,1.4,5.0,19,37
+ORD11345,30/07/2026,12:40,North,Cafe,10.1,1,113,Cloudy,Medium,Bike,1.8,4.9,7,39
+ORD10190,02/02/2026,20:28,West,cafe,2.7,4,758.00,Cloudy,Medium,Scooter,1.9,4.1,15,30
+ORD11314,2026-04-17,19:24,North,Chinese,3.9,1,204,Clear,Med,Scooter,1.8,NA,18,36
+ORD10027,2026-08-03,14:21,South,Fast Food,5.3,2,348,Rainy,Medium,Electric Scooter,6.2,4.7,13,42
+ORD11247,19/01/2026,20:57,Central,Chinese,2.9 km,5,1281,Clear,Medium,Bicycle,7.0,5.0,25,38
+ORD11047,29/06/2026,17:38,East,Fast Food,7.8,1,202,Clear,Low,Scooter,5.9,4.4,12,29 min
+ORD11027,2026-08-18,21:55,North,Biryani,5.1,3,663,,Low,Bike,5.0,4.9,?,40
+ORD10417,2026-04-07,11:29,South,North Indian,5.4,1,231,Cloudy,Medium,  Electric Scooter,0.2,4.5,12,43
+ORD11163,2026-04-24,19:10,North,South Indian,2.8,2,311,Foggy,Medium,Electric Scooter,1.6,4.3,18,42
+ORD10542,15 Jul 2026,14:54,West ,Cafe,2.8,1,173,Clear,Medium,SCOOTER,1.8,4.6,10,26 min
+ORD10838,2026-08-30,19:55,west,FastFood,4800 m,3,Rs. 600,clear,high,Scooter ,4.1,4.6,,34
+ORD10902,2026-07-18,21:42,Central,North Indian,,4,687,Rainny,Medium,Bike,2.7,4.6,26,39
+ORD11383,2026-04-20,20:42,East,Chinese,5.6,3,499,Cloudy,Medium ,Scooter,0.5,4.2,24,52
+ORD10863,2026-03-16,19:06,South,Fast Food,1.3,2,328,Clear,Medium,Scooter,6.1,4.1,13,20
+ORD11123,2026-04-07,21:13,Central,Fast Food ,3.0,3,583,Stormy,High,Scooter,0.3,4.5,null,45
+ORD10958,2026-01-02,20:27,North,Biryani,4.0,1,246,Clear,Med,bike,6.4,3.8,28,38
+ORD10345,2026-09-05,16:38,  East,North Indian,10.8,2,436.00,CLEAR,Medium,Bike,2.9,4.5,28,68
+ORD10114,2026-04-03,13:57,North,South Indian,1.3,4,781,CLEAR,Jam,Bike,NA,4.8,13,26
+ORD10229,2026-01-10,19:45,North,Fast Food,5.0,1,₹173,  Cloudy,High,Motorbike,4.1,3.9,10,34
+ORD10772,2026-09-20,12:14,West,Cafe,3.6 km,5,₹1020,Cloudy,High,Scooter,7.5,4.0,19,27
+ORD10052,2026-06-21,12:23,Central,Cafe,2.3,2,Rs. 418,Clear,Medium,Electric Scooter,0.0,4.3,9,16
+ORD11048,2026-04-04,21:00,East,NORTH INDIAN,11.0,1,118,RAINY,Jam,Scooter,2.8,4.6,19,85
+ORD10861,2026-01-05,13:37,West,Cafe,8.0,2,₹457,Clear,High,Bike,6.7,4.3,11,47
+ORD10582,2026-09-26,15:22,West,South Indian,4700 m,2,463,Cloudy,Medium,Bike,0.5,4.9,13,35
+ORD10379,2026-02-04,13:39,East,Biryani,4.4,3,497.00,FOGGY,High,Bike,2.9,4.2,27,50
+ORD10327,2026-04-27,19:18,West,South Indian,6.1,1,237,clear,High,Bike,7.5,4.3,15,34
+ORD10799,02 Aug 2026,16:55,North,North Indian,9400 m,1,215,Cloudy,  High,Scooter,7.0,4.0,22,61
+ORD10370,2026-08-24,12:05,East,South Indian,7.6,1,143,Clear,Jam,NA,3.2,4.3,15,57
+ORD11129,2026-02-25,21:25,South,Cafe,3.2,1,178,Cloudy,High,Bicycle,2.8,4.7,10,37
+ORD11379,2026-07-31,19:52,CENTRAL,chinese,3.9,2,280,Clear,Medium,Bicycle,4.0,4.3,16,39
+ORD11117,02 Apr 2026,14:59,West,South Indian,2.5,5,Rs. 742,Clear,Medium,Scooter,0.4,4.1,22,37
+ORD10411,2026-08-29,19:24,West,Cafe ,5.2,3,610,Rainy,Low,SCOOTER,4.1,4.3,12,28
+ORD10384,2026-05-04,14:08,Central,South Indian,9.3,1,207,Cloudy,N/A,Scooter,7.4,4.8,20,75
+ORD10673,2026-06-12,21:23,North ,Biryani,2.2,1,122,Clear ,Jam,Bike,5.5,4.5,25,35
+ORD11077,2026-07-02,18:40,East,Chinese,3.7,4,729,Rainy,Med,Electric Scooter,2.1,4.4,20,45
+ORD11461,2026-02-16,19:59,South,Chinese,5.2,4,750,Cloudy,Low,Bike,3.0,4.1,22,39
+ORD10165,2026-03-31,13:12,North,Chinese,0.9,2,459,Clear,High,Scooter,6.9,5.0,22,21
+ORD10949,2026-03-29,12:36,South,North Indian,5.3,3,477,Clear ,Medium,E-Scooter,NA,3.7,24,45
+ORD10569,2026-06-06,21:15,North,South Indian,12.3,2,₹409,Stormy,High,Scooter,2.9,4.5,17,80
+ORD10208,2026-05-09,19:21,East,Chineese,5.7,5,1028,Clear,Medium,Bike,2.0,4.4,17,34
+ORD10288,2026-07-23,18:09,South,Fast Food,4.9,3,449,Clear,Medium,Scooter,3.4,4.7,16,33
+ORD10790,2026-07-26,19:11,  South,North Indian,6.4,3,549,Rainy,High,Scooter,0.6,,26,66
+ORD10329,2026-09-22,13:13,North,Fast Food,5.3,2,260,Foggy,Medium,Bike,3.7,4.1,15,40
+ORD11327,2026-09-06,19:05,South,South Indian,5.0,2,330,CLEAR,?,Motorbike,3.4,4.2,19,42
+ORD10021,2026-06-23,16:34,South,Fast Food,2.0,1,201.00,Clear,High,Electric Scooter,7.8,4.2,13,23
+ORD10612,2026-06-17,16:54,  Central,BIRYANI,4.1,1,185,Clear,Medium,Bike,3.1,4.2,24,42
+ORD11194,2026-04-28,19:57,East,Fast Food,3.7,2,Rs. 517,Clear,Low,Scooter,2.3,4.3,14,24
+ORD10791,2026-08-30,18:34,West,South Indian,2300 m,3,577,,  Medium,Electric Scooter,0.5,4.5,17,29
+ORD10692,2026-01-16,13:31,Central,Chinese,3.0 km,2,211,Rainy,High,Scooter,,NA,18,39
+ORD10393,2026-01-15,19:58,West,Cafe,7.3,1,₹222,Clear,High,Electric Scooter,2.4,4.2,9,42
+ORD11490,2026-03-30,11:36,East,South Indian,11.9,3,387,Foggy,Med,bike,4.6,3.9,20,63
+ORD11269,2026-09-09,12:31,North,Fast Food,14.2,4,980,Cloudy,Medium,Electric Scooter,7.7,4.4,13,59
+ORD10355,2026-02-24,18:14,North,North Indian,2.0,2,Rs. 351,Cloudy,Medium,Bike,7.4,3.7,24,34
+ORD11277,2026-03-06,11:59,East,FAST FOOD,6.2,2,404,Rainy,Medium,  Bike,6.9,4.3,18,49
+ORD10453,17 Apr 2026,12:12,East,Chinese,6.9 km,3,518,Rainy,Medium,scooter,6.5,4.2,24,53
+ORD11267,2026-02-08,13:43,North,Biryani ,,2,Rs. 336,Cloudy,Medium,Bike,7.4,4.7,21,37
+ORD10566,2026-04-16,15:26,North,Biryani,3.2,4,646,Foggy,Jam,Scooter,6.9,4.6,26,54
+ORD11150,2026-05-30,20:23,Central,North Indian,1.9,1,Rs. 200,Clear,High,Bike,6.6,4.2,25,35
+ORD11064,2026-07-19,11:52,West,South Indian,3.2,4,915,Cloudy,Medium,Electric Scooter,0.7,4.2,19,39
+ORD10398,2026-02-10,20:26,Central,Chinese,2.7,2,337,Cloudy,Low,Scooter,5.9,4.5,17,28
+ORD10129,2026-05-26,19:29,West,BIRYANI,1.6,3,737,Clear,High,Motorbike,7.4,4.6,31,42
+ORD10309,19/06/2026,13:44,west,Chinese,5.1,4,557,Clear,High,BIKE,,45,26,48 min
+ORD10415,16 Aug 2026,18:34,East,Chinese ,4.3,1,188,Rainy,Medium,Bike,6.6,3.6,,46
+ORD10922,11 Jun 2026,12:06,West,Fast Food,1.0,2,421,Clear,High,Bike,,4.4,12,20
+ORD10903,01/06/2026,21:08,North,cafe,15.8 km,2,300,Rainy,High,Bike,5.8,4.8,12,83
+ORD11173,2026-01-22,14:54,South,  Fast Food,6.3,1,167,,N/A,Scooter,7.8,4.3,9,40
+ORD10368,2026-02-02,22:52,West,South Indian,8.4,3,549,clear,  Low,Bike,,4.4,18,44
+ORD10152,2026-02-02,20:46,west,  North Indian,2.5,6,1149,  Clear,High,Bike,6.2,4.2,33,42
+ORD11012,2026-02-02,21:33,West,Chinese,4.3,5,795,Clear,Jam,bike,,4.6,25,49
+ORD11022,08/09/2026,13:42,Central,Chinese,4.3,3,304,Rainy,High,Scooter,5.8,4.5,18,45
+ORD10622,2026-09-06,18:59,West,Fast Food,1.8,3,544,Cloudy,Low,Bike,6.4,3.7,12,14
+ORD10801,10/09/2026,14:13,North,Fast Food,6600 m,2,263,Cloudy,High,Bike,2.7,4.5,12,39
+ORD11426,2026-06-29,21:02,South,South Indian,5.0 km,4,823.00,Rainy,Medium,Scooter,2.6,5.0,16,43
+ORD10981,2026-01-28,20:27,North,South Indian,2.7,1,₹126,Rainy,Medium,Electric Scooter,2.9,4.6,17,35
+ORD10331,2026-09-11,21:20,West,North Indian,6.2,1,169,Cloudy,Medium,Bike,1.1,4.6,23,47
+ORD11239,22/06/2026,11:34,South,South Indian,5.4,2,205,Clear,High,Bike,7.5,,16,43
+ORD10448,2026-06-23,13:36,South,South Indian,12.4,3,497.00,Rainy,High,Bike,2.0,N/A,16,75
+ORD11492,2026-08-05,14:43,South,Biryani,3.5,3,537,Clear,High,Bicycle,4.3,4.9,31,56
+ORD10416,13 Jun 2026,13:38,East,Fast Food,5.6,2,462,Clear ,High,Bike,2.5,4.6,16,35
+ORD10636,11/09/2026,14:30,West,Biryani,2700 m,2,458,NA,Low,Bike,0.3,4.4,25,37
+ORD10805,2026-07-18,12:26,  South,Biryani,2.4,5,1016,Cloudy,Medium,Scooter ,1.5,4.6,30,40
+ORD10830,2026-05-29,14:35,East ,Fast Food,2.8,3,Rs. 415,Clear,High,Bike,7.7,3.8,11,20
+ORD11171,2026-05-13,17:18,Central,North Indian,8300 m,3,581,Stormy,HIGH,Bike,1.7,9.9,25,74
+ORD11470,2026-04-16,13:04,West,Cafe,,5,652,Rainy,Medium,Scooter,5.4,4.5,12,26
+ORD10502,08/08/2026,22:13,South,Fast Food,2.6,4,856,Clear,Medium,Scooter,6.0,4.6,14,26
+ORD10563,2026-07-28,13:13,North,chinese,2.7,3,565,Cloudy,Medium,Electric Scooter,3.3,4.6,21,32
+ORD10351,2026-06-19,13:13,East,Biryani,0.9,0,594,Clear,High,BIKE,1.9,4.4,30,N/A
+ORD10559,2026-05-03,14:01,West,Cafe,6800 m,2,Rs. 466,Rainy,Medium,Scooter,,3.6,11,41
+ORD10056,2026-01-31,13:36,East,South Indian,6.5,1,99,,Medium ,Scooter,5.7,5.0,20,41
+ORD11078,15/06/2026,19:40,South,Cafe,6.3,4,₹457,null,Jam,Bicycle,6.5,4.2,17,67
+ORD11212,2026-06-03,21:05,South,Fast Food,1.6,2,277,Cloudy,Medium,Scooter,,3.3,14,24
+ORD10752,2026-06-10,18:54,Central,South Indian,1.6,1,267,Cloudy,Low,Bike ,7.9,4.4,16,25
+ORD10427,2026-02-04,21:50,West,FastFood,11.8,1,217,Clear,Medium,Bike,8.0,4.4,11,48
+ORD10364,05/03/2026,13:02,  South,Biryani,1900 m,2,458,Clear,Jam,Electric Scooter,3.9,4.4,26,42
+ORD11054,15/04/2026,16:50,  South,Biryani,3.1,1,149,Rainy,Medium,Bike ,3.0,4.7,26,46
+ORD10171,26 May 2026,22:40,East,South Indian,5.6,1,230,Cloudy,Low,Electric Scooter,1.0,4.3,16,40
+ORD11382,2026-06-13,19:42,North,Cafe,4.0,3,745,FOGGY,Jam,Scooter,2.3,4.2,11,40
+ORD10666,2026-03-07,11:14,South,chinese,8.2,1,104,Cloudy,medium,Electric Scooter,6.3,4.1,20,45
+ORD11395,2026-02-15,13:36,South,Fast Food,4.6,5,Rs. 1318,  Clear,High,Scooter,2.5,4.4,12,42
+ORD11011,2026-09-20,18:09,South,Fast Food,1.9,5,825,Cloudy,High,Bike,7.1,4.4,21,38
+ORD10265,2026-03-01,19:15,Central,Cafe,6.9,1,195,Cloudy,Medium,Scooter,2.0,4.4,12,36
+ORD10713,2026-02-14,12:13,West,Chinese,4.5,4,₹674,Rainy,High,Bike,5.7,4.9,22,44
+ORD10298,2026-08-17,19:06,North,Cafe,4.3,1,151,Clear,High,Bike,3.6,4.7,9,26
+ORD10531,16 Jan 2026,13:47,Central,Fast Food ,3.2,-2,735,Foggy,High,Bike,4.0,4.5,16,37
+ORD10557,2026-07-04,18:50,Central,South Indian,3.9,1,276,Rainy,Medium,Scooter,0.3,N/A,12,35
+ORD11166,2026-04-15,17:49,North,Cafe,6.8,4,865,,Jam,Electric Scooter,5.0,,15,51
+ORD10876,2026-05-01,13:00,SOUTH,North Indian,1.7,4,733,Rainny,High,Scooter,2.6,4.1,26,48 min
+ORD11238,2026-01-13,18:06,West,South Indian,4.6,2,438,Clear ,High,Bike,4.7,4.2,23,44
+ORD11497,01 Feb 2026,18:13,West,North Indian,3.9,6,715,Clear,Medium,Bike,0.7,4.3,31,51
+ORD10465,2026-07-08,21:08,West,North Indian,3.6,1,133,CLEAR,High,Scooter,4.0,3.9,21,42
+ORD10792,2026-05-25,14:13,NORTH,South Indian,6.5,3,551,Cloudy,low,Motorbike,1.3,5.0,13,40
+ORD10431,2026-01-19,11:11,North,Chinese,1.0,4,219,Clear,Medium,Scooter,0.5,4.8,32,32
+ORD11341,2026-04-07,11:55,Central,  Cafe,2.8,1,139,Clear,Low,Bike,6.2,4.1,6,13
+ORD11307,2026-03-09,13:37,West,BIRYANI,6.8,1,176,Clear,High,Scooter,6.4,5.0,21,44
+ORD10214,2026-05-12,19:45,East,North Indian,6.5,1,213.00,Clear,null,Scooter,3.8,4.0,23,53
+ORD11099,02 Feb 2026,12:56,Central,Biryani,5.0,2,391,Cloudy,Jam,BIKE,4.1,,25,51 min
+ORD11190,2026-07-20,21:38,East,Fast Food,3.1,2,319,Clear ,High,Scooter,0.1,4.3,11,29
+ORD10063,27 Jul 2026,12:07,South,Cafe,2.2 km,4,735,Clear,Med,BIKE,,4.2,15,26
+ORD10926,2026-09-06,16:59,East,South Indian,2.9,2,460,Clear,Low,Electric Scooter,6.6,3.8,13,28
+ORD11157,2026-06-11,15:59,North,fast food,6.1 km,5,409.00,Clear,High,Bike,4.2,4.3,23,46
+ORD10944,2026-05-09,12:22,Central,Biryani,1.9,1,161,Clear,Low,Bike,6.8,4.7,26,40
+ORD10200,2026-05-21,19:16,South,South Indian,6.2,3,657,Foggy,Jam,Scooter,3.7,4.2,17,51
+ORD11264,2026-01-01,19:11,East,Cafe,3.8,2,301,Clear,Medium,Bike,7.4,4.2,19,30 min
+ORD10817,2026-09-04,11:50,South,South Indian,9.3,3,584,Clear,Low,Scooter,1.1,4.1,18,40
+ORD11421,2026-05-26,11:38,West,Fast Food,9.9,3,363,Stormy,Medium,Bicycle,1.3,4.6,19,78
+ORD10410,2026-08-08,20:52,West,Cafe,6.6,3,516,Clear,Jam,Scooter,4.2,4.5,14,49
+ORD11303,09 Apr 2026,12:47,North,Biryani,2.7,2,326.00,Clear,Jam,Electric Scooter,4.2,4.4,27,39
+ORD10217,2026-06-13,17:36,East,Chinese,4.8,2,484,Clear,Low,Electric Scooter,3.0,4.2,17,28
+ORD11147,2026-05-25,14:57,West,Chinese,4.3,2,251,Clear,Medium,Scooter,5.3,4.2,20,38
+ORD10254,2026-06-18,16:47,East,Cafe ,6.2,2,Rs. 508,Rainy,Low,Scooter,2.6,4.6,8,30
+ORD10153,04/04/2026,13:05,Central,South Indian,5.7,2,404,Clear,Jam,Bike,7.1,4.7,19,49
+ORD10195,2026-02-17,13:12,West,South Indian,3.7 km,3,Rs. 367,Clear,Jam,Scooter,,4.7,20,40
+ORD11116,2026-09-01,12:40,East,South Indian,7.1,6,934.00,Clear,Low,,4.0,4.9,20,39
+ORD10554,2026-09-20,12:01,Central,Chinese,2.4,3,312,Cloudy,High,Bicycle,3.6,4.3,19,41
+ORD11196,2026-05-18,18:00,East,Biryani,4.0,2,348,Clear,medium,Bike,3.0,null,25,40
+ORD10069,2026-09-05,17:36,central,South Indian,?,6,1183,Rainy,medium,Bike,7.4,4.0,21,45
+ORD10934,05 Mar 2026,13:58,North,South Indian,9.1,1,167,Rainy,Low,Scooter,2.1,4.5,,46
+ORD10131,2026-02-22,19:19,South,South Indian,4.5,5,899,Rainy,Jam,Bicycle,1.8,4.5,21,66
+ORD10362,2026-06-05,20:30,South,North Indian,1.4,5,747.00,Foggy,High,Scooter,0.4,4.4,25,40
+ORD11250,2026-04-28,15:28,Central,North Indian,15.7 km,4,531,Cloudy,Medium,Electric Scooter,3.4,4.3,25,72
+ORD10301,23/05/2026,13:43,East,Biryani,3.3,4,569,Clear,Medium,  Scooter,6.8,4.8,30,36
+ORD10274,2026-08-28,14:40,South,Biryani,2.3,2,190,Clear,Medium,Bike,0.9,5.0,23,33
+ORD11297,10/01/2026,22:20,  East,North Indian,8.4,3,632,  Cloudy,Medium,Scooter,1.5,4.5,23,54
+ORD10769,2026-08-14,13:18,East,Chinese,3.5,1,123,,High,Bike,6.5,4.4,21,52
+ORD10880,2026-06-11,13:26,North,Biryani,6.6,3,532,Clear,Low,Scooter,3.3,4.1,27,44
+ORD11349,02 Jun 2026,18:41,Central,Cafe,4.8,2,298,Foggy,Jam,  Bike,0.0,null,16,55
+ORD10241,2026-03-08,21:44,Central,Fast Food,1.3,3,645.00,Rainy,High,Electric Scooter,7.0,4.2,14,28
+ORD10620,31/07/2026,11:38,  West,Chinese,5.2,3,581,Cloudy,High,Scooter ,4.4,4.9,18,39
+ORD10598,2026-02-17,11:00,East,Biryani,4.9,4,666,NA,High,Bike,6.1,4.0,26,56
+ORD10973,2026-07-05,12:26,West,Chineese,8.9,5,Rs. 1284,NA,Traffic Jam,Electric Scooter,3.4,4.7,25,67
+ORD10188,2026-01-02,20:39,North,Biryani,5.6,4,571,Foggy,High,Scooter,0.8,4.2,,65
+ORD10759,2026-07-11,12:02,East,Biryani,10.2,3,577,Foggy,High,Bike,5.7,5.0,28,77
+ORD10551,03/02/2026,22:22,Central,Cafe,6.3,1,₹159,Cloudy,Medium,Bike,null,4.1,14,36 min
+ORD11080,2026-05-08,11:10,East,South Indian,9.3,1,₹134,Rainy,Low,Scooter,5.0,4.4,13,42 min
+ORD10639,2026-08-22,11:41,West,South Indian,6.8,2,461,Rainy,Medium,Motorbike,5.7,4.6,16,51
+ORD10181,2026-05-29,17:32,North,Chinese,0.7,3,614,Clear,Medium,Bike,4.9,4.7,25,31
+ORD10303,2026-01-26,11:12,East,South Indian,0.8,3,550,  Clear,Medium ,Bike,7.2,4.5,18,19
+ORD10284,22 Apr 2026,18:14,East,North Indian,0.7 km,1,150,Clear,Low,Electric Scooter,0.3,4.0,24,32
+ORD11184,2026-09-26,18:06,South,Chinese,18.0,5,836,Stormy,High,Scooter,5.8,4.3,23,110
+ORD10652,2026-02-01,18:17,West,North Indian,0.8,3,713,Clear,Medium ,Bike,,4.7,17,19
+ORD11142,2026-01-20,13:52,South,North Indian,5.8,2,300,Stormy,High,Bike,0.7,4.1,27,72
+ORD10618,2026-05-07,20:07,North,Cafe,4.2,1,163,Cloudy,Low,Scooter ,3.9,3.7,11,27
+ORD11422,2026-05-14,17:44,North,Fast Food,3.1,4,662,Clear,Medium,Bike,7.8,4.7,19,31
+ORD10110,2026-04-09,16:07,West,North Indian,0.9,4,₹591,Cloudy,Medium,Electric Scooter,8.0,3.4,25,31
+ORD11353,2026-06-22,22:12,South,Fast Food,999,1,190,Clear,Medium,Bike,6.7,4.8,11,30
+ORD10123,2026-05-22,20:51,West,Biryani,1.8,4,1147,N/A,low,,5.7,null,22,31
+ORD10472,2026-09-05,19:22,West,Biryani,7.5,2,356,Clear,Jam,Bike,5.7,4.6,33,77
+ORD10281,02 Apr 2026,12:18,North,Cafe,3.1,1,198,Clear,Medium,Bicycle,1.2,?,15,35
+ORD10588,18/07/2026,20:14,Central,Biryani,6.3,3,453,Cloudy,Medium,Bike,2.8,4.8,27,46
+ORD10962,09 Jun 2026,19:39,Central,Fast Food,3.6,2,334,Clear,  High,Scooter,0.4,4.2,9,25
+ORD11369,18/03/2026,20:26,North,Fast Food,6.6,2,395,Rainy,Med,Bicycle,0.1,4.1,14,53
+ORD11202,2026-09-24,18:27,South,Cafe,2.7,3,465,Clear,Low ,Electric Scooter,6.0,4.0,16,28
+ORD10748,2026-08-15,20:10,Central,North Indian,1.9,2,292,Clear,Jam,Scooter,6.2,4.7,24,33
+ORD11388,2026-05-17,14:20,South,North Indian,4.1,2,451,Cloudy,Medium,Electric Scooter,0.8,4.4,23,36
+ORD10706,2026-08-02,18:10,Central,Cafe,1.8,1,Rs. 220,Rainy,Low,Bike ,2.2,4.3,15,33
+ORD10770,2026-01-14,17:13,  North,South Indian,3.9,4,754,Rainy,High,Bike,4.2,5.0,20,42 min
+ORD11014,2026-03-30,22:10,Central,North Indian,1.5,1,169,Clear,Low,Bike ,6.6,4.9,21,22
+ORD11118,19/06/2026,18:43,South,South Indian,8.1 km,4,587,Clear,Low,Bike,5.2,4.9,16,41
+ORD11040,23 Mar 2026,20:12,South,Cafe,3.2,2,Rs. 388,Stormy,  High,Scooter,0.1,null,11,37
+ORD10586,2026-01-12,20:05,east,Biryani,5.5,5,1210,Rainy,Medium,BIKE,1.3,5.0,28,55
+ORD11168,2026-05-24,20:26,central,NORTH INDIAN,6.5,1,₹197,Clear,Medium,Scooter,1.0,3.8,26,53
+ORD10068,2026-08-11,12:26,South,Fast Food,5.5,5,969,Cloudy,Medium,Bike,0.2,N/A,18,43
+ORD10674,09/09/2026,19:34,East,  Chinese,4.8,1,129,Clear,Medium ,Scooter,1.4,4.6,18,33
+ORD11274,2026-03-03,20:45,North,South Indian,3.4,3,432,Clear,High,Scooter,7.1,N/A,22,36
+ORD10518,22/07/2026,21:39,Central,South Indian,3300 m,1,155,Clear,High,Bike,2.2,4.3,23,38 min
+ORD10675,27/03/2026,12:18,Central,Biryani,4.4,2,322,Cloudy,high,Bike,6.5,4.3,,50
+ORD10504,2026-08-04,11:16,central,Chinese,1.6,1,188,Cloudy,Medium,Scooter,6.5,4.3,18,23
+ORD11226,2026-03-15,15:07,East,North Indian,9200 m,1,171.00,Foggy,Medium,Scooter,1.2,4.9,22,65
+ORD10947,2026-09-27,20:44,East,Biryani,4100 m,2,317,Cloudy,High,Bike,6.8,4.9,23,39
+ORD10390,2026-06-15,19:06,South,  Biryani,9.0,2,449,Cloudy,Medium,Scooter,3.7,4.9,30,55
+ORD10573,2026-08-06,22:14,West,Biryani,2.9,0,207,Clear,High,Electric Scooter,1.4,5.0,23,33
+ORD10783,2026-03-13,13:34,East,North Indian,3.4 km,5,953,Clear,  High,Bicycle,0.9,0,25,46
+ORD10373,14/08/2026,11:22,West,North Indian,1.2,2,₹291,Rainy,High,Electric Scooter,3.1,4.4,27,45
+ORD11360,23 Mar 2026,13:19,Central,Fast Food,8.2,2,443,Clear,High,Scooter,0.8,4.9,13,45
+ORD11175,22/07/2026,12:07,central,Chinese,3.2,4,1011,Clear,Medium,Scooter,2.9,4.9,22,34
+ORD10319,25/01/2026,11:46,West ,South Indian,-3.0,1,159,Clear,Low,Scooter,2.6,4.2,17,26
+ORD11346,2026-06-10,20:30,East,Chinese,6.4,1,232,Cloudy,High,Scooter,6.6,4.0,19,47
+ORD10604,04/06/2026,18:23,  West,Biryani,2.9 km,1,₹99,Clear,Jam,Bike,1.1,3.8,,46
+ORD11412,2026-09-22,18:49,North,South Indian,1.6,5,706,Clear,Low,Electric Scooter,5.6,,28,0
+ORD11365,2026-03-27,11:08,central,Biryani,0.7,1,170,Clear,Medium,Bike,7.1,3.9,26,33
+ORD10133,2026-09-06,20:54,Central,North Indian,,3,551,Cloudy,High,Scooter,2.7,45,25,41
+ORD10272,2026-03-19,16:17,West,Cafe,3.6,2,428,Cloudy,,Scooter ,7.7,4.3,8,22
+ORD10499,24/05/2026,19:09,North,Fast Food,9.7,5,1008,null,Medium,Bike,7.7,4.8,17,50
+ORD10541,2026-05-26,11:54,  South,Biryani,4.0,5,1180,Clear,Low,Bike,7.6,4.7,26,34
+ORD10225,2026-03-04,13:05,East,FAST FOOD,1.9,3,811,Stormy,High,Bike,6.9,4.8,14,34
+ORD11332,2026-09-09,18:11,Central,Chineese,3.4,2,358,Rainy,High,Scooter,1.6,3.9,16,41
+ORD10741,13/09/2026,17:11,West,North Indian,1.7 km,4,968,Clear,Low,  Bike,3.5,4.1,27,39
+ORD10489,2026-07-24,12:12,North,Fast Food,7.9 km,3,306,clear,High,Scooter,2.5,4.6,17,57
+ORD11135,18/07/2026,12:31,North,Biryani,1.6,2,445,Cloudy,High,bike,7.2,4.3,29,35
+ORD10126,11/09/2026,17:42,West,  South Indian,1.6,4,740,Clear,LOW,Electric Scooter,2.6,4.6,18,24
+ORD10511,2026-05-26,19:58,CENTRAL,South Indian,3.6,1,₹255,Cloudy,Jam,Scooter,4.8,,13,39
+ORD11325,2026-06-26,13:42,east,South Indian,3.1,1,186,Foggy,Jam,Bike,1.8,3.9,13,42
+ORD11126,2026-08-22,19:16,South,Biryani,5.4,1,₹169,Foggy,,Scooter,0.7,4.7,23,39
+ORD11425,2026-07-23,13:44,south,Fast Food,2.2,2,341,Clear,High,Scooter,0.5,5.0,13,23
+ORD10532,2026-06-03,13:43,South,South Indian,,6,1475,CLOUDY,  High,Scooter,4.4,4.2,20,42
+ORD10387,2026-06-23,12:41,North,Fast Food,7.0,4,₹753,Clear,High,Bike,5.1,4.2,13,48
+ORD10290,09/05/2026,20:06,East,biryani,1.8,2,384,Cloudy,high,Electric Scooter,2.4,4.6,,40
+ORD10946,2026-04-21,15:58,Central,North Indian,3.5,3,570,Clear,Medium,Bike,5.4,4.6,24,35
+ORD11401,2026-02-20,13:42,South,Chinese,7800 m,3,₹677,Cloudy,Low,Scooter,1.2,4.6,28,55
+ORD11028,2026-05-23,22:48,East,Chinese,3.1,1,203,Clear ,Low,Scooter,2.3,4.2,23,38
+ORD10054,2026-02-21,11:09,South,Fast Food ,5.0,1,216.00,Clear,Medium,Bike,4.6,4.0,6,25
+ORD11200,2026-07-14,20:28,North,north indian,3.3,2,369,Cloudy,High,Bike,3.1,4.3,23,41
+ORD10733,2026-08-21,17:44,East,Cafe,13.3,3,Rs. 490,Clear,Medium,Bike,1.8,4.2,16,64
+ORD10858,08/06/2026,15:20,East,Cafe,?,6,1471,Clear,Medium,Bike,7.0,4.5,16,41
+ORD10780,2026-08-18,16:41,East,Biryani ,3.1,2,420,  Clear,High,Bike,7.5,4.4,27,44
+ORD10041,06/07/2026,18:51,East,Biryani,2.6,2,280,Clear,High,  Scooter,1.4,4.7,29,
+ORD10340,2026-05-31,16:45,North,North Indian,2.8 km,4,449,Clear,Medium,Bike,4.6,,24,35 min
+ORD10755,2026-04-25,19:13,East,North Indian,2.8,1,129,Rainy,Medium,Scooter,7.6,4.8,25,41
+ORD11128,2026-07-13,19:24,North,North Indian,1.7,1,173,Clear,Medium,Scooter,4.6,4.0,20,25
+ORD11160,2026-01-14,22:28,North,Fast Food,3.4,3,578,  Cloudy,High,Bike,6.5,4.2,10,25
+ORD10702,2026-09-10,13:53,Central,North Indian,2.6,2,176,Foggy,null,Scooter,4.8,4.6,31,44
+ORD10084,2026-01-12,15:49,West,Biryani,5.0,2,369,Rainy,Jam,Electric Scooter,1.5,4.0,25,62
+ORD10740,2026-03-20,15:11,EAST,Cafe,5.3,2,₹361,STORMY,Medium,Bike,5.6,4.4,?,39
+ORD10116,2026-02-06,16:58,West,South Indian,4.9,3,₹532,Clear,  Medium,Bike,1.5,4.9,20,39 min
+ORD11199,2026-04-03,21:58,East,Biryani,3.5 km,2,417,Rainy,Jam,Bicycle,6.8,4.4,28,64
+ORD10354,2026-09-05,17:10,Central,South Indian,5.8,3,₹576,CLEAR,Low,  Bike,6.2,4.5,23,37
+ORD10921,15/06/2026,17:23,CENTRAL,Chinese,12.3,2,₹298,Cloudy,Medium,Motorbike,1.6,4.3,17,56
+ORD10826,2026-08-07,21:42,South,South Indian,,3,495,Rainy,,Bike,2.4,4.8,19,41
+ORD10717,2026-03-20,21:00,West,Fast Food,3900 m,1,Rs. 155,Rainy,High,Bike,5.9,4.4,8,32
+ORD10271,2026-06-20,19:46,North,Chineese,3.1 km,3,475,Clear,Jam,Scooter,3.8,5.0,20,32
+ORD10994,2026-09-23,13:48,North,Biryani,2.6,1,207,Rainy,Jam,Electric Scooter,3.2,4.8,NA,47
+ORD11300,10/08/2026,18:01,East,Cafe,2500 m,5,848,Clear,Low,Scooter,4.8,,14,20
+ORD11167,2026-04-29,11:27,East,Chinese,3.2,2,455,RAINY,,Bike,6.7,4.6,19,51
+ORD10886,11/05/2026,20:30,Central,Chinese,3.3,1,161.00,Cloudy,Jam,Bike,5.3,4.2,20,41
+ORD10378,2026-04-20,20:21,South,Cafe,3.0,2,₹295,Clear,Jam,Scooter,2.4,4.7,6,30
+ORD11398,2026-09-15,19:24,South,Fast Food,4.2 km,3,580,Cloudy,High,Electric Scooter,3.4,4.3,8,33
+ORD10097,2026-05-01,13:08,East,South Indian,2.0 km,2,397,Stormy,Medium,Scooter,7.0,4.3,15,36
+ORD11452,04/05/2026,12:17,East,Biryani,8.0,5,851,Clear,Medium,bike,6.3,5.0,30,55
+ORD10638,2026-01-11,21:25,North,Biryani,10.4,3,Rs. 328,clear,High,Bike,0.1,4.9,31,80
+ORD11420,2026-07-13,11:00,West,South Indian,6.2 km,2,435,Clear,  Jam,Bike,2.6,4.5,12,41
+ORD10816,2026-08-15,19:04,Central,Cafe,8.1,1,217,Rainy,Medium,Bike,4.0,4.3,13,50
+ORD10049,22 Sep 2026,21:17,South,North Indian,1.3,3,193,Cloudy,High,Bike,1.9,4.7,26,45 min
+ORD10831,27 Aug 2026,19:21,North,Chinese,3.2,2,344,Foggy,Medium,Bike,2.5,4.4,28,50
+ORD11198,07/05/2026,21:09,Central,Fast Food,0.9,3,425,Rainy,High,Electric Scooter,0.7,3.9,12,24
+ORD10468,22/01/2026,11:23,Central,Fast Food,5.2,3,687,Rainy,Low,bike,0.1,4.8,14,38
+ORD11139,12 May 2026,14:56,North,South Indian,5.5,6,610,Clear,Low,Bike,4.9,4.4,24,42
+ORD10154,15/01/2026,13:25,South,Chinese,4.8,3,597,Rainy,Medium,Bicycle,6.3,4.5,18,46 min
+ORD10238,2026-08-29,12:01,CENTRAL,Fast Food,7.3,2,324,Cloudy,High,Scooter ,2.5,4.1,16,45
+ORD10055,2026-03-17,19:51,East ,Fast Food,3.4,2,333,,null,Bicycle,2.9,4.1,16,42
+ORD10395,2026-08-18,12:19,North,Biryani,2.7,4,953,Clear,Med,Scooter,5.7,?,27,40
+ORD10124,28 Jan 2026,17:28,North ,Chinese,7.5,4,310,Cloudy,Low,Bicycle,7.2,4.2,21,50
+ORD10356,29/03/2026,19:38,West,South Indian,,1,175,Rainy,  Low,Scooter,4.9,4.8,16,34
+ORD10432,17/02/2026,15:58,EAST,Fast Food,5500 m,1,138.00,?,N/A,Electric Scooter,3.4,3.9,17,43
+ORD10135,2026-01-07,12:50,East,chinese,6.2,1,226,Foggy,Low,Bike,7.2,4.3,19,43
+ORD10474,2026-01-11,13:49,South,South Indian,5.4,3,641,Clear,Low,Electric Scooter,6.5,4.7,20,38 min
+ORD10269,2026-01-03,12:01,North,Chinese,3.9,4,840.00,Clear,Low,Bike,2.5,4.7,23,37
+ORD10386,2026-03-07,14:49,west,Chinese,2.4,3,813,Clear,High,Scooter,1.4,4.5,22,42
+ORD10098,09/04/2026,18:02,South,Biryani,13.6,3,663,Foggy ,Low,Electric Scooter,6.7,4.5,33,71
+ORD10221,2026-03-17,13:18,South,Cafe,4.1,3,419.00,Cloudy ,Medium,Bike,1.3,4.6,16,39
+ORD10042,2026-06-14,17:55,East,  North Indian,1.5,2,279,Cloudy,Jam,SCOOTER,3.8,null,24,28
+ORD10220,13 Mar 2026,15:05,West,North Indian,3.0,1,142,Rainy,Medium,Scooter,2.7,4.5,25,47
+ORD10718,2026-04-14,14:49,central,Fast Food,3.3,1,199,Clear,Medium,Bike,7.2,4.2,17,35
+ORD11496,21/04/2026,17:58,Central,Biryani,3.2,4,605,,Medium,Scooter,0.1,4.5,31,49
+ORD11296,2026-07-28,11:21,North,Biryani,3000 m,2,189,Cloudy,Medium,Scooter,2.2,4.9,23,35
+ORD11397,2026-07-27,20:22,West,FastFood,1.7,3,505,Clear,Medium,Scooter,0.3,?,21,32
+ORD11494,2026-07-02,14:35,South,Chinese,6.8,2,416,Clear,High ,Motorbike,2.2,4.3,18,47
+ORD11333,01/04/2026,18:03,North,Cafe,6.0,1,154,Clear,High,E-Scooter,7.6,5.0,?,37
+ORD10013,2026-06-21,18:17,Central,north indian,2800 m,1,124,Stormy,High,Scooter,7.1,4.4,23,52
+ORD10512,31/08/2026,13:42,North,North Indian,0.8,3,559,Cloudy,medium,Bike,2.6,4.6,30,39
+ORD11138,02/09/2026,19:12,South,Cafe,11.9,3,Rs. 499,Clear ,High,  Bike,2.0,3.9,13,66
+ORD10650,2026-09-25,17:34,South,South Indian,1.2,1,226,Clear,Medium,Bike,1.3,4.4,11,26 min
+ORD10507,2026-02-09,20:20,South,Cafe,1.9,3,287,Cloudy,Jam,Scooter,6.8,5.0,12,22
+ORD10631,03 Jun 2026,14:14,Central,North Indian,2.2,5,799,Clear,Traffic Jam,Bike,3.3,4.8,23,32
+ORD10838,2026-08-30,19:55,west,FastFood,4800 m,3,Rs. 600,clear,high,Scooter ,4.1,4.6,,34
+ORD10688,2026-06-08,20:55,East,Chinese,2.2,4,Rs. 851,Clear,High,Bike,0.7,4.6,21,41
+ORD10749,2026-03-02,16:46,East,Chinese,1.6,3,Rs. 754,Stormy,Low,SCOOTER,0.5,4.2,26,48
+ORD10505,2026-08-28,19:13,West,South Indian,4.6,4,856,Stormy,medium,bike,6.8,,22,48
+ORD10987,02 Aug 2026,11:48,Central,Biryani,8.3,4,755,Rainy,Jam,Scooter,1.8,4.3,29,84
+ORD11377,2026-05-22,19:55,North,North Indian,8.8,2,450.00,Clear,,Bike,7.7,4.1,28,73
+ORD10703,2026-07-17,11:39,South,cafe,4.1,3,729,Clear ,High,Bike,2.3,4.5,13,31
+ORD11016,2026-06-13,12:46,East,Biryani,,1,₹190,Stormy,High,bike,6.2,4.4,26,58
+ORD10896,2026-01-31,17:16,North,North Indian ,,2,233.00,Clear,  Medium,Scooter,1.6,?,26,43
+ORD11381,2026-04-03,13:51,West,North Indian,4.6,6,1328,Clear,Traffic Jam,Bike,3.9,4.8,28,52
+ORD10900,10/05/2026,19:13,East,Chinese,2.8,3,396,Clear,Medium,Bike,0.8,4.3,23,33
+ORD11410,2026-08-11,19:49,North,Fast Food,10.5,3,530,Stormy,jam,Scooter,,4.4,18,92
+ORD11085,2026-01-06,11:13,South,Chinese,,3,343,Stormy,Medium,Bike ,4.1,3.8,19,44
+ORD10547,11 Apr 2026,16:46,  South,NORTH INDIAN,3.2,3,₹772,Rainy,Medium,Bike,6.9,4.5,,55
+ORD10337,2026-05-09,22:24,East,Fast Food,7.0,2,284,  Cloudy,Medium,Bike,5.3,4.1,16,42
+ORD10233,2026-02-08,12:19,West,chinese,5.6 km,1,155.00,Cloudy,High,Bike,0.7,4.8,19,41
+ORD11276,2026-04-11,18:52,Central,Fast Food,2.6,2,342,Clear,Low,scooter,5.0,4.3,16,26
+ORD10738,29 Apr 2026,12:29,West,Cafe,7.0,1,179.00,Clear,HIGH,Bike,8.0,3.7,9,40
+ORD10469,2026-02-14,22:06,West,Fast Food,3.2 km,2,388,Rainy,Low,  Bike,3.4,4.4,14,31
+ORD11076,2026-05-18,20:18,South,cafe,1.3,3,548,clear,High,Scooter,0.0,4.4,16,28
+ORD10681,12/08/2026,21:10,East,Chinese,3.5,2,446,Cloudy,High,Bike,0.4,4.1,19,37
+ORD10206,03/02/2026,21:23,South,Fast Food,8.2,3,687,Clear,N/A,SCOOTER,5.6,4.2,13,60
+ORD10004,2026-07-27,20:49,Central,South Indian,4.9,1,210,null,Jam,Scooter,5.6,4.3,14,39
+ORD10931,2026-05-03,20:14,South,Cafe,4.7,5,1162,Clear,High,Electric Scooter,0.3,4.5,20,46 min
+ORD10548,14/09/2026,12:23,South,North Indian,2.2,3,₹460,Clear,medium,Electric Scooter,3.2,4.7,26,37
+ORD10756,2026-06-13,16:05,West,South Indian,2.7,4,547.00,Cloudy,High,Electric Scooter,3.8,3.9,18,37
+ORD11429,2026-01-25,19:20,West,Chinese,0.9,3,500,Clear,High,Scooter,2.4,4.3,19,32
+ORD10888,2026-01-08,18:04,South,South Indian,4100 m,1,264,Clear,Medium,Bike,N/A,4.3,13,29
+ORD10913,23/02/2026,19:37,East,north indian,2.5,2,514,Rainy,Traffic Jam,Bicycle,1.2,4.5,24,49
+ORD11283,2026-04-08,22:18,West,South Indian,2.8,2,396.00,Clear,High,Bike,6.5,4.0,23,33
+ORD10811,2026-08-11,11:13,North,Biryani,4100 m,2,Rs. 368,Clear,High,Scooter,3.5,4.0,23,43
+ORD10841,11 Jul 2026,19:37,Central,Cafe,6.0,2,333,Stormy ,Medium,Scooter,0.1,4.8,13,46 min
+ORD10610,2026-01-17,18:24,West,Fast Food,5.7,3,475,Clear,,Bike,1.3,4.5,17,39
+ORD11282,2026-01-27,13:30,West,Chinese,4.5,2,392,Cloudy,High,Bike,1.5,null,23,47
+ORD10732,2026-03-14,20:42,East,Biryani,5.1 km,2,238,Cloudy,High,Bike,6.6,4.3,24,44
+ORD10883,10 Jul 2026,11:12,East,Chinese,6.1,3,Rs. 606,Clear,,Scooter,0.7,4.7,27,54
+ORD10158,2026-06-09,19:02,North,South Indian,4.9 km,5,508,Rainy,Medium ,Motorbike,2.9,4.6,24,46
+ORD10984,2026-06-01,18:38,Central,FastFood,5.3,2,415,,Medium,Bike,7.0,3.9,12,34
+ORD10463,2026-03-04,13:05,East,Biryani,2.1,2,416,Clear,High ,Bike,5.9,4.5,21,34
+ORD10161,11 Jun 2026,19:37,east,Cafe,2.5,1,186,Clear,Jam,Scooter,3.4,,7,30
+ORD10306,2026-08-08,20:47,West,south indian,10.1,3,379,Clear,High,Bike,5.9,4.2,21,66
+ORD10396,2026-06-05,19:29,East,South Indian,7.1,1,132.00,  Cloudy,Jam,Bike,4.6,4.9,17,59
+ORD10400,2026-03-14,13:37,West,Chinese ,2.8,1,Rs. 183,Clear,High,  Bike,2.3,4.6,,33
+ORD11191,2026-03-25,12:41,South,Cafe,1800 m,2,397,Clear,Jam,Bike,3.2,4.2,11,26
+ORD10643,27/03/2026,19:11,South,South Indian,7.2,2,497,Clear,High,Scooter,null,4.4,21,54
+ORD11065,2026-04-28,20:50,Central,Chinese,6.9,4,576,Rainy,Jam,Bike,2.3,4.0,24,74
+ORD11304,2026-04-12,18:32,central,Biryani,1.6,5,Rs. 1211,Clear,JAM,Bike,0.8,4.1,33,51
+ORD11187,2026-05-25,17:08,North,Biryani,3.4,-2,286,Cloudy,High,Bike,1.3,4.5,28,41 min
+ORD10965,2026-08-20,20:05,East,North Indian,4.1,4,750,Clear,high,  Bike,1.2,,27,50
+ORD10063,27 Jul 2026,12:07,South,Cafe,2.2 km,4,735,Clear,Med,BIKE,,4.2,15,26
+ORD10169,2026-04-28,11:09,North,Fast Food,4.5 km,1,227,,Medium,Scooter,2.9,4.3,14,28
+ORD10458,2026-01-25,13:42,North,Cafe,2.7,3,673,Clear,?,Bicycle,6.9,,17,29
+ORD10695,25 Feb 2026,17:03,South,Cafe,N/A,3,608,STORMY,Low,Bike,,4.3,13,54
+ORD10479,11/06/2026,16:54,Central,Fast Food,2.8,2,514,  Clear,Med,Electric Scooter,5.4,4.3,13,21
+ORD10971,2026-09-06,19:15,North,Fast Food,4900 m,3,300,Clear,High,Bike,7.2,3.9,13,36
+ORD11352,24/08/2026,20:31,SOUTH,  North Indian,0.7,3,162,Clear,Low,Scooter,2.4,4.2,22,24
+ORD11455,2026-06-30,19:44,West,North Indian,1.5,3,790,Rainy,Medium,Scooter,4.6,4.5,23,33
+ORD10659,19/02/2026,16:04,  North,Biryani,2.7,1,167.00,Clear,High,SCOOTER,0.8,4.2,20,31
+ORD11405,16/02/2026,20:23,West,NORTH INDIAN,8.7,4,632,Clear,Low,Bike,7.0,,28,56
+ORD11261,2026-04-15,13:53,North,South Indian,4.3,3,Rs. 472,Cloudy ,Medium ,Scooter,6.6,4.3,23,-15
+ORD10348,2026-01-11,21:23,Central,North Indian,5.2,3,479,Clear,High,Bike,,4.4,28,51
+ORD10447,2026-08-16,19:05,East,Biryani,12.4,1,133,Foggy,Medium ,Scooter,4.0,4.2,30,77
+ORD11391,2026-08-19,12:42,South,South Indian,2.5,5,1348,Clear,Medium,Bike,7.5,4.3,18,29
+ORD10380,18/08/2026,21:08,East ,Biryani,6.9,4,868,Clear,Medium,Bicycle,0.2,4.8,30,61
+ORD10565,2026-02-08,18:48,East ,Biryani,15000 m,3,586,Cloudy,Low,Scooter,7.2,4.0,34,70
+ORD11345,30/07/2026,12:40,North,Cafe,10.1,1,113,Cloudy,Medium,Bike,1.8,4.9,7,39
+ORD10661,2026-08-07,20:20,  North,Fast Food,1.6,1,204,Clear,High,Scooter,0.5,4.1,8,12
+ORD10862,2026-09-05,16:19,North,Biryani,3.1,2,287,  Foggy,Medium,SCOOTER,3.1,4.4,28,45
+ORD10232,2026-08-15,13:20,EAST,North Indian,4.5,1,227,Cloudy,High,Scooter,5.6,4.2,25,45
+ORD10383,2026-02-02,19:33,East,South Indian,5.3,4,₹773,,Medium,Bike,5.8,5.0,22,43
+ORD11270,2026-06-16,13:59,South,Cafe,2.1,3,549.00,Foggy,High,,3.4,4.4,15,34 min
+ORD10073,2026-02-10,18:43,West,Biryani,6.8,2,322,Clear,Low,Bike,5.3,4.3,29,48
+ORD10071,28/04/2026,19:09,East,South Indian,6.1,3,689,Cloudy,High,Motorbike,7.6,3.9,19,48
+ORD11225,2026-04-14,19:53,North,North Indian,,1,₹117,Stormy,Medium,Bike,4.4,NA,22,52
+ORD10899,2026-04-01,20:45,Central,Chinese,3.8,3,₹400,Clear,Jam,Bike,1.2,4.9,21,45
+ORD10172,11/02/2026,19:54,NORTH,Fast Food,2.7,4,670,Rainy,High,Bike,5.6,4.2,11,34
+ORD10169,2026-04-28,11:09,North,Fast Food,4.5 km,1,227,,Medium,Scooter,2.9,4.3,14,28
+ORD10494,2026-04-28,12:23,Central,Chinese,4.4,3,591,Clear,Medium,Bicycle,4.5,4.4,23,47
+ORD11174,2026-02-14,18:47,  Central,Biryani,1.3,2,367,Clear,Low,Bike,6.8,4.8,23,31
+ORD11399,20 Apr 2026,11:46,South,North Indian,7.3,0,532,Clear,Low,Bike,0.8,4.2,27,45
+ORD10273,20/05/2026,13:14,East,South Indian,5.1,2,465,Clear,Jam,Bike,5.6,4.2,13,43
+ORD10993,27 Jan 2026,19:23,South,North Indian,1.5,3,407,CLEAR,Jam,Bike,4.4,4.8,28,33
+ORD10421,2026-03-03,19:41,West,Fast Food,3.4,2,₹309,Cloudy,High,Scooter,2.8,4.7,16,32
+ORD10095,06 Jun 2026,12:22,South,Cafe,6.6,6,810,Clear,High,Bike,0.9,4.7,16,47
+ORD11396,2026-08-04,14:39,Central,Fast Food,1.4,1,195,Foggy ,Medium,Scooter,5.1,4.1,14,29
+ORD11326,09/07/2026,11:45,West,South Indian,2.5,5,821,Clear,Low,Bike,2.7,4.9,20,28
+ORD10043,2026-03-18,20:57,East,Biryani,6.4,2,₹284,Cloudy,NA,Bicycle,2.3,5.0,21,67
+ORD10057,2026-02-09,12:35,West,Fast Food ,2.0 km,2,242,Clear,Low,Bicycle,4.7,?,14,24 min
+ORD11460,2026-09-21,20:58,North,Biryani,7.2,2,290,CLEAR,High,Bike,0.8,4.2,25,56
+ORD10730,2026-02-18,11:07,EAST,South Indian,10.6,2,372,Stormy,Med,?,4.2,4.2,12,63
+ORD11482,21/06/2026,18:48,South,Biryani,3.7,3,509,Rainy,Low,Bike,7.9,4.3,22,35
+ORD10039,2026-08-16,12:23,Central,Cafe,5.0,1,137,Foggy,Low,Motorbike,2.3,4.2,14,27
+ORD10307,2026-06-24,12:56,Central,South Indian,8.4,1,190,Cloudy,Jam,Bike,1.0,4.0,13,59
+ORD10709,2026-01-06,12:02,South,Biryani,11.3 km,4,755,Rainy,Medium,  Bike,2.5,3.8,24,69
+ORD10665,26/05/2026,13:34,East,Biryani,3.5,1,140,Clear,High,Electric Scooter,3.8,4.4,26,41
+ORD10409,2026-08-16,18:14,South,North Indian,5300 m,3,288,Clear,Jam,  Bicycle,3.7,3.9,22,60
+ORD10167,2026-07-27,20:25,Central,South Indian,4.3,1,217,Clear,High,Electric Scooter,5.3,null,15,35
+ORD10535,10/03/2026,18:58,Central,North Indian,3.3 km,1,178,Rainy,Medium,Bike,1.8,4.6,24,47
+ORD10954,2026-02-14,14:56,East,Fast Food,3.7,2,289,N/A,Low,Scooter,7.9,4.8,,20
+ORD11404,2026-04-15,14:30,South,North Indian,2.5,3,368,Clear,High ,Scooter,5.7,,24,44
+ORD11477,15/06/2026,13:20,South,SOUTH INDIAN,9.9 km,2,399,Foggy,null,Bike,3.8,4.7,16,62
+ORD11106,2026-06-04,12:31,East,Biryani,4.4,3,704,Clear,High,Bike,3.3,3.8,28,52
+ORD11467,2026-07-27,22:22,North,South Indian,2.6,4,539,Clear,Medium,Scooter,3.5,4.3,23,39
+ORD11057,23 May 2026,18:01,Central,Fast Food,3.4,3,₹675,Cloudy,Low,Scooter,3.5,4.3,20,39
+ORD10672,14/07/2026,20:32,West,North Indian,1.5,2,177.00,Cloudy,High,Bike,5.1,,21,32
+ORD10317,2026-09-07,19:16,North,Fast Food,1.4,3,779,Rainny,Jam,Bike,5.1,,11,35
+ORD10982,2026-04-05,13:31,East,  North Indian,3.7,2,442,Clear,High,Bike,4.0,4.7,17,33
+ORD11336,2026-03-04,18:23,WEST,South Indian,2.5,1,138,Rainy,Low,Scooter,6.3,3.5,17,33
+ORD10517,2026-09-11,18:07,Central ,North Indian,8.1,4,699,Cloudy,Jam,scooter,0.6,4.6,27,68
+ORD10685,2026-04-21,12:50,Central,Cafe,4.9 km,2,285,Foggy,High ,Bike,0.9,4.8,16,47
+ORD10534,2026-09-01,12:10,West,fast food,3.4,2,483.00,Cloudy,Jam,Bike,2.1,null,14,36
+ORD10701,2026-04-23,21:41,North,North Indian,1.9,2,620,Rainy,High,SCOOTER,2.6,3.9,27,46
+ORD11233,13/05/2026,12:10,Central,North Indian,6.6,4,271,Clear,Medium,Electric Scooter,0.4,5.0,30,57
+ORD10852,2026-08-09,18:52,South,Chinese,1.8,1,223,Foggy,Low,Bike,5.6,3.9,17,32
+ORD10549,2026-01-10,18:26,West,South Indian,6.6,4,995,Cloudy,medium,Bike,6.5,4.1,19,40
+ORD10454,2026-01-23,13:31,North,Cafe,8.5,3,784.00,Clear,High,Bike,7.6,4.2,,51
+ORD10607,05/04/2026,20:40,East,North Indian,0.6 km,4,₹1095,Clear,High,Electric Scooter,3.6,4.2,27,33
+ORD11318,26/03/2026,20:11,  Central,North Indian,6.3,1,181,Rainy,Jam,Scooter,4.7,4.2,21,61
+ORD11268,2026-09-05,15:24,South,Biryani,4.2,2,252,Stormy,Low,Bike,0.9,4.3,27,53
+ORD10599,2026-09-06,11:51,North,South Indian,4.9,4,515.00,Clear,Low,bicycle,1.6,,24,44
+ORD10736,2026-04-24,21:23,West,Cafe,2.3,2,203,Clear,Medium,Scooter,5.4,4.2,,22
+ORD10571,2026-05-14,15:41,South,Cafe,3.7,5,665,Cloudy,Low,Scooter,7.1,4.3,14,28
+ORD11331,08 May 2026,20:45,South,Biryani,7.8,5,409,Clear,High,Scooter,2.2,4.4,36,72
+ORD10062,2026-09-24,19:22,Central,Biryani,4.6,3,654,Clear,High,Electric Scooter,3.7,4.7,28,50
+ORD11071,16 Jun 2026,18:33,West,fast food,3.3,5,1115,Clear,Medium,Bike,7.6,4.2,15,30
+ORD10537,05 Feb 2026,12:56,south,South Indian,4.0,5,732,Clear,High,Bike,6.8,4.6,24,38
+ORD10533,30/07/2026,21:30,East,Cafe,11.8,1,256,Clear,Medium,Bike,1.8,?,10,49
+ORD11059,2026-05-26,18:58,North,Cafe ,5.2,4,902,Rainy,MEDIUM,Bike,6.7,3.9,19,40
+ORD10245,2026-08-08,11:33,North,Fast Food,6.1,5,837,CLEAR,High,Bike,,4.4,19,44
+ORD10026,2026-07-16,20:45,East,South Indian,6.0,1,Rs. 196,Clear,Jam ,Scooter,2.7,4.5,17,52
+ORD10223,20/01/2026,15:46,north,North Indian,5.5,1,218,Cloudy,Medium,Scooter,6.9,4.1,22,35 min
+ORD11242,2026-07-08,19:00,west,Fast Food,3.1,3,741,,,Bike,1.1,4.6,18,27
+ORD10106,01/09/2026,19:25,North ,Biryani,4.5,3,Rs. 669,Stormy,High,Bike,6.5,4.4,24,50
+ORD10800,2026-05-01,21:59,Central,Biryani ,4.9,2,359,Clear,Medium,Bike,4.7,4.2,27,49
+ORD10510,2026-03-23,19:09,South,Chinese,4.7 km,2,403,Foggy,Medium,Electric Scooter,5.6,4.2,22,44
+ORD10132,22/06/2026,22:34,North,Biryani,5.7,4,858,Clear,Medium,Electric Scooter,2.4,4.7,34,51
+ORD11051,2026-01-21,19:44,Central,North Indian,2.2,3,415.00,Clear,High,Bike,5.5,4.7,26,35
+ORD10445,27/06/2026,20:39,East,Fast Food,3700 m,2,440,Rainy,High,Bike,7.7,3.7,13,42
+ORD10694,18/08/2026,13:02,South,Chinese,3.7 km,1,Rs. 210,clear,High,Scooter,5.9,4.0,15,35
+ORD10509,2026-08-14,11:21,South,  Fast Food,1500 m,2,341.00,,Medium,Bike,0.5,4.3,13,18
+ORD11310,2026-04-14,22:42,East,  Chinese,5.4 km,1,214,Clear,  Medium,Bike,1.1,4.7,18,40
+ORD10076,17/02/2026,20:56,South,North Indian,7400 m,3,437,Clear,Jam,E-Scooter,6.7,4.6,21,59
+ORD10037,01/09/2026,20:00,West,Biryani,8.9,3,337.00,Clear,Traffic Jam,Bicycle,,,29,91
+ORD11372,2026-07-05,14:27,North,North Indian,5.2,2,430,Clear,Medium,Bike,0.7,4.8,25,46
+ORD10058,23/04/2026,19:32,North,North Indian,2.6,2,395,rainy,Low,Scooter,1.9,4.8,,37
+ORD10197,2026-03-01,14:45,West,Chineese,4.4,1,226,Clear,MEDIUM,Bike,1.7,4.5,16,32
+ORD11287,18/05/2026,15:13,East,North Indian ,3.5,1,233,Clear,High,Bike,2.5,4.6,21,35
+ORD10761,2026-01-12,13:18,Central,Cafe,6.5,2,474,Cloudy,Jam,Electric Scooter,,4.1,8,40
+ORD10904,2026-06-20,19:19,South,Fast Food,2.2,3,471,Clear,Low,Bike,0.1,N/A,14,29
+ORD10714,26/06/2026,21:07,NORTH,Chinese,3.0,4,657,Cloudy,High,Bike,1.2,4.5,16,34
+ORD10478,17/04/2026,19:19,North,south indian,3.2,1,100.00,Cloudy ,High,Bike,5.5,NA,17,32
+ORD10087,2026-08-13,21:28,East,Fast Food,11.6,1,138,Clear ,Medium,Bike,3.4,4.5,12,47
+ORD11434,2026-01-12,12:47,South,North Indian,6.4,5,997,Rainy,Low,Bike,6.0,3.9,28,49
+ORD10562,12 Sep 2026,20:34,North,North Indian,7.8,1,205,Clear,High,Bike,1.4,3.5,21,61
+ORD10335,2026-01-17,16:36,North,North Indian,,2,269,rainy,Medium,Bike,1.0,4.4,26,54
+ORD11070,2026-03-29,18:16,south,FastFood,8.1,3,635,Clear,Low,NA,6.3,4.1,16,37
+ORD10972,19 Jun 2026,20:45,North,Cafe,3.6 km,5,878,Cloudy,High ,Scooter,5.7,4.2,16,29
+ORD11459,05/02/2026,14:16,  East,North Indian,11.6,4,1115,Clear,Med,Scooter,5.5,4.6,27,67
+ORD11224,12/08/2026,18:23,West,South Indian,4.5,2,444,Rainy,High,Scooter,1.6,4.7,19,47
+ORD11406,24/08/2026,13:51,North,Biryani,9500 m,3,506,CLEAR,Medium,Scooter,7.6,4.5,27,55
+ORD10539,19/04/2026,22:35,North,Biryani ,3.7,5,615,Rainy,Low,Bike,7.2,4.5,26,44
+ORD11079,2026-03-05,12:45,Central,Biryani,N/A,1,99,Clear,Medium,Bike,2.4,4.5,33,74
+ORD10682,2026-09-06,12:43,WEST,Cafe,1.7,4,437,Clear,High ,ELECTRIC SCOOTER,5.3,4.2,11,28
+ORD10419,30/05/2026,13:31,West,North Indian,8.7,4,443,Clear,High,Bike,NA,4.6,23,56
+ORD11021,05 Aug 2026,12:26,East,Fast Food,250,2,408,Rainy,Jam,Bike,6.2,4.3,17,51
+ORD11454,17/07/2026,12:47,Central,South Indian,3.2 km,3,331,Clear,High,bike,4.5,4.5,19,33
+ORD11431,11/03/2026,21:49,West,Fast Food,3.8,4,₹704,Rainy,Jam,Scooter,2.4,4.2,21,54
+ORD10574,2026-07-19,13:03,Central,Biryani,3.0,1,156,Clear,Jam,Bike,1.4,4.0,17,40
+ORD10789,2026-05-19,11:07,South,FAST FOOD,3.3,1,279,Rainy ,low,Bike,7.2,4.4,10,25
+ORD11319,2026-07-29,14:42,North,Chinese,5.0,5,875,Clear,Medium,Scooter,,4.1,23,35
+ORD10333,2026-02-15,18:28,  Central,Cafe,5.7,2,318,Clear,  Low,Bike,1.3,?,15,31
+ORD10889,07 Sep 2026,14:04,West ,Chinese,4.5,2,194,Foggy ,Medium,Bike,3.4,4.1,23,52
+ORD10575,15/05/2026,13:01,Central,Biryani,,2,370,Foggy,High,Bike,7.5,4.1,21,34
+ORD11334,2026-02-14,19:38,West,Cafe,0.9,6,598,Rainy,High,Bike,7.4,4.9,19,30
+ORD10644,2026-07-22,14:01,West,South Indian,9.3,1,174,Clear,Low,Scooter,4.2,4.1,14,38
+ORD11131,2026-03-06,12:42,West,North Indian,3.4,3,652,Clear,Medium,  Bicycle,0.9,3.9,23,48
+ORD11418,2026-07-04,17:43,South,South Indian,2.4,2,353,Clear,jam,Bike,2.9,4.6,13,30
+ORD11402,2026-07-13,22:23,Central,CHINESE,6.0,1,167,Clear,High,Electric Scooter,7.4,4.1,20,48
+ORD11370,2026-03-03,20:34,West,  Biryani,10.0,99,311,Clear,Jam,Electric Scooter,,3.7,23,77
+ORD11216,08/08/2026,22:19,East,Fast Food,4.5,2,383,Clear,Low,Electric Scooter,4.6,3.7,14,30
+ORD10009,28/05/2026,20:10,  North,Cafe,3.0,3,756,Clouds,Medium,Bike,0.3,4.9,16,32
+ORD10996,2026-07-23,18:29,West,South Indian ,4.8,2,319.00,Cloudy,Medium ,Bike,2.7,4.4,21,41
+ORD11337,24/03/2026,21:44,Central,Biryani,2.7,2,327,Rainy,High,Electric Scooter,0.4,4.7,26,48
+ORD11158,2026-04-07,17:53,Central,North Indian,5.0,2,389,Clear,Medium,Scooter,7.1,4.5,24,42 min
+ORD10305,2026-02-20,14:59,West,Fast Food,N/A,2,329,Cloudy,MEDIUM,Scooter,2.1,4.4,17,39
+ORD11172,2026-02-19,14:45,East,fast food,3.8,3,₹482,cloudy,High,Bike,5.1,4.1,16,36
+ORD10810,16/01/2026,13:16,West,Fast Food,5.2,4,703,Cloudy,High,Electric Scooter,?,3.3,14,34
+ORD10075,2026-05-28,21:42,East,Chinese,4.4,2,466,Clear,High,bike,3.2,4.4,22,41
+ORD11132,2026-06-22,14:57,South,Cafe,2.7,2,₹298,Clear,Low,Bicycle,6.3,4.9,14,27
+ORD10523,12/01/2026,18:50,North,Cafe,2.9,1,217,,Medium,Bike,3.0,4.2,null,26
+ORD10336,2026-05-03,13:46,East,Fast Food,2.7,3,₹328,Clear,Medium,Scooter,2.9,3.3,12,25
+ORD10570,10/07/2026,16:51,North,South Indian,7100 m,1,197,Rainy,Medium,electric scooter,1.7,5.0,N/A,41
+ORD10591,2026-01-25,12:38,West,Chinese,6.2,4,841,Clear,High,Bike,4.5,4.6,25,47
+ORD10089,2026-02-23,20:51,North,Cafe,5.4,1,₹203,Clear,Jam,Scooter,6.4,4.2,8,33
+ORD10784,2026-04-25,12:18,Central,CHINESE,11.9,3,610,Clear,High,Bike,8.0,4.2,19,62
+ORD10218,2026-02-08,17:43,South ,Fast Food,8.4,3,331,Foggy,Low,Scooter,4.9,4.3,17,52
+ORD11063,2026-09-14,19:45,Central ,Cafe,11.6,2,389,Cloudy,Jam,Bike,1.4,4.1,17,82
+ORD10174,2026-02-21,20:38,West,Chinese,6.0,1,193,cloudy,NA,Scooter,NA,,,43
+ORD11432,01/07/2026,19:38,South,North Indian,9.0,6,Rs. 1353,Cloudy,Jam,Motorbike,0.8,4.4,33,82
+ORD10222,17/01/2026,13:11,South,Chinese,4.1,5,800,Foggy,Medium,Bike,5.8,4.5,31,51
+ORD10320,21/09/2026,12:07,South,North Indian,6.5,4,563,Clear,High,Scooter,6.8,4.8,28,49
+ORD11355,2026-01-26,15:09,North,Cafe,4.0 km,6,1001,Cloudy,High,Bike,4.0,4.5,20,41
+ORD11394,2026-06-03,19:04,Central,North Indian,1.4,1,Rs. 196,Cloudy,High,Scooter,2.6,4.2,15,26
+ORD11023,2026-05-25,20:34,East,North Indian,5.4,3,737,,High,Scooter,2.0,4.5,23,999
+ORD10267,2026-08-05,20:03,Central,Chinese,2.8,3,₹479,Stormy,high,Scooter,6.3,5.0,25,51
+ORD10007,28/07/2026,17:43,West,Fast Food ,null,3,629,Clear,Low,Scooter,2.9,3.9,11,22
+ORD11489,2026-07-07,18:26,West,  South Indian,4.3,4,663,Clear,Medium,Bike,1.6,4.6,24,39
+ORD10839,2026-03-30,15:15,West,Biryani,1.2,2,417,Cloudy,Medium,Bicycle,8.0,4.7,29,40
+ORD10139,19 Jan 2026,19:50,Central,CHINESE,2.9,1,114,Clear,High,Electric Scooter,3.8,4.4,14,27
+ORD10164,16/04/2026,13:23,West,south indian,6.7,4,387,Foggy,Low,Bike,,4.7,20,32 min
+ORD11281,01/07/2026,20:35,EAST,Cafe,1.9,2,485,clear,Medium,Bike,3.0,3.9,10,14
+ORD10595,2026-06-02,18:25,North,Cafe,6.0,3,464,Cloudy,Medium ,Scooter,7.9,4.0,14,36
+ORD10716,2026-08-08,20:19,East,FAST FOOD,2800 m,3,328,Clear,Low,Bike,0.7,4.4,16,26
+ORD11375,04/07/2026,14:58,North,Biryani,6.8,4,764,Cloudy,Medium,Bike,1.7,4.3,28,51
+ORD11127,2026-01-22,19:49,East,South Indian,2.3,2,214.00,Foggy,Med,Bike,7.2,4.6,21,35
+ORD11479,23 Aug 2026,11:37,North,CHINESE,4.2,4,863,Clear,,Electric Scooter,1.9,4.6,22,40
+ORD10524,04/03/2026,18:47,West,Fast Food,3.5,2,322,Clear,Medium,Electric Scooter ,7.2,4.4,11,25
+ORD10914,14/03/2026,11:18,South,Chinese,2.7,5,821,Foggy,Medium,Electric Scooter,2.3,4.5,N/A,41
+ORD10869,2026-02-11,20:08,South,South Indian,3.3 km,3,Rs. 522,Clear,JAM,Bicycle,2.2,4.4,15,39
+ORD10579,2026-06-03,13:33,South,North Indian,4.5 km,3,628,Clear,High,Bicycle,5.5,4.7,26,49
+ORD10818,2026-09-11,16:42,West,North Indian,1.3,3,378,?,Medium,Bike,1.2,4.1,21,36
+ORD10020,2026-05-26,11:01,North,North Indian ,3000 m,3,560,Clear,medium,ELECTRIC SCOOTER,6.8,4.5,24,42
+ORD11485,2026-07-15,18:51,East,South Indian,5.4 km,2,361,Clear,  Low,Electric Scooter,,4.4,10,28
+ORD10634,2026-06-10,21:26,West,Fast Food,7.3,4,674,Cloudy,low,scooter,3.6,4.6,17,38
+ORD10821,2026-09-12,17:22,West,Cafe ,1300 m,1,170,stormy,Low,  Bike,5.1,4.5,8,25
+ORD10619,2026-04-30,22:55,West,South Indian,4.2,2,330,Clear,Medium,Scooter,2.2,4.6,19,36
+ORD11465,16/06/2026,21:40,central,Biryani,3.5,3,365,Cloudy,?,Electric Scooter,5.3,4.8,26,35
+ORD10656,2026-09-14,19:21,North,Cafe,8.9,3,615,Rainy,Medium,Scooter,7.2,4.3,16,63
+ORD10871,18/06/2026,21:27,WEST,South Indian,4.9 km,2,456,Cloudy,,Electric Scooter ,4.0,4.6,14,35
+ORD10798,2026-01-14,12:12,Central,South Indian,3.9 km,2,461,Clear,High,Bike,0.6,5.0,20,38
+ORD10138,2026-02-07,21:49,East,North Indian,6.0,5,638,Clear,High,Bicycle,7.2,4.1,29,66
+ORD10558,2026-09-03,18:11,West,Cafe,3.6,2,₹192,Cloudy,Low,Scooter,6.2,4.5,10,22
+ORD10698,2026-04-22,15:41,west,Fast Food,8.2,3,767,Cloudy,Medium,Bike,4.0,4.1,13,38
+ORD11275,25/03/2026,21:50,East,Chinese,6.1,3,Rs. 571,Stormy,Medium,Electric Scooter ,3.4,4.4,22,56
+ORD10961,2026-01-14,20:59,East,North Indian,1.9,3,561,cloudy,,Bike,6.3,4.5,25,38
+ORD11151,2026-08-27,11:57,East,Biryani,3.7,1,208,RAINY,Jam,Bicycle,null,4.6,24,63
+ORD10975,2026-07-23,16:22,East,biryani,3.9,2,310,Rainy,Low,Electric Scooter ,5.6,,31,999
+ORD10369,11/02/2026,12:04,Central,South Indian,1.5,5,1007,Clear,High,Bike,2.3,4.8,28,34
+ORD11464,2026-08-20,21:20,North,North Indian,1.7,5,866,,jam,Scooter,4.3,4.5,27,42
+ORD11098,2026-02-04,13:34,East,  Cafe,6.9,2,356,cloudy,High,Bike,6.4,4.4,13,45
+ORD10328,2026-06-21,20:37,Central,North Indian,5.2,2,Rs. 453,Clear,Medium,Scooter,0.4,4.9,26,47
+ORD10318,2026-06-16,20:16,North,Fast Food,6.4 km,3,622,Stormy,Medium,Bike,2.9,4.0,12,44
+ORD11293,2026-03-09,19:19,West,North Indian,-3.0,2,265,Clear,Jam,Bike,3.6,4.0,24,54
+ORD11145,10/01/2026,21:17,East,biryani,1.4,1,₹200,Clear,High,Scooter,7.6,4.6,23,27
+ORD10529,2026-06-18,12:48,South,Chinese,2.6,1,159,Foggy,Low,Bike,1.4,4.3,,37
+ORD10527,2026-09-27,20:55,East,Chinese,2.2,1,166,Clear,HIGH,Bike,7.3,4.4,21,35
+ORD10088,2026-02-18,15:19,South ,Fast Food,13.4,3,473.00,Rainy,High,Motorbike,0.9,3.8,8,68
+ORD10480,08 Apr 2026,20:28,South,South Indian,6.2,2,239.00,  Cloudy,High,Bike,4.4,3.5,14,44
+ORD10339,2026-04-18,20:58,North,North Indian,0.5,2,373,Clear,Jam,Bike,1.5,4.1,20,34
+ORD10807,2026-04-11,20:58,Central,Chinese,3.9,3,₹468,Cloudy,High,Bike,1.5,4.2,18,43
+ORD10658,06/01/2026,20:02,North,Fast Food,7.1,5,524,Clear,Medium,Bike,0.8,4.8,16,40
+ORD10149,2026-07-03,12:44,South,Cafe,3100 m,3,392,Stormy,Medium,Bike,4.2,4.3,,41
+ORD11258,13/02/2026,17:58,west,North Indian,3.7,4,945,Rainy,Low,bike,1.1,4.2,25,43
+ORD11437,26 Jun 2026,21:29,  East,Cafe,5.7,2,₹330,,Low,Bike,3.8,4.4,9,28
+ORD10029,2026-01-04,21:18,West,Cafe,4.4,4,846,  Stormy,High,Scooter,0.7,4.5,17,49
+ORD10247,21/03/2026,17:33,South,Cafe,1.4 km,3,₹765,Clear,NA,Scooter,0.0,3.6,8,20
+ORD10366,25/03/2026,15:44,South,Cafe,250,3,677,Clear,low,Bike,1.5,4.4,14,34
+ORD11339,2026-07-09,13:11,West,Biryani,1.1,2,475,Cloudy,High,Scooter,6.2,4.7,21,-15
+ORD10873,2026-07-19,13:33,South,Chinese,5.7 km,1,₹99,Clear,HIGH,Scooter,5.0,3.4,18,48
+ORD11169,24/01/2026,19:29,East,Biryani,3.6,1,118,Cloudy,Medium,Bike,0.6,4.1,23,42
+ORD10199,14 Jun 2026,19:03,West,  Fast Food,1.1,3,681,Clear,Low,Electric Scooter,5.5,4.5,14,13
+ORD11114,30/08/2026,12:36,West,North Indian,2.7,2,338,  Rainy,High,Scooter,3.8,4.3,22,49
+ORD10745,2026-03-25,16:53,West,Biryani,3.3,2,475,,Med,Scooter,1.3,4.7,29,42
+ORD11024,23/06/2026,14:12,central,Biryani,5.9 km,1,200,Clear,High,Bike,6.7,4.2,,47
+ORD10405,2026-06-22,13:06,East,Cafe,9.5,1,187,Clear,Low,Electric Scooter,6.4,4.4,11,37
+ORD11042,2026-08-23,19:13,Central,Chinese,5.2,3,835,FOGGY,High,Scooter,1.7,4.3,17,44
+ORD10484,06/05/2026,18:02,South,Chinese,3.7,3,₹805,Clouds,Medium,Bike,7.8,4.3,19,35
+ORD10159,2026-05-07,13:22,West,South Indian,1.0,3,510,Clear,High,Scooter,N/A,4.6,null,29
+ORD10316,01/07/2026,11:35,West,Cafe,6.9 km,2,535,Clear,LOW,Bike,5.3,3.6,15,36
+ORD10257,2026-02-09,19:50,South,Chinese,3.9,3,452,N/A,Jam,Scooter,3.3,4.1,17,45
+ORD10008,2026-04-09,19:54,East,North Indian,8.6,3,413,?,Med,Electric Scooter,,3.8,26,57
+ORD11234,2026-08-11,16:48,South,South Indian,6.1,2,420,Clear,Jam,Bike,2.2,4.1,23,54
+ORD10385,2026-08-07,16:39,South,Cafe,6.4,1,Rs. 202,Clear,Low,Scooter,6.5,4.9,5,21
+ORD10879,2026-09-10,21:57,Central,Fast Food,4.5,2,378,Clouds,Low,Bike,0.2,4.6,13,22
+ORD10178,16/01/2026,19:31,Central,South Indian,2.9,1,123,Rainy,Medium,Bike,4.4,4.1,15,39
+ORD10803,2026-03-10,19:11,Central,Chinese,9.2,2,469,Clear,High,  Bike,1.2,3.8,18,60 min
+ORD10315,02 Jul 2026,12:54,Central,South Indian,4100 m,3,588,Rainy,Jam,Scooter,5.3,4.3,15,46
+ORD10358,2026-05-13,12:33,EAST,  Cafe,3.3,3,₹314,  Clear,Medium,Bike,2.4,4.3,11,
+ORD10299,2026-01-23,12:40,North,Biryani,5.3,1,225,Clear,Medium,Electric Scooter,4.8,4.1,26,45
+ORD10456,2026-06-09,12:26,East,Biryani,18.0,2,426,Rainy,High,Bike,7.3,5.0,28,100
+ORD10544,21/06/2026,22:30,South,North Indian,5.2,2,341,Clear,Jam,Electric Scooter ,7.8,3.8,20,54
+ORD10663,01 Jan 2026,20:23,central,Cafe,3.8,2,269,Rainy,HIGH,,7.9,4.5,16,41
+ORD10597,26/06/2026,20:56,North,South Indian,6800 m,4,608,Stormy,Medium,scooter,6.3,4.6,16,47
+ORD10906,2026-03-14,21:37,North,Fast Food,6.0 km,5,790,Clear,Medium,  Scooter,1.7,4.6,15,32
+ORD11084,2026-09-08,19:43,East,North Indian,2900 m,2,327,Clear ,High,BIKE,6.7,4.0,23,35
+ORD10968,23/08/2026,17:59,West,North Indian,2.2,1,188,Clear,Medium,Motorbike,1.3,4.5,19,31 min
+ORD10528,2026-07-18,11:09,west,Chinese,3.0,2,415,CLEAR,Low,Bike,4.8,3.9,21,28
+ORD11302,2026-09-15,13:03,East,Cafe,17.9,3,583,Cloudy,Jam,bike,0.1,N/A,14,113
+ORD10160,2026-02-03,20:54,South,Fast Food,3.2 km,6,1428,Clear,High,Bike,6.0,4.4,17,26
+ORD11000,2026-04-02,14:54,South,BIRYANI,5.9,3,901,Cloudy,Medium,Bicycle,2.0,4.6,27,60
+ORD10361,01/02/2026,18:59,North,Cafe,4.7,4,591,Clear,Low,scooter,6.6,3.9,16,31
+ORD11371,16/02/2026,16:40,West,South Indian,3.6,3,Rs. 619,CLEAR,High,,5.9,4.4,18,33
+ORD10203,23/02/2026,17:44,Central,South Indian,3.6,1,168,  Clear,Medium,Scooter,7.4,4.4,21,26
+ORD10979,2026-09-08,16:02,Central,  Biryani,6.5,4,626,Clouds,Low,Scooter,5.8,3.7,32,57
+ORD10829,05/04/2026,19:27,North,  Chinese,2.2,2,439,Rainy,Medium,Scooter,4.6,null,17,30
+ORD10113,2026-06-19,16:56,North,Biryani,2.8,1,216,Clear,High,Bike ,5.4,4.0,22,34
+ORD10956,2026-04-18,13:46,South,Cafe,1.7,4,711,Clear,  Jam,Bike,0.8,4.6,12,20
+ORD10308,03/04/2026,20:56,East,Biryani,4.9,1,245,Cloudy,Low,Electric Scooter,5.5,4.1,28,37
+ORD11105,02/08/2026,13:12,Central ,North Indian,3.7,2,174,Clear,High,Bike,5.0,4.2,21,39
+ORD10423,2026-04-05,20:37,South,South Indian,2.5,6,1330,CLEAR,High,Bike,1.3,4.3,23,40
+ORD11122,2026-09-03,12:45,North,Cafe,1.8,5,986.00,Stormy,,Bike,3.8,4.7,16,41
+ORD11465,16/06/2026,21:40,central,Biryani,3.5,3,365,Cloudy,?,Electric Scooter,5.3,4.8,26,35
+ORD11230,2026-04-16,19:41,West,biryani,5.8,3,498,CLOUDY,Jam ,Bike,6.8,4.1,34,71
+ORD11209,2026-05-24,17:22,North,North Indian ,5.2,1,200,Rainy,Low,Electric Scooter,5.9,5.0,23,
+ORD10460,2026-01-04,11:39,South,Biryani,4.0 km,4,763,Rainy,Low,Bike,3.8,3.8,24,46
+ORD10590,2026-01-26,14:52,West,South Indian,5.0 km,1,144,Rainy,Low ,Scooter,4.5,4.7,14,32
+ORD11344,2026-07-27,17:53,West,South Indian,5.0,1,107,Foggy,Low,Scooter,6.2,4.3,12,31
+ORD10763,2026-04-18,17:44,Central,South Indian,0.8,2,463,Rainy,Medium,Bike,0.2,4.2,18,29
+ORD10875,2026-03-23,11:59,South,chinese,6.7,6,1130,Foggy,Low,Scooter,1.9,4.3,21,44
+ORD10986,2026-01-14,17:34,East ,Cafe,3.8,2,500,Foggy,High,Bike,5.7,4.3,9,34
+ORD10450,2026-04-24,17:43,West,Cafe,3.7 km,4,872,Clear,Medium ,Bike,7.5,4.4,20,29
+ORD10258,20/01/2026,20:12,EAST,Chinese,3.7,4,571,Clear ,High,Bike ,3.1,4.9,27,47
+ORD10680,2026-07-23,12:43,North,Biryani,3.8,2,252,Clear,High,Scooter,4.2,4.7,28,46
+ORD10693,2026-03-27,13:48,West,Chinese,3.3,2,343,,High ,Bike,7.2,NA,16,34
+ORD11435,29 Mar 2026,12:46,South,North Indian,3100 m,4,538,,High,bike,5.1,4.8,32,49
+ORD10081,2026-09-02,16:49,South,North Indian,9500 m,2,338,Clear,HIGH,Motorbike,1.2,4.5,20,63
+ORD11359,2026-02-09,11:47,South,Cafe,5.5,4,452,,Medium,Scooter,7.3,4.5,16,40
+ORD11045,02/07/2026,20:12,West,FastFood,5.6,2,372,Rainy,High,Bike,6.7,null,14,44
+ORD11043,15/03/2026,20:16,Central,Chineese,8.0,3,521,Rainy,High,Electric Scooter ,6.5,4.6,18,54
+ORD10834,2026-07-26,18:02,Central,Chinese,3.0,1,182,Clear,High,Bike,5.7,4.4,17,34
+ORD10216,2026-08-31,21:22,West,Cafe ,5.2,6,868,Cloudy,,Bike,7.1,4.9,17,46 min
+ORD11026,2026-04-27,22:38,North,North Indian,2.2 km,1,142,Cloudy,High,Scooter,5.4,4.4,24,36
+ORD10031,19 Sep 2026,20:55,Central,Cafe,8.8,1,240,Cloudy,JAM,Bike,5.9,4.1,10,61
+ORD10243,2026-03-15,16:39,South,Fast Food,5.8 km,4,795,RAINY,Medium,Scooter,7.9,4.2,15,37
+ORD11280,01/02/2026,12:24,West ,North Indian,3.6,2,367,Clouds,Medium,Bike,1.7,4.5,28,48
+ORD10642,08 May 2026,18:05,North,Biryani,6.7,5,865,Stormy,Low,E-Scooter,6.9,4.6,27,53
+ORD10697,2026-04-23,20:28,East,Biryani,8.6,1,190,Clear ,High,Electric Scooter,3.1,4.4,26,62
+ORD10210,2026-07-05,11:09,South,North Indian,2.8,6,753,Cloudy,Low,Scooter,2.6,4.2,25,41
+ORD11019,07/07/2026,13:07,East,Cafe,4.3,5,"1,268.00",Foggy,Jam,Bike,null,4.4,20,46
+ORD10771,2026-07-15,13:17,West,Biryani,9.1,6,850,Rainy,Low,Bike,1.3,4.2,32,59
+ORD10753,01 Jul 2026,21:58,Central,Chinese,2.7,4,802.00,Stormy,High,Bike,4.0,4.0,21,43
+ORD11354,2026-07-06,20:47,East,Biryani,4.9,3,611,Clear,Jam,Scooter,7.0,4.7,25,54
+ORD10436,2026-07-26,19:48,North,South Indian,3.8,1,₹211,Clear,LOW,Electric Scooter,5.5,4.8,11,25
+ORD11362,2026-01-26,19:31,North,Fast Food,2.9,3,587,Clear,Low,Bike,4.1,4.6,18,27
+ORD10879,2026-09-10,21:57,Central,Fast Food,4.5,2,378,Clouds,Low,Bike,0.2,4.6,13,22
+ORD11133,09 Jul 2026,16:21,West,Cafe ,1.6,1,182,Cloudy,Medium,Bicycle,1.4,4.9,17,28
+ORD11419,2026-07-15,19:08,North,North Indian,3.4,1,241,Clear,Jam,Bicycle,5.3,5.0,25,54
+ORD10689,17 Aug 2026,17:59,North,SOUTH INDIAN,2.6,2,359,Clouds,High,Bike,3.0,4.8,18,29
+ORD10552,2026-02-24,18:17,Central,North Indian,4.2,3,664,Cloudy,Low,Scooter,4.0,4.2,27,41
+ORD10545,2026-05-22,11:51,West,Biryani,1.1,2,310,Clear,Medium,Bike,1.8,3.8,24,N/A
+ORD11161,08/06/2026,15:18,East,Cafe,,4,633,Foggy,Medium,Scooter,3.8,4.8,13,42
+ORD10833,2026-04-30,20:35,WEST,Fast Food ,9.9,2,403,Cloudy,Medium,Bike,0.0,5.0,16,48
+ORD11088,24/09/2026,11:57,South,South Indian,11.2,2,396,Rainy,Low,Scooter,1.8,4.8,22,50
+ORD10928,11 May 2026,20:20,West,Fast Food,2.5,1,239,Clear,jam,Scooter,7.6,4.2,12,28
+ORD10715,22 Jul 2026,22:02,Central,Fast Food,5400 m,4,761,Clear,?,  Electric Scooter,6.9,4.0,10,21
+ORD10404,2026-04-04,12:49,Central,Fast Food,3.9,2,₹329,Rainy,Low,scooter,6.2,4.5,12,27
+ORD11367,2026-08-26,19:09,West,North Indian,2.2,3,708,Stormy,Low,Electric Scooter,0.0,4.0,31,59
+ORD10363,2026-01-29,18:25,West,Chinese,4.9,1,199,  Stormy,Low,Bike,1.8,3.9,23,53
+ORD10272,2026-03-19,16:17,West,Cafe,3.6,2,428,Cloudy,,Scooter ,7.7,4.3,8,22
+ORD10467,20/07/2026,11:15,North,Biryani,0.5,2,493,Clear,High,  Bicycle,,4.8,26,29
+ORD11389,11 Jun 2026,14:56,East,Cafe,6.6,2,301,  Rainy,High,Scooter,6.9,3.4,10,46
+ORD11140,08/06/2026,21:52,West,Biryani,5.6,5,825,Clear,Medium,Bicycle,7.4,4.3,31,58
+ORD11006,2026-09-24,13:05,West,north indian,5.7,3,720,Clear,High,Bike,6.8,4.6,24,42
+ORD10278,15/04/2026,16:39,East,North Indian,2.2,5,725,Cloudy,Medium,Electric Scooter,1.1,4.3,27,35
+ORD11387,2026-02-25,16:28,West,Biryani,NA,1,125,Foggy,high,Motorbike,1.5,4.6,24,69
+ORD11475,2026-06-25,19:13,East,South Indian,6.9,3,Rs. 610,clear,High,Electric Scooter,5.5,4.4,17,46
+ORD11165,2026-08-15,11:08,West,North Indian,4.5,6,Rs. 1438,N/A,Medium,Scooter,1.7,3.9,28,47
+ORD10442,27/01/2026,16:04,Central,Cafe,11.0,3,365,Clear,High,Bike,0.7,4.7,11,61
+ORD10723,2026-05-14,11:25,North,Chinese,1.7,3,540,Clear,Medium,Scooter,5.7,4.7,25,33
+ORD10787,2026-01-12,19:26,West,Biryani,2.7,1,130,Clear,,Bike,0.7,4.2,21,36
+ORD11193,2026-07-29,20:48,West,Biryani,1.9,4,431.00,Clear,High,Bike,5.1,4.1,31,46
+ORD10443,2026-03-06,20:22,North,North Indian,3.0,5,939,Cloudy,Medium,Bike,2.0,4.3,27,42
+ORD10300,21/07/2026,11:58,East,Cafe,4.8,1,173,Rainy,Medium,  Scooter,6.3,4.9,5,27
+ORD11009,2026-08-07,17:00,West,South Indian,2.9,3,648,Clear,Medium,Scooter,6.7,4.9,19,N/A
+ORD10376,2026-01-11,14:59,Central,North Indian,4.9 km,2,427,Clouds,Medium,Bike,0.3,4.5,25,51 min
+ORD11351,15 May 2026,13:42,North,South Indian,9.4,1,194,Clear,  High,Scooter,5.2,4.2,19,55
+ORD11159,2026-05-25,14:09,SOUTH,Fast Food,1.2,1,233,Clear,Low,Motorbike,5.2,4.9,14,17
+ORD11441,2026-02-01,20:16,Central,Fast Food,8800 m,1,204,Rainy,Medium,Bike,?,4.5,14,48
+ORD11049,2026-04-13,17:54,South,Cafe,11.6,2,341,Clear,Medium,Electric Scooter,1.9,4.3,12,55
+ORD11491,06 Aug 2026,13:09,Central,Chinese,4.1,4,593,Clear,Medium,Bike,0.9,4.3,22,41
+ORD10473,28/08/2026,15:50,South,North Indian,4.7,3,554,Clear,High,Bike,3.7,4.5,24,39
+ORD10948,2026-02-19,20:52,Central,Fast Food,3.6,3,335,Clear,High,Motorbike,5.4,4.7,10,28
+ORD10564,2026-07-07,21:36,NORTH,Fast Food,2.9,2,356,Clear,Jam,  Bike,2.1,4.8,12,
+ORD10872,06/08/2026,20:22,West,Chinese,6.3,2,341,Clear,High,Bike,1.4,4.6,20,50
+ORD11411,2026-02-18,12:26,  North,South Indian,4.4,3,646,Clear,Low,Scooter,5.4,4.1,22,35
+ORD10751,31/07/2026,20:56,EAST,  North Indian,10.3,1,251,Clear,Medium,scooter,7.7,4.2,28,62
+ORD10389,2026-06-19,20:24,East,  North Indian,5.1,2,523,Clear,jam,Bike,0.2,4.4,21,53
+ORD10023,2026-05-17,14:21,East,South Indian,2.1,5,"1,031.00",Cloudy,Low,Scooter,6.8,4.6,24,30
+ORD10884,17/08/2026,16:10,Central,Biryani,1.4 km,2,521,Rainy,,electric scooter,3.6,4.3,24,36
+ORD11263,2026-07-13,20:13,North ,North Indian,9.0,1,104,Rainy,Jam,Bike,4.3,4.2,27,85
+ORD10125,20 Mar 2026,12:12,North,Fast Food,2.8,1,184,Rainy,High,Scooter,5.0,4.4,12,32
+ORD10424,10/03/2026,14:49,west,Cafe,9.3,2,450,Clouds,Low,,7.7,4.3,15,38
+ORD10919,2026-05-25,12:12,South,Cafe ,1.7,3,489,CLEAR,High,Bike,3.8,4.7,13,26
+ORD10774,15 Jun 2026,18:43,Central,South Indian,11.8,5,₹778,FOGGY,Medium,bike,7.5,4.2,25,64
+ORD10881,04/08/2026,17:13,Central,FastFood,2.6,4,486,Clear,,Scooter,5.7,,16,30
+ORD11397,2026-07-27,20:22,West,FastFood,1.7,3,505,Clear,Medium,Scooter,0.3,?,21,32
+ORD10471,2026-07-11,13:49,West,South Indian,4.1,1,Rs. 168,N/A,Medium,Scooter,7.9,4.6,14,32
+ORD10722,2026-04-26,19:40,North,Cafe,5.8,2,453,rainy,High,Bike,1.6,4.3,10,44
+ORD11442,12/02/2026,17:13,  West,Cafe,5.5,4,611,CLEAR,Medium,Scooter,1.1,4.2,24,42
+ORD11203,25/01/2026,13:07,North,Biryani,3.9,4,516,Cloudy,Medium,Bike,1.3,4.7,32,52
+ORD10143,2026-07-06,18:24,South,North Indian,4.5,2,429,,Low,Bike,3.7,4.5,22,36
+ORD10051,2026-03-28,18:57,  Central,South Indian,7.3,1,144,Clear,Low,Bike,4.1,4.8,15,30
+ORD10864,2026-05-13,18:54,North,Chinese,3.8 km,2,₹335,Rainy,Low,Scooter,6.9,4.2,18,34
+ORD11451,21/01/2026,12:04,North,Biryani,4.0,1,213,Rainy,Medium,  Bike,0.1,4.8,25,61
+ORD11082,2026-05-24,18:43,North,Biryani,8200 m,1,101,Stormy,Low,Bike,6.5,5.0,,58
+ORD10624,2026-04-12,17:35,EAST,Chinese,4.5,1,172,Clear,LOW,  Scooter,4.4,4.5,20,31
+ORD11126,2026-08-22,19:16,South,Biryani,5.4,1,₹169,Foggy,,Scooter,0.7,4.7,23,39
+ORD10082,03/03/2026,16:00,Central,Cafe,3.8,4,702,clear,High,ELECTRIC SCOOTER,4.3,4.2,19,37
+ORD10704,2026-06-17,13:54,East,Cafe,1800 m,1,217,Clear,High,Scooter,0.0,4.9,8,13
+ORD10483,2026-08-19,12:47,West,North Indian,2.1,2,289,Cloudy,Med,Bike,7.8,4.2,21,26
+ORD10322,20 Feb 2026,22:01,  West,South Indian,null,6,"1,069.00",Rainy,Low,Bike,5.5,4.4,27,42
+ORD11298,2026-08-04,20:39,West,Fast Food,5800 m,4,841,Clear,Medium,Bike,0.2,3.8,9,28
+ORD10506,10/09/2026,16:07,North,North Indian,2.6,2,515,Clear,Medium,Scooter,6.1,4.9,20,37
+ORD11478,2026-01-23,14:39,Central,South Indian ,1.8,3,684,Clear,Low,Electric Scooter,3.9,4.9,21,23
+ORD10842,05/07/2026,14:09,West,North Indian,4.0,1,227,Clear,Low,Bike,5.7,3.7,20,32
+ORD10067,06/02/2026,21:51,West,South Indian,5.8,2,Rs. 331,,Jam,Scooter,4.1,5.0,17,55
+ORD11330,20/08/2026,14:10,South,Biryani,1.2,1,195,Clear,Medium,Scooter,6.5,4.4,23,26
+ORD10985,2026-05-29,21:19,West,Cafe,4.4,6,1008,Cloudy,High,Bike,5.6,5.0,16,39
+ORD11378,18/02/2026,16:46,East,Fast Food,6.8,3,Rs. 538,Clear,Medium,Scooter,0.7,3.9,10,33
+ORD10802,2026-09-02,19:57,Central,Biryani,3.3 km,1,193,Clear,High,Bike,1.7,4.8,26,45
+ORD10916,2026-04-04,14:19,East,Cafe,0.9,2,263,Rainy,Medium,Bike,2.1,4.5,13,25
+ORD10908,2026-05-22,20:39,East,Biryani ,5.2,1,228,  Cloudy,Low,Bike,2.2,4.4,26,46
+ORD10032,2026-05-22,19:58,East,Fast Food,2.1,5,488,CLEAR,Medium,  Bike,7.8,4.2,19,26
+ORD10796,2026-02-11,13:27,central,South Indian,4.3,2,417.00,Clear,Medium,Bike,0.4,4.6,22,47
+ORD10418,2026-05-01,12:31,SOUTH,Cafe ,3.4,4,1017,RAINY,HIGH,Scooter,2.3,4.4,18,51
+ORD10882,2026-03-25,12:47,North,Cafe,1.2,1,132,Rainy,Medium,Bike,2.0,4.7,5,15
+ORD10633,04 Jul 2026,17:26,South,Cafe,9.1,2,566,clear,Low,Bicycle,6.5,4.9,10,41 min
+ORD11206,2026-06-09,19:02,East,Biryani,1.5,2,332,Cloudy,Medium,Scooter,2.3,NA,30,43
+ORD11284,25/09/2026,12:43,West,Fast Food,6.3,2,₹307,Rainy,Jam,Bike,6.3,4.8,16,57
+ORD10065,2026-04-21,14:08,South,Chinese,2.4,1,181,Clear,High,Scooter,5.9,4.6,13,26
+ORD10140,2026-02-05,15:43,Central,North Indian,1.2,5,1191,Clear,HIGH,Motorbike,6.8,4.2,25,
+ORD11251,21 Jan 2026,13:26,East,North Indian,2.5,1,171,Stormy,High,Bike,,4.9,23,50
+ORD11245,2026-09-24,13:32,South,North Indian,1.5,2,408,Clear,High,Bike,0.3,4.1,23,30
+ORD10078,11/01/2026,20:20,north,Biryani ,4.1,1,169,Stormy,Medium,Bike,3.4,5.0,23,55
+ORD10492,2026-01-13,21:42,Central,Chinese,11.3,3,351,Cloudy,High,Bike,6.2,4.0,24,68 min
+ORD11289,2026-09-22,20:40,West,Fast Food,4.9 km,4,764,Clear,Low,Scooter,0.6,3.9,17,41
+ORD11178,2026-06-14,13:42,Central,Biryani,2900 m,4,900,Cloudy,Medium,Scooter,3.3,4.6,29,38
+ORD10533,30/07/2026,21:30,East,Cafe,11.8,1,256,Clear,Medium,Bike,1.8,?,10,49
+ORD10066,2026-01-30,20:45,North,North Indian,2.8,5,612,Clear,Jam,BIKE,3.3,4.6,26,47
+ORD11486,29/08/2026,20:54,Central,Cafe,4.2,3,₹490,Rainy,High,Bike,2.3,4.7,10,37
+ORD10976,22 Mar 2026,16:37,West,Biryani,4600 m,2,371,Clear,Medium,Bike,4.8,4.1,25,39
+ORD11306,2026-01-21,15:16,East,North Indian,2.0,2,347,Clear,High,Bike,3.5,null,26,38
+ORD10297,2026-02-15,17:04,South,FastFood,1.1,4,798,Cloudy,LOW,  Electric Scooter,1.4,5.0,15,25
+ORD10592,2026-02-26,19:30,West,Fast Food,5.5,5,860,Rainy ,Medium,Scooter,6.4,4.3,12,37
+ORD10420,2026-05-16,20:49,West,Biryani,3200 m,2,395,Clear,Med,Scooter,1.9,4.5,25,34
+ORD10768,2026-07-26,18:47,South,South Indian,6000 m,3,569,Clear ,,Scooter,5.4,4.9,20,39
+ORD10893,2026-09-18,19:07,Central ,Fast Food,2.5,2,382,Stormy,High,Scooter,6.1,,16,35
+ORD10439,2026-05-25,11:29,North,SOUTH INDIAN,2.6,2,539,Cloudy,Medium,Scooter,1.5,4.2,14,27
+ORD10262,2026-03-06,16:45,South,North Indian,2.9,2,371,clear,Medium,Scooter,0.5,4.5,23,38
+ORD11034,2026-03-13,20:31,West,Biryani,4.0,2,384,Rainny,Low,Bike,5.7,4.6,27,49
+ORD10725,2026-07-11,14:24,South,Fast Food,9.4,2,Rs. 429,Clear,Medium,Bike,7.4,4.1,11,41
+ORD11483,2026-09-06,21:16,South,FastFood,7.9,4,765,Clear,High,bike,5.8,4.8,13,42
+ORD10282,2026-06-18,11:12,West,Fast Food,N/A,1,147,Cloudy,Low,Bike,0.6,4.6,7,13
+ORD10627,2026-03-17,13:43,East,Cafe,2.8,1,209,Rainy,High,Scooter,4.7,NA,5,28
+ORD11322,01/07/2026,13:54,Central,Fast Food,1.6,1,157,Clear,High,Bike,3.9,4.6,,20
+ORD11091,2026-02-15,11:19,central,Chinese,7.8,1,187,CLEAR,High,scooter,0.3,4.5,17,55 min
+ORD11095,2026-04-17,14:31,Central,Cafe,11.7,1,143,Cloudy,Low,Bike,6.6,4.8,5,37
+ORD10189,2026-09-04,13:23,North,south indian,2200 m,1,120,Clear,High,Bike,3.2,3.8,14,28
+ORD11498,2026-02-14,20:50,  South,Chinese,2.0,1,177,Clear,Jam ,Bike,6.5,4.3,20,29
+ORD10252,2026-02-09,14:31,North,Cafe,1.7,3,509,Rainy,Medium,Electric Scooter,N/A,4.7,18,37
+ORD10584,24/03/2026,21:36,North,Fast Food,3.1,3,260,Clear,Traffic Jam,Bicycle ,2.9,4.8,,45
+ORD11073,05 Mar 2026,19:11,East,Fast Food,6.7 km,3,531,Rainy,Low,Electric Scooter,2.1,4.6,13,999
+ORD11408,2026-09-15,20:42,  North,Cafe,5.3,2,₹465,Clear,Jam,Bike,,3.8,,53
+ORD11254,2026-03-09,22:57,north,South Indian,3.6 km,4,₹799,Foggy,Jam,Bike,5.5,4.8,20,42
+ORD10515,06 Apr 2026,21:03,East,Cafe,7.0,3,454,Clear,High,Electric Scooter,2.9,4.7,12,43
+ORD11392,03/03/2026,14:07,East,Biryani,2.8,1,237,Cloudy,Medium ,Bike,1.3,4.4,22,33
+ORD11018,2026-05-19,11:06,South,Chinese,2.7,2,403,Cloudy,Medium,Motorbike,7.1,4.2,13,25
+ORD11471,2026-05-17,18:37,West,North Indian,5.3,2,292,Clouds,High,Scooter,N/A,5.0,19,43
+ORD10707,2026-09-24,21:36,West,CAFE,2500 m,2,406,Clear,High,Bike,2.8,4.7,9,21
+ORD10488,2026-09-20,12:06,Central,Chinese,4.8,5,642,Clear,  Medium,Scooter,5.0,4.9,27,41
+ORD10664,2026-07-19,17:16,North,Chinese,4.9,2,262,Rainy,High,Scooter,7.1,5.0,17,48
+ORD11237,2026-03-10,13:32,Central,Chineese,7.2,1,188,Clear,Jam,Scooter,0.9,4.8,21,59
+ORD11217,13/01/2026,12:53,South,Chinese,5.0,4,674,Clear,Jam,Scooter,6.2,4.1,23,54 min
+ORD10274,2026-08-28,14:40,South,Biryani,2.3,2,190,Clear,Medium,Bike,0.9,5.0,23,33
+ORD10686,01 Feb 2026,18:24,South,Fast Food,10.1,1,185,Rainy,High,Bike,1.2,3.9,10,56
+ORD11257,08/07/2026,21:33,West,South Indian,3.3,4,Rs. 740,Cloudy,Medium,Bike,2.6,4.7,20,34
+ORD11294,2026-04-09,14:29,South,Biryani,8.9 km,5,861,Clear,High,Bike,5.9,4.4,28,64
+ORD10964,21 Sep 2026,19:42,west,Chinese,3.0 km,1,274,Rainy,Medium,Electric Scooter,3.7,4.3,20,43
+ORD10878,2026-01-15,19:47,South,South Indian,2600 m,3,637,Clouds,High,Scooter,6.2,4.6,18,31
+ORD11087,2026-09-06,21:40,North,Cafe,4.1,3,464,NA,Jam,bike,7.5,4.2,16,42
+ORD11403,2026-09-20,18:17,North,Biryani,7.0,4,747,Foggy,Medium,Bike,6.4,4.4,31,63
+ORD10449,2026-05-06,20:28,Central,South Indian,6900 m,1,225,Rainy,Jam,Electric Scooter,3.6,4.3,15,64
+ORD10412,13/05/2026,20:31,South,North Indian,3.0,2,281,Rainy,High ,Motorbike,2.9,4.6,21,50
+ORD10459,04/07/2026,12:34,north,fast food,5.1,2,535,rainy,High,Electric Scooter,5.9,3.9,13,43
+ORD10377,2026-05-14,19:05,central,Biryani,2.9,1,158,Foggy,High,Bike,6.1,,22,40
+ORD11358,2026-09-23,16:31,North,Biryani,6.7,1,247,Rainy,Medium ,Scooter,4.2,4.7,25,54
+ORD10668,2026-06-22,22:31,North,Fast Food,3.6,1,99,Rainy,Low,Bike,5.5,4.8,8,32
+ORD11288,2026-01-06,21:50,  East,Fast Food,4.9,4,661,Clear,Jam,null,5.4,4.6,16,49
+ORD10150,2026-04-04,21:00,WEST,North Indian,3.4,2,336,  Clear,Medium,Bike,3.0,4.4,17,28
+ORD10998,2026-09-19,13:05,East,BIRYANI,5.7,2,349,Clear,High,,,4.2,33,49 min
+ORD11243,2026-05-16,20:35,West,Chinese,3.8,1,278,Clear ,Medium,Bicycle,3.2,4.5,16,27
+ORD10734,2026-01-16,13:59,  Central,Fast Food,6.7,3,598,Cloudy,Medium,Scooter ,0.1,,17,43
+ORD10219,09/03/2026,20:39,Central,Cafe,7.4,2,455,Foggy,Jam,Electric Scooter,6.8,4.0,17,63
+ORD10240,23/05/2026,21:27,North,North Indian,null,3,480,Foggy,High,Bike,1.1,4.8,27,58
+ORD11119,22/09/2026,20:05,East,South Indian,5.2,3,516,clear,High,Scooter,2.9,4.0,14,39
+ORD10868,06/07/2026,16:45,West,South Indian,1.1,3,369,Cloudy,Low,BIKE,,3.9,15,24
+ORD10726,2026-08-31,19:18,North,North Indian ,3.7,2,310,Rainy,Jam ,Bike,1.9,4.2,25,57
+ORD10193,2026-04-20,18:00,EAST,Chinese,5600 m,2,328.00,Rainy,High,Bike,3.1,4.3,19,49
+ORD10793,2026-08-18,13:40,South,FastFood,7.4,3,278,Clear,High,Scooter,2.5,4.8,13,50
+ORD10192,2026-06-01,17:42,East,Biryani,10.1,3,863,Clear,Low,  Bike,6.9,4.1,28,51
+ORD11003,03/03/2026,13:50,central,Chinese,3.3,2,334,Rainy,,Bike,3.9,3.9,16,
+ORD10230,2026-05-02,13:57,South,South Indian,2.8,3,456,Clear,Medium,scooter,2.8,4.7,19,34
+ORD11439,2026-09-01,13:05,West,South Indian,4200 m,3,₹533,Clear,High,Bike ,3.1,4.1,18,45
+ORD10963,2026-07-30,11:39,West,Biryani,4.5,5,1086,Cloudy,Medium,Electric Scooter,1.0,4.8,36,54
+ORD10645,2026-09-14,13:13,Central,Chinese,10.9,3,777,Clear,High,Bike,5.7,4.6,22,70
+ORD10360,2026-08-16,18:10,East,south indian,5.0,2,371,Clear,High,Bike,3.3,4.3,13,40
+ORD10003,2026-05-28,19:09,Central,Cafe,3.3,2,415,Clear,  Medium,bike,1.8,4.6,15,31
+ORD11489,2026-07-07,18:26,West,  South Indian,4.3,4,663,Clear,Medium,Bike,1.6,4.6,24,39
+ORD10017,2026-06-11,19:33,Central,Fast Food,4.5,6,1586,Foggy,,Bike,,4.5,23,50
+ORD10334,2026-04-29,13:34,Central,South Indian,6.5,1,₹205,Cloudy,Medium,SCOOTER,0.6,4.0,15,42
+ORD11252,2026-06-14,20:28,Central,Biryani,6.9,4,683,Cloudy,Medium,Electric Scooter,5.8,4.0,27,
+ORD10583,2026-08-02,14:48,Central,Cafe,7.2,2,371,Cloudy,Low,electric scooter,5.2,4.7,7,26
+ORD11476,2026-08-10,13:02,West,Fast Food,1.3,4,1013,Clear,Medium,Bike,1.6,4.3,15,20
+ORD11110,2026-08-11,13:18,South,Biryani ,9200 m,2,335,Rainy,High,Bicycle,0.1,3.9,20,83
+ORD10840,16/07/2026,14:34,West,Cafe,7.4,1,122,Cloudy,Low,Bike,3.0,4.0,9,29
+ORD10628,2026-02-21,12:08,West,Chinese ,3.2 km,5,1230,Clear,Medium,Bike,3.1,4.0,19,35 min
+ORD11445,2026-01-16,14:54,North,Biryani,10.4,4,962,RAINY,Medium,?,6.8,5.0,29,69
+ORD10324,2026-09-06,14:34,North,Biryani,3.5,4,773,Rainy,Low,Motorbike,0.6,NA,,48
+ORD10825,2026-09-14,18:33,West,North Indian,2.5,3,559,  Stormy,High,Bike,2.4,4.4,26,50
+ORD11273,2026-02-15,19:38,South,Biryani,7.3,4,"1,071.00",NA,Traffic Jam,Scooter,7.3,,34,76
+ORD10632,18/08/2026,18:22,South,Chinese,2.9,2,411,Clear,High,  Scooter,3.3,4.8,20,32
+ORD11074,2026-03-22,20:27,West,Cafe,5.4,2,309.00,,Medium,Bike,0.6,,11,38
+ORD10014,2026-01-06,19:46,East,South Indian,NA,2,₹249,Clear,Medium,Electric Scooter,1.2,4.3,22,40
+ORD10779,2026-04-01,20:07,East,Chinese,1.0 km,3,764,Cloudy,Medium,Bicycle,4.6,4.4,22,31
+ORD11075,2026-05-22,20:35,Central,Biryani,7.8 km,3,381,Clear,High,Scooter,1.7,4.3,27,59
+ORD10940,2026-08-09,14:58,SOUTH,Chinese,1.9,6,₹663,Stormy,medium,Electric Scooter,7.7,4.0,26,44
+ORD10856,03/08/2026,14:14,South,South Indian,16.7,2,271,Rainy,Medium,Bike,3.4,,13,77
+ORD10438,26/09/2026,11:25,Central,Chinese,N/A,1,214,Rainny,Low,Scooter,4.9,4.7,18,38
+ORD10120,2026-09-17,13:54,WEST,Cafe,3.3,1,197,Stormy,High,Electric Scooter,7.9,4.0,11,44
+ORD11095,2026-04-17,14:31,Central,Cafe,11.7,1,143,Cloudy,Low,Bike,6.6,4.8,5,37
+ORD11052,2026-07-10,16:07,West,Fast Food,2.6,3,442,Rainy,Medium,Bike,5.6,4.3,21,35
+ORD11207,22/04/2026,16:55,West,South Indian ,10.6 km,4,502,Rainy,Low ,Bike,2.6,4.5,17,47
+ORD11068,2026-08-06,20:12,  East,Chinese,14.1,3,432,Clear,High,Bike,6.0,4.5,17,74
+ORD10077,2026-03-04,17:45,West,  South Indian,9.4,2,370,Cloudy,Medium,Bike,6.5,4.8,15,44
+ORD10901,10/09/2026,21:07,North,Chineese,2.7,5,772,Clear,Jam,Scooter,N/A,4.6,20,30
+ORD10372,2026-01-25,12:28,South,North Indian,2.3,4,473,Clear,high,Bike,5.2,4.2,28,39
+ORD11115,2026-03-14,13:42,South,North Indian,7.5,2,₹370,Clear,Low,Electric Scooter,3.8,?,27,47 min
+ORD10606,2026-03-19,22:18,Central,South Indian,4.2,3,294,Cloudy,Medium,Scooter,6.4,3.9,19,34
+ORD10942,29/08/2026,12:10,East,North Indian,5.9,1,219,Clear,Medium,,2.7,4.4,24,480 min
+ORD10578,2026-09-23,20:12,Central,Fast Food,3.9,3,513,cloudy,,Electric Scooter,1.7,4.9,12,36
+ORD10820,23/09/2026,15:19,Central,Biryani,1.3,1,99,Clear,N/A,Bike,7.2,4.6,24,27
+ORD11134,2026-06-30,22:57,South,Cafe,12.0,2,314,Rainy,Low,,2.1,,14,54
+ORD11152,2026-02-17,21:08,West,CAFE,8.2,4,Rs. 653,CLEAR,High,Scooter,3.7,4.3,13,NA
+ORD11338,2026-01-23,14:04,West,Biryani,2.4 km,1,109,Cloudy,Low,  Bike,7.4,3.9,26,38
+ORD10887,2026-07-20,12:39,Central,North Indian,8900 m,2,Rs. 339,Foggy,Medium,Scooter,6.8,4.1,25,55
+ORD10969,2026-02-04,11:18,East,Cafe,0.7,1,221,Clear,Medium,Bike,0.5,4.8,9,25
+ORD10786,30 Aug 2026,20:36,South,North Indian,4.8,2,575,Clear,High,Bike,null,4.4,25,43
+ORD11189,19/07/2026,13:26,Central,Cafe,4.6,3,620,Cloudy,High,Electric Scooter,7.5,5.0,16,39
+ORD11246,2026-03-21,19:20,North,Biryani,7.0,1,99,Clear,Jam,Scooter,7.8,5.0,26,60
+ORD10302,16 May 2026,13:57,East,Biryani,3.7,4,535,CLOUDY,High ,Scooter,6.3,NA,27,41
+ORD10690,21 Jun 2026,11:35,East,North Indian,4.5,3,₹462,Rainy,High,Scooter,?,4.7,24,47
+ORD10813,2026-07-10,18:16,  North,Biryani,,3,582,Clear,Low,Bike,5.6,4.1,28,27
+ORD10237,01/04/2026,21:31,Central,North Indian,5.2,4,791.00,Clear,High,Scooter,6.4,4.8,25,45
+ORD11050,2026-03-14,18:19,North,Fast Food,2.3,2,433,Clear,Low,Bike ,3.5,5.0,14,15
+ORD10500,2026-04-23,14:30,Central,Biryani,6.6,2,360,Clear,High,Bike,4.7,4.3,26,55 min
+ORD11417,2026-09-10,20:52,South,North Indian,3.3,2,Rs. 227,Clear,  High,Bike,1.4,4.4,23,41
+ORD10795,2026-03-08,22:03,East,Fast Food,9.5,3,702,Rainny,Medium,,6.3,4.4,14,47
+ORD11183,23/08/2026,13:31,North,Chinese,12.1,3,554,Clear,Jam,Bike,7.3,4.8,21,86
+ORD10991,26/03/2026,13:40,South,Fast Food,12.6,6,887,Cloudy,Jam,Motorbike,,3.8,20,87
+ORD11062,2026-06-24,17:25,West,FastFood,5.8,4,581,Foggy,Medium,Electric Scooter,0.3,3.7,20,480
+ORD10935,2026-06-01,18:53,West,Biryani,6.6,2,372,Rainy,Low,Electric Scooter,4.6,4.0,26,54
+ORD10388,2026-09-04,12:40,Central,North Indian,5.1,6,Rs. 1026,Clear,,Bike,7.1,NA,28,48
+ORD10391,17/06/2026,13:10,East,Fast Food,10.0,2,302.00,Cloudy,Medium,Electric Scooter,2.5,4.8,8,46
+ORD10744,25 May 2026,18:46,East,CAFE,6.1 km,5,780,Clear,Medium,Scooter,7.6,4.1,8,31
+ORD10353,25/06/2026,12:18,South,North Indian,2.4,1,165,Clear,Low,Electric Scooter,5.6,3.9,18,23 min
+ORD10236,04/08/2026,20:42,East,Chinese,7.0,4,711,Clear,Jam,Bike,0.2,4.2,27,65
+ORD11321,2026-08-26,19:56,North,North Indian,3700 m,1,180,Clear,Jam,Scooter,7.5,4.2,22,43
+ORD10481,2026-01-19,19:23,South,Fast Food,4.5,2,306,,Jam,Motorbike,2.6,4.5,11,44
+ORD10568,2026-02-28,20:48,North,Chineese,6.2,3,₹728,Clear,Medium,Scooter,5.7,4.0,21,45
+ORD11305,22/02/2026,12:29,East,South Indian,1.9,5,936,Rainy,Jam,Electric Scooter,6.0,4.2,20,39
+ORD11443,2026-03-09,11:57,  Central,South Indian,4.8,4,777,Cloudy,Jam,,0.1,4.6,26,64
+ORD10926,2026-09-06,16:59,East,South Indian,2.9,2,460,Clear,Low,Electric Scooter,6.6,3.8,13,28
+ORD10121,2026-01-20,12:59,East,South Indian,250,4,703,Stormy,Jam,Bike,6.2,3.8,23,61
+ORD11335,2026-03-11,19:08,North,Fast Food,5.6,1,Rs. 108,Cloudy,Low,Scooter,0.4,4.0,10,37
+ORD11025,2026-07-11,20:40,West,North Indian,4.3,1,152,Clear,MEDIUM,Scooter,5.6,4.3,22,36
+ORD10927,2026-04-04,15:45,East,Chinese,3.2 km,4,702,Clear,Low,Bike,?,3.9,31,47
+ORD10516,2026-08-31,19:14,South,Cafe,3.8,3,360,Rainy,Medium,Bike,1.1,4.5,15,40
+ORD10224,2026-03-23,12:21,South,NORTH INDIAN,2.0,1,158,Clear,Jam,Bicycle,,4.7,26,43
+ORD11141,05/05/2026,13:01,North,Chinese,7.0,2,343,Clear,null,Electric Scooter,2.7,N/A,21,46
+ORD10614,2026-03-23,13:12,West,South Indian,2.1,2,389,Stormy,Jam,Bike,5.3,N/A,18,39
+ORD10844,2026-09-14,13:45,Central,south indian,3.4,3,484,Rainy,High,Bike,5.1,4.5,19,41
+ORD10053,2026-04-21,20:25,East,Biryani,4.0 km,2,225,Cloudy ,Medium,bike,7.4,4.0,23,40
+ORD11427,2026-01-11,20:24,East,Chinese,4.9,1,201,,HIGH,Bicycle,5.3,4.2,21,53 min
+ORD10486,2026-08-14,19:22,East,South Indian,3600 m,2,262,Clear,Med,Motorbike,7.2,4.0,19,30
+ORD11480,2026-01-25,20:27,Central,South Indian,2.7,1,201,Clear ,High,Bike,4.6,4.4,16,28
+ORD10819,2026-02-13,19:26,  South,Cafe,0.5,5,816,Clear,Medium,Bike,5.3,4.6,15,19
+ORD10156,2026-03-21,19:15,South,Fast Food,2000 m,1,194,Cloudy,High,Bike,1.3,4.1,16,33
+ORD10601,2026-08-07,11:24,North,North Indian,16.3,2,₹332,,Low,bike,6.6,4.5,23,66
+ORD11241,2026-02-28,12:37,East,North Indian,2.9,1,172,clear,HIGH,Bike,0.9,4.7,22,39
+ORD10249,06 May 2026,21:16,  West,Cafe,3.4,3,Rs. 611,Cloudy,High,Scooter,6.9,5.0,14,29
+ORD10762,2026-01-13,14:38,East,North Indian,7.6,4,786,  Clear,Medium,NA,1.2,3.9,26,51
+ORD11415,2026-09-15,13:40,EAST,Biryani,3.2,4,667,Clear,High,Bicycle,0.3,3.8,35,60
+ORD10543,2026-02-25,20:45,CENTRAL,Cafe,5.3,2,470,Cloudy,Jam,Motorbike,3.6,4.2,15,46
+ORD10794,2026-04-09,15:53,East ,Chinese,4500 m,3,355,Cloudy,Low,Bike,2.3,4.0,19,42
+ORD11125,2026-01-21,17:03,North,Fast Food,2.4,5,₹728,CLEAR,Medium,Bike,3.0,4.8,22,33
+ORD10629,17/05/2026,12:28,Central,South Indian,4.8,3,₹188,Rainy,Low,Bike,7.0,4.7,19,43
+ORD10151,2026-03-30,11:05,South,North Indian,4.7,5,878,Cloudy,Low,Scooter,6.1,4.6,28,44
+ORD10292,2026-09-17,17:19,West,Biryani,6.1,2,249,,,Bike,6.4,4.5,33,53
+ORD10382,2026-02-27,15:33,Central,Biryani,?,2,438,Clear,Medium,Bike,5.5,3.8,27,32
+ORD10687,02/07/2026,18:03,South,South Indian,8.0,1,121,Clear,Low,bicycle,2.2,4.2,16,47
+ORD10898,2026-09-21,12:02,north,Fast Food,2.3,2,324,Cloudy,Medium,Scooter,7.5,4.6,14,22
+ORD10855,2026-03-15,12:59,East,South Indian,5.5,2,Rs. 301,Rainy,High,Scooter,1.2,3.9,19,53
+ORD11072,02/06/2026,22:02,North,Biryani,9.9,4,805,,  Medium,bike,0.9,3.6,29,62
+ORD10190,02/02/2026,20:28,West,cafe,2.7,4,758.00,Cloudy,Medium,Scooter,1.9,4.1,15,30
+ORD11180,2026-09-16,21:31,North,Cafe,4.5,2,328,Clouds,High,Scooter,3.3,4.2,15,38
+ORD11310,2026-04-14,22:42,East,  Chinese,5.4 km,1,214,Clear,  Medium,Bike,1.1,4.7,18,40
+ORD10892,01/06/2026,15:38,south,Cafe,5.3,1,₹142,Rainy,Medium ,Electric Scooter,2.5,4.8,10,41
+ORD10378,2026-04-20,20:21,South,Cafe,3.0,2,₹295,Clear,Jam,Scooter,2.4,4.7,6,30
+ORD10616,2026-03-25,13:51,West,Fast Food,3.7,1,231,Cloudy,Medium,Bike,0.3,4.2,6,25
+ORD10155,2026-09-08,12:31,South,Cafe,8.5,5,1508,Cloudy,High,Bike,4.8,4.7,15,51
+ORD11324,08/02/2026,18:02,East,Chinese,4.8 km,1,219,Clear,High,Scooter,6.6,4.1,23,40
+ORD10634,2026-06-10,21:26,West,Fast Food,7.3,4,674,Cloudy,low,scooter,3.6,4.6,17,38
+ORD10323,2026-02-11,20:44,East,Cafe,5.4,6,912,CLEAR,Jam,Bike,5.3,4.4,21,49
+ORD11195,2026-01-04,12:53,South,Cafe,4.0,2,273,Clear,High,Scooter,8.0,4.2,15,32
+ORD10083,2026-05-28,13:44,South,Cafe,4.0,2,151,Clear,Medium,Scooter,1.0,4.6,11,31
+ORD10513,2026-01-26,13:13,west,South Indian,15.4,2,362.00,Cloudy,Jam,Scooter,2.3,5.0,,104
+ORD11179,2026-01-31,22:05,South,North Indian,3.7,0,103,Clouds,medium,Scooter,7.6,4.4,25,29
+ORD10930,10/06/2026,12:55,South,North Indian,2.6,3,532,Clear,High,Bike,0.2,4.0,26,43
+ORD11265,2026-05-24,18:19,South,Fast Food,4.0,4,829,Rainy,NA,Motorbike,3.2,4.2,13,31
+ORD10011,2026-04-30,18:56,East,  South Indian,5.0,3,457,Clear,High,Electric Scooter,1.1,NA,14,37
+ORD10832,2026-07-15,18:37,East,Cafe,5.5,2,390,  Cloudy,Med,Bike,0.6,4.5,11,36
+ORD10033,2026-08-24,12:34,South,Biryani,3.4,3,495,Foggy,Medium,Bike,3.2,5.0,34,52
+ORD10414,2026-06-15,18:16,North,South Indian,4.7,1,99,Rainy,Jam,Electric Scooter,0.2,4.4,15,0
+ORD10581,21 Feb 2026,20:40,North,Fast Food,5500 m,2,471,Clear,,Motorbike,7.8,4.4,11,28
+ORD11197,10/09/2026,13:25,Central,fast food,4.3,1,156,Rainy,High,Scooter,8.0,4.6,11,35
+ORD10679,2026-06-12,19:08,East,fast food,2.8 km,1,214,Rainy,jam,Electric Scooter,2.6,4.3,11,37
+ORD10615,2026-03-07,12:53,North,South Indian,2.5,1,205,Rainy,High,Scooter,5.5,4.5,11,31
+ORD11046,2026-08-15,19:33,West,Chinese,2.6,2,433.00,Rainy,High,Scooter,6.1,4.4,23,43
+ORD11015,2026-07-15,16:18,North,South Indian,5.0,1,171,Stormy,High,Bike,6.0,4.5,14,50
+ORD10090,24/05/2026,22:29,Central,South Indian,5.2,1,205,Clear,Low,Electric Scooter ,4.7,5.0,14,31
+ORD11316,19/04/2026,13:55,South,North Indian,4.0,1,₹190,Rainy,Jam,Electric Scooter,4.7,4.7,21,50 min
+ORD10602,19/05/2026,12:56,South,Cafe,2.1,5,1005,Rainy,  High,Scooter,1.3,4.6,14,34
+ORD10134,24/05/2026,17:51,North,North Indian,4.4,1,209,Clear,Medium,Bike,0.5,4.6,20,37
+ORD10556,11/03/2026,20:43,South,north indian,4.2,1,155,Clear,Medium,Bike,,NA,25,40
+ORD11032,2026-09-25,20:16,South,North Indian,6.7,4,816,Rainy,Medium,Scooter,3.6,4.2,31,61
+ORD11211,2026-05-22,16:49,North,FastFood,5.0,2,394,Cloudy,Jam ,Bike,7.6,4.9,15,42
+ORD10321,2026-09-19,13:40,Central,chinese,4.7,3,338,Cloudy,MEDIUM,Scooter,6.9,4.5,26,45
+ORD11367,2026-08-26,19:09,West,North Indian,2.2,3,708,Stormy,Low,Electric Scooter,0.0,4.0,31,59
+ORD11343,2026-05-09,11:34,North,FastFood,6.5 km,1,134,Cloudy,Low,Scooter,4.2,3.6,14,33
+ORD10635,2026-05-09,22:19,West,South Indian,0.8,3,535.00,Cloudy,,Bike,5.7,4.2,21,25
+ORD10553,12 Feb 2026,13:44,Central,Biryani,4.1,1,156,Clear ,N/A,Bike,5.5,4.3,29,50
+ORD11056,2026-08-28,15:46,North,North Indian,6.1,2,439.00,Clear,Medium,Bike,1.6,4.8,29,52
+ORD11204,17/05/2026,20:01,Central,South Indian,5.3,3,518,Clear,  Jam,Bike,?,4.6,18,55
+ORD10797,2026-01-15,18:16,West ,Biryani,2.8,1,189,Cloudy,Med,Bike,1.5,4.5,26,43
+ORD11290,2026-05-07,19:38,East,Chineese,3.8,1,219,  Clear,High,BIKE,1.4,4.3,,33
+ORD11356,2026-07-28,19:06,West,South Indian,5.4,4,750,Rainy,High,Motorbike,?,4.3,24,61
+ORD10175,2026-08-31,19:49,Central,Chinese,2.8,4,Rs. 384,Cloudy,High,Motorbike,1.1,4.8,28,-15
+ORD10767,15/06/2026,12:19,  Central,South Indian,6.3,3,Rs. 495,Cloudy,Medium,Scooter ,1.7,4.6,17,38
+ORD10246,25 Jan 2026,19:47,  South,North Indian,,2,265,Cloudy,NA,Scooter,3.5,3.7,22,37
+ORD11081,30/06/2026,22:51,Central,Cafe,7.3,4,893.00,Clear,HIGH,?,6.2,4.5,11,999
+ORD10358,2026-05-13,12:33,EAST,  Cafe,3.3,3,₹314,  Clear,Medium,Bike,2.4,4.3,11,
+ORD10146,2026-02-10,17:58,North,Fast Food,4.7,1,206,Foggy,Medium,Bicycle,2.1,4.4,8,32
+ORD10091,2026-08-05,21:37,Central,Biryani,3.8,2,496,Clear,High,Scooter,,,26,50
+ORD10683,16/07/2026,19:19,South,Fast Food,6.4,0,496,Foggy,Medium,Electric Scooter,4.0,4.1,15,39
+ORD10311,20/05/2026,19:09,North,Chinese,2.7,2,320,null,High,Bike ,6.1,4.6,19,29
+ORD10094,2026-08-26,15:52,Central,Chinese,4.7,4,336.00,Cloudy,Traffic Jam,Bicycle,6.8,4.0,19,57
+ORD11213,2026-08-08,21:41,North,Cafe,10.6,1,242,Clear,High,Bike,8.0,,15,55
+ORD10925,2026-01-07,20:00,West,  Cafe,3400 m,3,584,Cloudy,Medium,Bike,6.9,4.8,13,32
+ORD11309,2026-07-10,12:42,West,Chinese,4.9,2,344,Stormy,high,Motorbike,7.9,3.8,19,53
+ORD11036,28/05/2026,20:38,East,Chinese,1.9,3,Rs. 367,Cloudy,High,Bike,7.4,4.2,16,26
+ORD10244,2026-04-30,11:19,East,CHINESE,4.9,1,122,,Low,Scooter,6.1,4.3,,28
+ORD11112,11/07/2026,12:18,North,Cafe,0.5,4,651,  Rainy,High,Electric Scooter,1.9,4.1,16,26
+ORD10215,16/04/2026,20:16,North,Chinese,4.2,1,181,Clear,Jam,Scooter,4.9,4.4,21,45
+ORD10999,2026-01-31,12:24,east,Biryani,5.0,2,295,Clear,High,Scooter,5.1,4.5,23,39
+ORD10854,2026-04-12,14:47,South,South Indian,5.2,1,203,Rainy,Low,Bike ,0.3,4.2,12,39
+ORD10426,2026-04-15,19:45,Central,Fast Food,4.3,1,157,Rainy,High,Electric Scooter,7.8,4.3,12,37
+ORD11361,2026-08-13,21:53,North,Fast Food,2.2,2,517,Rainy,Jam,Scooter,6.2,4.8,7,27
+ORD11143,2026-07-08,12:13,Central,South Indian,13.2,4,732,Rainy,Jam,Bicycle,1.4,3.9,13,121
+ORD11144,2026-06-21,12:05,South,Chineese,2.4,-2,987,Clear,High,Bike,N/A,4.0,25,40
+ORD10227,28/02/2026,15:38,South,Chinese,5.9,5,Rs. 890,Foggy,,Scooter,7.4,4.2,NA,51
+ORD11262,2026-06-01,12:43,North,South Indian,3.6,4,578,Foggy,N/A,  Bike,4.2,3.7,20,43
+ORD10001,2026-01-25,16:46,  East,Biryani,7.2,6,"1,114.00",?,LOW,Bike,3.0,4.7,32,62
+ORD10402,2026-07-04,18:21,South,Chinese ,5.3,3,531,,High,Bike,1.4,4.0,23,49
+ORD11104,2026-09-27,18:01,Central,South Indian,10.6,1,₹141,Clear,Medium,bike,0.3,5.0,,47
+ORD10085,2026-03-10,18:44,West,Chinese,14.4,1,163,Cloudy,Med,Bike,3.3,4.4,13,57
+ORD10163,2026-08-31,19:00,Central,Biryani,4.0,2,453,Clear,High,Bike,4.8,4.6,19,34
+ORD10115,2026-02-26,18:12,West,Cafe,2.7,4,298,Clear,Low,Bike,3.8,3.9,15,23
+ORD10671,30/01/2026,12:16,South,Biryani,18.0,3,625,Clear,High,Bike,0.2,4.7,23,94
+ORD11181,05/05/2026,19:30,West,Fast Food,6.5,1,₹99,Clear,Medium,Bike,6.3,4.7,12,36
+ORD10890,12 Jan 2026,21:40,Central,Chinese,10.6,2,₹294,Stormy ,Medium,Motorbike,,4.7,23,70
+ORD10626,2026-07-23,21:44,East,Biryani,7.6,1,216,Clear,High,Bike,4.5,4.3,29,62 min
+ORD11257,08/07/2026,21:33,West,South Indian,3.3,4,Rs. 740,Cloudy,Medium,Bike,2.6,4.7,20,34
+ORD10953,2026-02-23,13:04,North,Cafe,2.9,3,753,Clear,medium,Bike,4.7,4.8,12,23
+ORD10808,2026-02-19,21:33,South,Cafe,4.4,4,643,Rainy,Medium,Scooter,1.0,4.1,19,39
+ORD10259,12/09/2026,14:12,East,North Indian,6.5,1,176,Clear,Low,Electric Scooter,7.1,4.6,18,36
+ORD10625,2026-09-08,20:52,South,Biryani,10.9,5,686,Rainy,Jam,Scooter,,4.4,30,93
+ORD10827,2026-09-11,17:24,North,Biryani,1.9,4,Rs. 569,Clear,Medium,Scooter,1.6,4.9,25,
+ORD10235,08/05/2026,12:35,North,Biryani,3.1,3,640,Clear,High,Bike,0.7,4.5,28,47
+ORD10136,07/08/2026,19:39,North,Chinese,2.0 km,2,522,Clear,Medium,Bike,2.8,NA,20,23
+ORD10617,2026-05-06,12:21,South,Fast Food,3.3,1,270,Clear,High,Bike,0.3,NA,8,23
+ORD10837,2026-03-07,19:47,North,Cafe,,1,159,Clear,MEDIUM,Scooter,null,4.3,7,18
+ORD10843,2026-01-01,21:36,North,BIRYANI,6.9,6,1273,Rainy,high,Bicycle,3.5,3.4,29,82
+ORD10960,15 May 2026,19:22,Central,Cafe,4.9 km,2,469,Clear,Low,NA,5.4,4.5,9,30
+ORD10593,06/08/2026,21:10,East,South Indian,1.9,6,1370,Rainy,Medium,Bike,3.4,4.2,21,37
+ORD10344,04 Feb 2026,17:56,West,Chinese,3.6,2,352,Clear,High,Scooter ,0.9,4.0,14,37
+ORD11279,2026-07-22,19:53,West,Biryani,2.8,1,237.00,Rainy,High,Bike,6.0,4.4,22,41
+ORD10294,2026-01-17,19:01,West,South Indian,5.3,3,656,Clear,High,Bike ,7.3,4.8,17,
+ORD10365,2026-02-09,17:05,West,North Indian,8.4,2,227,Clear,Low,bicycle,7.5,4.4,,51
+ORD10179,07/08/2026,19:22,South,Biryani,3.2,5,Rs. 695,Cloudy,High,SCOOTER,5.5,4.3,36,49
+ORD10660,2026-08-16,11:34,West,South Indian,1.1,2,336,Clear,Medium,Motorbike,4.6,?,15,22
+ORD10997,22/07/2026,12:00,South,South Indian,8.2,3,Rs. 479,Clouds,Low,Bike,6.3,4.5,21,41
+ORD10015,17 Mar 2026,20:18,South,Biryani,4.3,1,243.00,Clear,High,Bike,4.1,,21,38
+ORD11111,2026-03-28,14:56,South,Cafe,4.1,3,₹681,Clear,Low,BICYCLE,3.3,4.6,NA,33
+ORD10166,2026-03-29,12:10,East,Cafe,3.2,1,295,Rainy ,  Medium,Bike,0.5,4.1,5,26
+ORD11456,2026-08-15,17:04,West,Cafe,6.0,2,450,Clear,Medium,Bike,NA,4.5,17,42
+ORD10060,28 Jul 2026,15:53,North,Cafe,,1,244,Rainy ,High,Bike,3.8,3.7,11,42
+ORD10710,2026-02-15,12:55,Central,Biryani ,6000 m,4,478,Clear,Jam,Electric Scooter,7.2,3.9,28,64
+ORD10677,2026-04-28,12:31,Central,Biryani,900 m,1,161,Clear,High,Scooter,4.2,4.2,23,30
+ORD10781,2026-08-19,20:31,South,Biryani,3.8,3,₹733,stormy,Medium,Scooter,2.3,5.0,27,54
+ORD10425,2026-07-26,20:34,North,Biryani,8.3,1,₹158,Clear,Low,Bike,5.2,4.9,26,53 min
+ORD10293,2026-01-14,18:25,North,Chinese,3900 m,4,546,Rainy,Medium,Scooter,,4.4,25,49
+ORD11066,2026-06-28,19:30,Central,Cafe,6.3,2,330,Rainy,Medium,Scooter,4.6,4.4,?,40
+ORD11386,2026-04-03,12:35,North,NORTH INDIAN,7.1,1,277,Clear,Medium,Scooter,6.8,4.8,25,49
+ORD10330,2026-07-03,16:07,West,Biryani,4.6,3,448,Cloudy,High,Bike,0.7,4.5,29,56 min
+ORD10430,25/03/2026,13:29,NORTH,North Indian,4.0,1,187,Clear,Jam,Scooter,5.0,3.8,18,38
+ORD11013,2026-02-25,21:28,East,Fast Food,0.5,3,₹589,Cloudy,High,Electric Scooter,2.7,4.8,14,14
+ORD10080,2026-01-01,22:59,North,Chinese,9.9,6,₹1415,Clear,,Bike,5.4,4.0,27,NA
+ORD11053,01 Jul 2026,11:45,South,Cafe,3.2,4,872,Cloudy,High,Electric Scooter,3.7,5.0,19,32
+ORD10938,30/05/2026,20:08,East,Fast Food,2.8,3,584,Clear,High,Bike,7.2,4.1,16,26
+ORD10835,2026-01-16,20:40,South,South Indian,8500 m,2,369,Clear,High,Scooter,5.4,4.1,23,59
+ORD10750,2026-04-13,17:48,Central,North Indian,3.0,5,388,Rainy,High,,,5.0,22,40
+ORD10891,2026-04-19,14:38,East,FastFood,7.1,4,743,Rainy,NA,Bike,5.1,5.0,12,48
+ORD10255,09 May 2026,20:59,West,Biryani,5.3,2,354,Cloudy,Medium,Electric Scooter,0.0,4.3,22,41
+ORD11400,2026-01-19,13:17,East ,FAST FOOD,8.9,5,1126,Clear,medium,Scooter,7.5,4.3,13,41
+ORD10575,15/05/2026,13:01,Central,Biryani,,2,370,Foggy,High,Bike,7.5,4.1,21,34
+ORD11109,2026-03-17,12:32,North,Fast Food,2.2,4,931,Clouds,High,Bike,6.4,4.4,17,25 min
+ORD10137,2026-05-27,19:38,West,cafe,1.3,1,144.00,Cloudy,Medium,bike,1.8,3.9,12,21
+ORD11136,2026-06-25,19:58,East,South Indian,6.7,3,Rs. 590,Clear,High,Bike,4.8,4.8,null,46
+ORD11219,04/05/2026,20:56,South,North Indian,4.1 km,4,Rs. 681,Clear,High,Bike,2.5,,23,35
+ORD10853,2026-06-06,18:42,East,Fast Food,7.7,5,709,Clear,High,Bike,4.1,4.8,21,47
+ORD11203,25/01/2026,13:07,North,Biryani,3.9,4,516,Cloudy,Medium,Bike,1.3,4.7,32,52
+ORD10724,01/05/2026,20:43,West,Fast Food,2.8,3,551,Clear,Medium,Scooter,2.0,4.0,17,26
+ORD10860,2026-07-13,13:46,South,Chinese,4.9,4,652,Rainy,Medium,Electric Scooter ,5.7,3.9,18,42
+ORD10970,2026-06-12,12:31,North,Cafe,2.6,5,765,Clear,High,Bicycle,3.1,4.6,15,32
+ORD10497,2026-08-14,11:48,South,Fast Food,,6,1052,Rainy,Low,Bicycle,3.1,4.3,21,48
+ORD10951,2026-02-13,14:29,Central,North Indian,5.4,4,864,clear,high,Bike,2.4,4.0,26,52
+ORD10806,2026-07-31,12:15,West,Cafe,3.7,2,210,Rainy,High,Electric Scooter,5.4,5.0,8,30
+ORD10130,19/05/2026,13:27,East,NORTH INDIAN,1.2 km,2,332,Rainy,Low,Scooter,1.2,4.2,22,NA
+ORD10338,12 Jan 2026,15:38,west,Fast Food,2400 m,1,Rs. 137,Clear,Low,Scooter,2.5,5.0,15,28
+ORD11266,15/05/2026,21:56,North,FastFood,,2,276,Rainy ,Low,Scooter,5.2,4.4,16,33
+ORD10609,07/06/2026,12:21,South,SOUTH INDIAN,2.5,3,564,Rainy,  High,Motorbike,6.2,4.1,18,33
+ORD11149,2026-02-03,12:59,South,Biryani,1.7,5,1047,Rainy,Jam,Bike,2.1,4.7,31,53
+ORD10196,2026-04-28,21:39,West,Fast Food,2.0,5,Rs. 947,Cloudy,Jam,Bicycle,1.3,4.4,17,40
+ORD11167,2026-04-29,11:27,East,Chinese,3.2,2,455,RAINY,,Bike,6.7,4.6,19,51
+ORD10910,25/09/2026,13:08,Central,Biryani,4.5 km,1,160,Cloudy,High,E-Scooter,1.9,4.3,21,44
+ORD10585,02 Aug 2026,15:04,North,Fast Food,3.5,3,710,Clouds,Low,Scooter,2.0,4.5,12,30
+ORD10104,13/02/2026,13:26,west,Cafe,6.5,1,₹140,Cloudy,High,Bike,3.5,,7,43
+ORD11433,2026-01-25,18:12,Central,Fast Food,2.7,5,1170,Clear,Low,Bike,6.0,4.7,23,34
+ORD11447,13/05/2026,12:24,North,North Indian ,0.9 km,4,1113,Clear,High,BIKE,5.5,4.5,27,31
+ORD10720,2026-02-10,18:08,Central,North Indian,3.8,1,143,Clear,medium,Bike,5.3,3.7,21,40
+ORD10885,2026-09-04,12:44,North,North Indian,4.6,1,159,Cloudy,Jam,  Scooter,0.0,,22,49
+ORD10777,2026-07-10,13:27,East,Chinese,2.2,2,₹377,Clear,High,Bike,0.9,3.3,19,43
+ORD10850,18/04/2026,20:54,North,South Indian,9.6,5,₹766,Clear,Low,Bicycle,7.3,4.8,27,59
+ORD10895,2026-06-24,18:34,East,North Indian,5.1,5,934,Clear,Low,Bike,1.1,4.5,20,39
+ORD10228,2026-02-27,12:06,West,South Indian,7.7,3,514,Rainy,High,Bike,2.2,4.3,20,64
+ORD11458,2026-07-20,19:32,East,Biryani,4.2,2,258,CLEAR,Medium,Bike,7.6,3.9,19,34
+ORD10127,27/08/2026,14:45,  West,North Indian,2.5,2,309,Clear,Medium,Scooter,4.9,4.0,24,31
+ORD10406,2026-04-22,14:54,North,North Indian,3.8,5,825,Foggy,MEDIUM,Scooter,7.3,4.4,24,41
+ORD10776,2026-09-02,19:57,West,Chinese,4.1,5,1128,Clear,High,Electric Scooter,7.3,4.6,21,39
+ORD10822,27/06/2026,18:04,South,North Indian,5.2,1,204,Clear,Low,Bike,6.3,4.8,18,33
+ORD10712,2026-08-07,13:50,West,Fast Food,4.0,6,1046,Cloudy,Jam,Bike,4.6,4.2,18,41
+ORD11462,2026-02-09,20:29,South,North Indian,11.0,2,₹244,Clear,Medium,Electric Scooter,6.8,5.0,26,55
+ORD11061,2026-05-18,14:10,South,Cafe,2.2,4,977,Clear,LOW,Scooter,3.9,4.0,16,24
+ORD11164,2026-01-08,13:07,South ,Cafe,0.8,2,295,Rainy ,Jam,Electric Scooter,7.1,4.2,13,28 min
+ORD10304,06/06/2026,19:59,North,Fast Food,6.0,3,426,Clear,High,Scooter,4.3,4.1,9,38
+ORD10268,07/08/2026,22:45,West,Fast Food,8.6,2,345,Foggy,Jam,Bike,2.8,4.1,,66
+ORD10546,2026-07-01,12:49,South,Chinese,5.1,3,522,NA,High,Bike,3.7,3.5,22,N/A
+ORD10213,2026-08-19,12:58,West,Cafe,,4,975,Rainy,High,Bike,0.6,4.4,14,36
+ORD10897,24/02/2026,21:24,West,  North Indian,2.8,3,481,Clear,Medium,Scooter,1.9,4.2,19,?
+ORD11223,21/06/2026,14:40,North,Chinese,4.4 km,6,811,Clear,Jam,Bike,3.2,4.5,23,48
+ORD10917,2026-09-17,12:23,East,North Indian,3.6,2,339,Clear,NA,Electric Scooter,1.2,4.9,24,45
+ORD10676,2026-05-15,17:57,North,Biryani,1.0,1,277,Foggy,Medium,Scooter,4.8,4.5,23,31
+ORD10815,07 Sep 2026,12:35,Central,North Indian,2.5,2,₹407,Cloudy,High,Motorbike,6.9,4.3,23,40
+ORD11266,15/05/2026,21:56,North,FastFood,,2,276,Rainy ,Low,Scooter,5.2,4.4,16,33
+ORD10343,29/04/2026,13:25,West,South Indian ,3.5,1,165,Clear,Jam,Bike,5.9,4.3,16,33
+ORD10550,2026-06-09,16:50,North,Biryani,8.5,2,417,Clear ,Jam,Bike,2.2,4.4,26,78
+ORD11215,2026-05-17,13:21,Central,South Indian,2.3,4,402,Clear,High,Bike,6.7,4.9,21,29
+ORD10967,2026-01-16,21:33,North,South Indian,3.7,3,Rs. 370,Cloudy,High,Electric Scooter,7.4,3.6,22,38
+ORD11231,2026-04-02,17:45,  Central,North Indian,4.8,2,211,Foggy,Medium,Scooter,7.6,4.4,26,46
+ORD10296,2026-07-12,18:47,south,chinese,6.9,5,1130,Clear,Medium,Bike,7.4,4.7,30,51
+ORD10696,2026-09-10,18:54,WEST,South Indian,4.2,5,₹924,Rainy,low,Scooter,5.7,4.9,21,34
+ORD10074,28 Aug 2026,13:19,North,Cafe,1.2,3,547,clear,Medium,Bike,5.4,4.5,15,23
+ORD10606,2026-03-19,22:18,Central,South Indian,4.2,3,294,Cloudy,Medium,Scooter,6.4,3.9,19,34
+ORD10105,2026-09-06,12:25,West,Chineese,9.2,1,284.00,Clear,Jam,Bike,0.5,4.6,18,68
+ORD10646,2026-05-23,20:26,Central,South Indian,2.4,2,231,Clear,Jam ,Bike,4.5,3.7,16,26
+ORD11355,2026-01-26,15:09,North,Cafe,4.0 km,6,1001,Cloudy,High,Bike,4.0,4.5,20,41
+ORD11041,2026-05-02,18:20,West,  Cafe,6.6,5,737,Cloudy ,,Scooter,5.9,4.3,18,36
+ORD10440,2026-01-22,11:17,North,Biryani,4.7,2,404,?,Low,Scooter,,4.0,23,33 min
+ORD11020,2026-02-08,12:00,Central,Cafe,3.4,4,Rs. 1093,Clear,Medium,Electric Scooter,4.5,4.3,12,20
+ORD10092,2026-03-24,19:09,Central,South Indian,6.7,4,699,Rainy,Jam,Scooter,5.4,4.9,24,0
+ORD11113,2026-02-14,16:59,South,Chinese,3500 m,4,578,Clear,Jam,Bike,N/A,4.7,21,41
+ORD10559,2026-05-03,14:01,West,Cafe,6800 m,2,Rs. 466,Rainy,Medium,Scooter,,3.6,11,41
+ORD10909,21 Jul 2026,22:30,Central,Chinese ,3.5,2,329,Cloudy,Medium,scooter,0.3,5.0,22,42
+ORD10103,26/06/2026,21:51,North,South Indian,2.4,2,447,Clear,Jam,Scooter,1.5,4.9,18,31
+ORD10239,2026-02-03,14:18,East,Cafe,3.7,2,409,Clear,High,Bike,4.1,4.2,13,33
+ORD11320,2026-07-09,12:49,North,  South Indian,3.4,1,155,Cloudy,high,Bike,2.3,4.1,19,39
+ORD10943,24/08/2026,20:01,West,Biryani,5.6,5,908.00,Clear,High,Bike,3.6,4.6,28,61
+ORD11271,2026-03-18,11:18,south,Cafe,2.3,4,625,Rainy,Medium,Bicycle,7.0,?,11,24
+ORD10939,2026-05-24,13:20,North,Chinese,3.9,2,317,Clear,HIGH,electric scooter,1.8,4.7,21,42
+ORD11182,2026-09-10,19:06,Central,South Indian,3.2,2,396,Cloudy,Med,  Bike,3.7,4.5,23,38
+ORD10006,2026-09-26,13:51,Central,fast food,5.7,3,Rs. 482,Rainy,High,BIKE,6.5,4.2,14,44
+ORD11407,25/07/2026,14:06,South,Fast Food,9.2,1,224,Cloudy,Low ,Bike,4.4,4.4,13,35
+ORD10966,2026-07-24,12:45,Central,  South Indian,2.8,1,183,Clear,,Bicycle,3.9,3.7,12,0
+ORD10019,2026-09-26,20:44,Central,Fast Food,1.9,1,257,  Clear,Medium,Electric Scooter,,4.3,11,17
+ORD10122,10/09/2026,11:49,East,North Indian,2.1,2,302,Clear,High,Motorbike,3.2,4.7,22,28
+ORD10662,22/09/2026,19:22,South,Chinese,0.9 km,3,₹400,Clear,N/A,Motorbike,6.7,4.7,21,22
+ORD11308,2026-08-15,12:33,Central,North Indian,4.0,5,940,Cloudy,Medium,Scooter,7.3,4.2,32,49
+ORD10275,2026-02-25,21:00,North ,Fast Food,3.1,5,1062,Clear,Jam,Bike,7.9,4.0,20,37
+ORD10434,2026-02-05,14:41,Central,Fast Food,9.5,1,211,Clear,  Low,Scooter,5.8,4.5,10,26
+ORD10812,2026-03-27,14:23,Central,Fast Food,6.6,1,208,N/A,High,Electric Scooter,5.0,5.0,17,48
+ORD11301,20/05/2026,20:48,North,FAST FOOD,5.1,2,Rs. 415,Clear ,High,Electric Scooter,3.5,,11,42
+ORD11448,2026-06-02,20:51,East,Chinese,1.6 km,1,₹269,,Medium,Bicycle ,0.4,5.0,14,31
+ORD11463,2026-05-04,19:22,South,Fast Food,9.5,3,Rs. 492,Foggy,High,,2.4,4.0,13,57
+ORD10182,2026-07-02,15:36,East,  Fast Food,10.5,6,1113,Cloudy,Medium,Electric Scooter,4.4,3.8,,60
+ORD10185,2026-05-05,13:36,West,Chinese,1.2,4,344,null,MEDIUM,Bike,1.6,4.9,NA,43
+ORD10407,2026-08-22,21:47,South,Cafe,7.2 km,5,1226,Stormy,Low,  Bike,6.1,4.4,18,57
+ORD10866,09/07/2026,13:55,West,FAST FOOD,5.8,3,616,Stormy,High,Scooter,1.8,4.5,13,47
+ORD10521,2026-03-06,14:03,West,Chinese,1.6,2,352,Clear,Low,bicycle,NA,4.6,19,29
+ORD11004,2026-02-12,12:55,South,North Indian,6.4,4,516,Rainy,High,Electric Scooter,7.2,4.4,28,56
+ORD10381,2026-03-22,19:15,North,North Indian,9400 m,3,605,Clear,Medium,Scooter,0.7,4.7,26,60
+ORD10428,2026-07-19,16:13,East,South Indian,4.4,6,930,Clear,medium,Bike,2.1,4.4,20,40
+ORD10079,2026-06-20,12:04,East,Cafe,4.4,3,351,Rainny,Medium,Bike,4.4,4.4,16,40
+ORD11010,2026-07-03,20:54,East,Biryani,1.9,3,673.00,Clear,High,Bike,3.6,4.9,32,42
+ORD10410,2026-08-08,20:52,West,Cafe,6.6,3,516,Clear,Jam,Scooter,4.2,4.5,14,49
+ORD10608,2026-07-14,20:56,East,South Indian,2.2,1,185,,Medium,Scooter,,4.2,16,35 min
+ORD11380,2026-05-30,21:52,North,Fast Food,6.8,5,979,Cloudy,High,Bike,5.2,4.0,15,48
+ORD11003,03/03/2026,13:50,central,Chinese,3.3,2,334,Rainy,,Bike,3.9,3.9,16,
+ORD11413,2026-09-02,19:13,West,Cafe,4.1,2,290,Rainy,Jam,Scooter,null,4.7,9,39
+ORD11058,26/01/2026,20:25,East,Cafe,4.9,3,323,Clear,Medium,Electric Scooter,2.3,4.8,14,35 min
+ORD11092,24/09/2026,20:55,West,North Indian,4.5 km,2,278,Cloudy,Medium,E-Scooter,5.6,,22,45
+ORD11102,2026-04-29,22:18,South,Fast Food,2.1,1,253,Cloudy,Low,Scooter,5.0,3.9,13,23
+ORD11130,2026-03-02,19:03,East,North Indian,2.9,2,Rs. 290,Cloudy,High,Electric Scooter,0.6,4.0,23,45
+ORD11236,2026-02-13,19:37,West,South Indian,5.3,3,433,Cloudy,,Bike,1.3,3.6,15,44
+ORD11364,2026-06-09,11:00,West,South Indian,6.9,2,₹523,Rainy,Low,N/A,6.8,4.2,23,49
+ORD10959,11 Mar 2026,12:16,South,Cafe,6.9,5,722.00,Cloudy,JAM,Electric Scooter,5.7,4.3,13,49
+ORD10560,31 Jul 2026,18:39,North,Fast Food,3.0,2,452,Foggy,Medium,Bicycle,1.5,4.9,17,38
+ORD10847,2026-04-21,19:06,Central,north indian,5.1,4,₹980,Foggy,Medium,Bike,1.9,4.1,28,53
+ORD10691,05/09/2026,14:53,Central,Fast Food,1.4,4,680,Clear,NA,Electric Scooter ,0.3,5.0,17,22
+ORD11500,2026-08-14,13:27,Central,Cafe,2.5,1,178,Rainy,High,Electric Scooter,null,4.0,10,25 min
+ORD11446,19/08/2026,19:52,North,Biryani,4.6,4,Rs. 767,CLEAR,Low,Electric Scooter,6.3,4.7,31,48
+ORD10437,2026-03-17,19:53,West,Chinese,3.9,6,1214,Clear,High,Bike,7.9,4.5,30,51
+ORD10491,2026-02-14,16:47,East,Chinese,2.5,2,404,Clear,Traffic Jam,Bike,5.8,4.7,18,31 min
+ORD10960,15 May 2026,19:22,Central,Cafe,4.9 km,2,469,Clear,Low,NA,5.4,4.5,9,30
+ORD11424,2026-09-26,14:51,East,Biryani,,5,1188,Cloudy,Low,Bike,N/A,4.5,35,57
+ORD10070,2026-01-16,19:47,North,Cafe,5.4,5,674,cloudy,Low,Bicycle,2.2,4.1,,43
+ORD10809,2026-09-09,12:09,West,Biryani,4.4,3,463,Cloudy,High,Bike,1.9,4.4,30,
+ORD11185,2026-07-20,18:04,Central,Fast Food,6.0,3,383,Cloudy,Medium,Scooter,4.8,4.0,14,38
+ORD10012,2026-02-02,19:16,West,Cafe,4.6,5,Rs. 633,Clear,High,Bike,6.6,4.7,14,36
+ORD10145,2026-05-16,21:37,Central,Biryani,3.2,3,574,Clear,Traffic Jam,Bike,3.6,4.8,30,45 min
+ORD10918,2026-08-27,20:29,Central,Chinese,13.2,2,345,Clear,Jam,Electric Scooter,0.3,4.6,?,87 min
+ORD10640,2026-06-14,17:54,Central,CAFE,3.2,4,688,Clear,Low,Electric Scooter,3.2,?,17,24
+ORD10177,2026-09-09,18:53,Central,Chinese,6.5,2,326,Cloudy,Jam,Electric Scooter,2.2,4.3,21,56
+ORD10995,2026-03-07,12:07,South,Fast Food,7.7 km,2,₹224,Cloudy,Jam,Scooter,5.2,4.0,11,58
+ORD10441,04/09/2026,18:12,North,Fast Food,4.5,2,279,Clear,Medium,Electric Scooter,3.9,4.5,10,23
+ORD10522,2026-03-14,13:08,SOUTH,Chinese,999,5,1035,Clear,Medium,Bike,6.3,4.2,20,35
+ORD11146,15/09/2026,20:59,East,South Indian,2.1,2,201,Clear,,Scooter,2.5,5.0,13,21
+ORD11005,11/02/2026,19:56,East,Chinese,6.0,3,525,Clear,High,?,0.4,3.8,22,61
+ORD11256,2026-04-03,15:46,East,Biryani,1.0 km,3,₹545,Foggy,Medium,Bike,2.6,4.2,26,38
+ORD11235,05/09/2026,12:39,Central,Cafe,4.3,2,Rs. 360,Cloudy,Medium,Bike,6.3,4.6,11,24
+ORD10144,2026-08-17,19:31,North,Fast Food,4800 m,2,237.00,Rainy,Traffic Jam,Bike,4.8,4.4,14,49
+ORD10754,2026-05-19,17:43,South,Cafe,4.7,2,311,Rainy,Medium,Bike,1.1,3.8,7,33
+ORD10520,2026-06-21,13:25,North,Biryani,10.9,2,382,Cloudy,High,Bike,7.2,4.3,27,71
+ORD11323,24/06/2026,16:22,South,Chinese,4.9,2,473,Clear,Medium,Bike ,7.1,9.9,25,43
+ORD10823,2026-01-08,14:49,East,North Indian,0.9,3,394,Cloudy,LOW,Bike,3.9,,23,25
+ORD10429,15/01/2026,13:50,South,Fast Food,6.0,3,582,Rainy,High,BIKE,1.2,4.3,20,65
+ORD10613,2026-05-20,11:59,North,North Indian,7.4,3,720,Clear,Medium,Motorbike,7.6,4.9,27,44
+ORD11033,2026-03-07,12:54,North ,Chinese,2.1,3,298,Rainy,Jam,Scooter,7.4,4.5,,40
+ORD10157,28/07/2026,12:55,Central,Fast Food,1.2,2,283.00,CLEAR,High,bike,7.2,4.4,15,23
+ORD10540,2026-04-14,16:24,  Central,Cafe,2.6,3,641,Clear,Medium,Bike,1.1,4.1,17,27
+ORD11291,2026-07-11,13:55,West ,North Indian,6.8 km,1,156,  Clear,High,Scooter ,2.5,4.7,23,53
+ORD10462,2026-01-04,20:28,Central,Chinese,9.8,6,"1,278.00",Clear,Medium,BIKE,8.0,4.5,24,54
+ORD10577,21/02/2026,13:49,North,South Indian,6.5,4,459.00,  Clear,medium,Bike,2.7,3.9,25,49
+ORD11363,2026-08-22,19:33,East,North Indian,8.4,5,1070,CLOUDY,Low,Bike,0.6,5.0,26,53 min
+ORD10256,2026-03-10,19:13,South,north indian,1.4,3,514,Clear,Medium,Bike,7.7,4.7,24,32
+ORD10980,2026-04-15,13:45,South,Biryani,10000 m,2,Rs. 352,Clear,Medium,Scooter,,4.7,26,65
+ORD11186,01/09/2026,21:51,East,Cafe,6.9 km,5,1417,,High,Bike,1.2,4.9,15,48
+ORD11007,2026-07-26,14:00,Central,Cafe,250,1,208,Clear,Jam,Scooter,5.1,4.3,8,48
+ORD10561,2026-02-12,22:21,North,Fast Food,5900 m,5,1264,Rainy,,Electric Scooter,3.4,4.3,17,38
+ORD10209,05/02/2026,12:48,West,North Indian,5.1,4,925,,Medium,Scooter,1.2,4.3,25,49
+ORD10911,2026-01-25,19:15,East,FAST FOOD,5.5,1,168,  Rainy,High,Bike,6.4,4.7,11,44
+ORD11312,2026-01-17,19:49,West,Fast Food,6.4,3,624,Clear,Medium,Scooter,,5.0,15,40
+ORD10002,2026-05-28,13:26,North,Chinese,2.2,3,515,,Jam,ELECTRIC SCOOTER,6.2,4.3,22,37
+ORD11366,31/08/2026,22:55,West,North Indian,6.9,3,Rs. 694,Clear ,High,Scooter,5.0,4.6,27,56
+ORD10270,03 May 2026,19:39,West,Biryani,7.2,1,242,Clear,High,Bike,3.4,4.1,27,69
+ORD10266,2026-08-20,18:05,West,South Indian,4.3,2,372,Clear,High,Bike,7.9,3.9,23,38
+ORD10915,2026-05-19,13:10,West,Biryani,10.5,1,240,Cloudy,High ,Scooter,,4.1,31,78
+ORD10231,2026-02-02,18:58,East,  North Indian,6100 m,4,450,Clear,Medium,Motorbike,0.6,4.1,24,47
+ORD10594,10/03/2026,18:38,South ,Cafe,2.7,2,525,Cloudy,Low,Bike,1.4,4.4,9,27
+ORD11120,2026-04-13,12:43,East,Cafe,9.4,3,573,Rainy,Medium,Electric Scooter,7.6,4.7,15,48
+ORD11067,27 Jul 2026,12:37,West,South Indian,7.6,4,875,Rainy,Medium,Scooter,1.5,4.5,24,58
+ORD10865,15/05/2026,22:20,Central,CAFE,7.0,3,641,Clear,Low,Bike,4.1,4.4,18,37
+ORD11067,27 Jul 2026,12:37,West,South Indian,7.6,4,875,Rainy,Medium,Scooter,1.5,4.5,24,58
+ORD10874,25/05/2026,12:25,East,FastFood,5.9,4,709,Clear,High,Bike,3.4,4.2,23,47
+ORD11390,2026-04-27,13:26,North,Fast Food,3.1,4,625,Clear,Low,Bike,2.3,4.9,,23
+ORD10399,06 Mar 2026,13:25,Central,South Indian,700 m,3,550,Rainy,low,Scooter,3.1,4.5,20,33
+ORD10242,2026-08-25,12:30,WEST,Chinese,4.4,1,201,Clear,High,Scooter,0.5,5.0,20,36
+ORD10046,2026-03-13,11:40,West,South Indian,3.3,2,142,Clear,HIGH,Bike,4.7,4.3,16,31
+ORD10162,2026-03-25,12:12,East,Biryani,4.0,2,470,Rainy,High,Bike,2.4,4.2,22,47
+ORD10992,04/09/2026,14:22,East,South Indian,7.4,2,396,Clear,Medium,Bike,4.2,5.0,12,36
+ORD10728,2026-03-04,16:50,West,Biryani,2.6,5,₹857,Cloudy,Low,Bike,6.0,4.1,27,34
+ORD10630,2026-03-16,19:56,  North,Fast Food,0.5,3,569,Clear,Jam,Scooter,6.0,5.0,15,14
+ORD10289,2026-04-29,18:38,North,fast food,2.8,2,467.00,Clear,Medium ,Electric Scooter,4.3,4.2,15,25
+ORD11060,2026-03-01,19:53,South,Fast Food,2.3,3,672,Rainy,Traffic Jam,Bike,3.8,5.0,16,38
+ORD11097,2026-01-06,13:59,Central,Cafe,3.2,1,229.00,Clear,High,Bicycle,3.0,,10,30
+ORD10576,01/04/2026,15:43,Central,Chinese,0.9,5,₹531,  Clear,Medium ,Scooter,3.5,4.2,25,34
+ORD10851,05/04/2026,14:26,West,Fast Food,5.2,5,552,Clear,,Bike,5.0,4.4,18,33 min
+ORD11340,08/02/2026,22:15,South,South Indian,,3,561,Rainy,Medium,Bike,4.3,4.2,19,47
+ORD10912,2026-05-11,19:06,South,North Indian,13.9,4,858,Clear,jam,BIKE,5.7,4.0,26,91
+ORD11255,24/01/2026,12:43,East,Biryani,5.6,5,1063,Cloudy,High,Bike,2.7,4.1,31,56
+ORD11409,2026-09-01,14:57,North,Fast Food,2.4 km,4,1037,Rainy,Low,Electric Scooter,0.3,4.9,11,23
+ORD10933,10/09/2026,13:21,Central,Biryani,250,1,Rs. 237,Cloudy,Med,  Bike,0.8,4.1,25,39
+ORD11101,2026-07-02,12:57,South,Biryani,,3,508,Clear,  Low,Motorbike,7.6,4.5,,49 min
+ORD11208,01/08/2026,11:14,East,North Indian,3.4,1,Rs. 197,Rainy,Low,Scooter,2.9,4.3,19,37 min
+ORD10248,04/06/2026,19:48,WEST,Cafe,4.6,2,₹470,CLEAR,High,Scooter,4.5,5.0,13,34
+ORD10477,08 Jan 2026,11:23,South,North Indian,4.2,4,638,Rainy,High,Bike,7.8,4.3,22,44
+ORD10086,2026-02-12,13:23,North,Chinese,1.7,3,625.00,CLEAR,MEDIUM,Electric Scooter,5.2,4.6,20,33
+ORD10470,2026-05-21,13:34,South,Cafe,3.6,5,621,,Medium,Bike,5.6,4.6,17,37
+ORD10226,2026-06-18,13:56,Central,South Indian,2.5,1,252,Rainy ,Med,Bike,1.6,,13,28
+ORD10775,13/05/2026,13:27,North,South Indian,7.4,4,855,Stormy,Jam,scooter,,4.7,23,73
+ORD10332,02/04/2026,22:44,South,South Indian,5.1 km,4,785,Clear,low,Scooter,6.8,4.3,23,37
+ORD10234,2026-07-16,17:34,South,South Indian,9.2,2,194.00,Clear,Jam,Bike,2.0,4.6,13,62
+ORD10589,05/06/2026,20:27,Central,Fast Food,6.4,2,285,Foggy,medium,Bike,2.5,4.7,12,41
+ORD10476,2026-06-17,14:51,North,Chinese,4.2,3,₹410,Cloudy,Medium,Bike,,4.2,21,41
+ORD11285,2026-04-03,11:17,East,Biryani,2000 m,4,Rs. 646,Rainy,High,Electric Scooter,3.0,,31,44
+ORD10600,2026-05-27,18:39,North,biryani,,4,765,Cloudy,Medium,Bike,4.2,4.9,N/A,42
+ORD10422,2026-05-23,19:25,Central,Chinese,5.2,2,373,Clear,High,Bike,5.6,5.0,18,37
+ORD10183,08/09/2026,21:07,South,Fast Food,1100 m,1,176,Clear,Medium,Bike,3.6,4.6,13,20
+ORD10989,2026-08-28,20:10,North,North Indian,7.9,5,1210,Clear,?,Scooter ,7.8,4.4,24,58
+ORD11001,13/09/2026,20:38,East,Chinese,3.8,5,₹834,Rainy,Medium,Bike,7.3,4.0,24,46
+ORD11357,2026-09-06,20:08,East,North Indian,10.5,1,99.00,Rainy,High,Bicycle,6.3,4.3,24,89
+ORD10050,2026-01-17,20:33,East,Cafe,6.8,6,939,Rainy,JAM,Scooter,1.5,4.7,22,66
+ORD11453,2026-02-03,18:59,South,North Indian,3.7,0,433,Cloudy,Medium,Bike,0.2,4.8,29,46
+ORD11030,2026-07-20,16:03,West,Cafe,1.5,1,119,Clear,Low,Bike,7.4,3.9,12,12
+ORD10530,2026-09-24,14:48,Central,South Indian,3.8,2,384,Clear,,Bike,7.3,4.2,,32
+ORD11259,2026-03-13,11:21,North,Cafe,6.1,2,175.00,Clear,Jam,Bike,6.6,4.0,13,41
+ORD10487,24/03/2026,18:21,West,FastFood,3.5,3,774,clear,Medium,Bike,4.0,4.2,14,31 min
+ORD11076,2026-05-18,20:18,South,cafe,1.3,3,548,clear,High,Scooter,0.0,4.4,16,28
+ORD10498,2026-05-18,22:59,Central,South Indian,8400 m,3,794,Clear,Medium,E-Scooter,0.0,4.0,24,63 min
+ORD10107,24/05/2026,20:12,South,fast food,7.9 km,4,685,Clear,Medium,Bicycle,1.2,5.0,17,0
+ORD10444,2026-05-02,17:42,South,Biryani,1.7,1,160,Clear,Low,Scooter,0.2,4.3,21,34
+ORD10647,07/03/2026,21:57,Central,South Indian,5.8,2,411,Clear,High,Bike,5.9,4.6,20,45 min
+ORD11037,2026-09-24,19:39,West,Fast Food ,6.7,1,135,Stormy,Medium,Bike,2.0,4.3,8,999
+ORD10727,04/03/2026,20:17,East,North Indian,2.6,3,445.00,N/A,Medium,Scooter,3.8,4.6,31,41
+ORD10191,2026-02-14,15:56,North,Biryani,8.0,1,Rs. 234,Clear,null,Electric Scooter,5.5,4.6,25,null
+ORD10283,2026-05-08,22:59,East,South Indian,6.2,2,339,Clear,Medium,Bike,,4.0,13,42
+ORD10030,2026-05-03,20:08,Central,North Indian ,3.3,1,174,Clear,High,Scooter,1.9,3.6,20,42
+ORD10170,2026-09-20,13:15,East,Fast Food,6.5,4,713,  Foggy,Jam,Bike,4.4,4.5,20,66
+ORD11002,2026-06-11,20:44,East,cafe,2.8,3,820,  Rainy,Medium,Bike,4.4,4.4,11,29
+ORD11205,22/05/2026,20:50,East,Fast Food,2.5,2,356,Stormy,MEDIUM,Bike,5.9,4.0,12,34
+ORD10101,2026-03-17,15:21,North,Fast Food,2.0,2,299,Clouds,Low,Bike,1.6,5.0,15,24
+ORD10198,2026-06-06,15:56,East,Biryani,1.7,6,1546,Cloudy,  Medium,Bike,5.4,4.3,39,53
+ORD10496,2026-07-26,18:54,West,Cafe,13.8,2,465,Rainny,  Medium,E-Scooter,4.8,4.3,13,0
+ORD10648,21 Apr 2026,17:41,central,Chinese,3.1,2,439.00,Clear,Medium,Bike,5.7,4.8,14,29
+ORD10988,2026-03-29,13:55,WEST,biryani,2.3,5,1049,Cloudy,Med,Scooter,6.6,4.5,30,38
+ORD10045,2026-09-15,12:02,Central,Cafe,1.5,4,489,Rainy,Low,Bike,5.0,,15,30
+ORD10711,17 Sep 2026,17:00,South,Chinese,2.7,2,370,Clear,Jam,Scooter,0.0,4.3,16,34
+ORD10374,20 Jul 2026,20:10,West,Biryani,2.8,2,226,Clear ,Jam,Scooter,2.5,3.7,23,46
+ORD10679,2026-06-12,19:08,East,fast food,2.8 km,1,214,Rainy,jam,Electric Scooter,2.6,4.3,11,37
+ORD10567,2026-04-01,11:51,North,South Indian,3.9,2,437,,High,Bike,0.2,4.6,14,32
+ORD10848,23 Jun 2026,18:53,South,North Indian,250,-2,203.00,Clear,Low,Electric Scooter,5.3,4.3,22,42
+ORD10461,2026-01-19,18:19,East,Biryani,3.7,5,718,cloudy,Medium,Scooter,1.2,4.6,31,49
+ORD11438,12/09/2026,19:53,North,Chinese,5.5,4,₹683,?,Jam,Scooter,0.9,NA,23,59 min
+ORD11156,2026-08-31,14:44,Central,Fast Food,3.6,1,₹171,Cloudy,Low,Bike,5.0,4.3,10,20
+ORD10040,2026-01-04,13:05,central,Biryani,,3,518,Clear,High,Scooter,2.7,4.5,29,53
+ORD10435,2026-03-15,13:57,Central,North Indian,2.2,1,252,Cloudy,High,Scooter,6.2,4.7,24,25
+ORD10974,27/02/2026,13:31,East,north indian,6.0,3,543,Clear,,Bicycle,3.2,4.6,25,62
+ORD11240,2026-07-18,20:40,North,North Indian ,9.7 km,4,998,Clear,High,Scooter,7.6,4.5,24,60
+ORD11008,09/06/2026,13:49,  West,North Indian,1200 m,2,356,Clear,High,Bike,5.7,4.4,25,36
+ORD10457,2026-01-05,19:09,East,South Indian,2.2,2,310,Cloudy,Med,Scooter,6.0,3.7,null,26
+ORD10261,2026-01-17,13:44,Central,South Indian,250,1,288,Foggy,High,Bike,0.3,3.8,20,39
+ORD10036,2026-02-04,18:55,West,Chinese,2.5,4,839,,Low,Bike,2.7,4.3,25,36
+ORD10828,2026-02-21,20:18,Central,Cafe,3.1,4,780,Rainy,Medium,bike,0.9,4.6,15,39
+ORD10310,2026-01-23,19:09,South,North Indian,11.1,5,Rs. 1072,Cloudy,Medium,Bike,3.8,3.5,30,67
+ORD10277,2026-01-29,19:22,North,Cafe,4.1,4,665,Clear,Jam,Motorbike,3.2,4.3,14,42
+ORD10637,30/07/2026,18:31,South,CHINESE,1.4,4,831,Stormy,  Low,Bike,7.1,4.6,23,30
+ORD10655,2026-07-27,12:54,South,North Indian,8.0,4,589,Clear,High,Bike,2.0,5.0,30,68
+ORD10623,19 Apr 2026,21:09,North,North Indian,10.1,3,580,Clear,Jam,Electric Scooter,,4.6,23,77
+ORD10845,2026-08-23,14:59,West,Cafe,2.6,2,238,CLEAR,Medium,Bike,3.5,4.3,12,26
+ORD10394,11/03/2026,15:55,West,Fast Food,5.1,2,275,Clear,Low,Electric Scooter,1.2,4.6,13,24
+ORD10108,2026-02-21,20:52,North,Cafe,2.5,2,389,Clear,Medium,Bike,4.4,4.0,11,19
+ORD10350,2026-04-18,11:51,South,Chinese,9.4 km,4,602,Rainy,  Medium,Scooter,1.8,3.9,16,52
+ORD10525,2026-04-07,14:15,West,Chinese,2500 m,5,1021,Cloudy,Low,Scooter,5.9,4.0,21,32
+ORD10785,2026-05-01,18:35,Central,North Indian,3.7,1,215,CLEAR,Medium,Motorbike,3.5,4.9,19,30
+ORD10048,2026-05-14,17:54,South,fast food,10.3,1,194,Clear,Medium,Bike,3.4,3.8,12,44 min
+ORD10204,05/01/2026,13:01,Central,Fast Food,2.8,2,311,Clear,Medium,Bike,4.4,4.7,16,21
+ORD10022,2026-06-16,12:46,central,Chinese,4.7,2,338,,Medium,Bike,3.8,4.5,24,37
+ORD10403,2026-07-24,13:04,Central,Cafe,4.7,1,153,?,High,Bike,1.0,4.6,7,34
+ORD11108,24/05/2026,22:46,North,Chinese,3.5,1,164,Cloudy,Jam,Motorbike,2.7,4.3,17,40
+ORD11155,14/07/2026,19:48,South,North Indian,15.0,2,299,Cloudy,MEDIUM,Bike,2.1,5.0,22,72 min
+ORD11440,2026-03-18,21:51,West,Chinese,2.5,1,270,Cloudy,Medium,Bike,0.5,4.2,19,30
+ORD10990,2026-08-09,13:50,north,Cafe,4.2,2,₹368,Clear,Medium,bike,2.0,5.0,9,30
+ORD10742,2026-03-12,20:03,Central,Chinese,3.8,1,₹232,STORMY,High,Bike,3.6,4.6,16,45
+ORD11311,2026-01-06,21:57,North,Fast Food,13.7,1,203,Rainy,High,Bike,5.8,4.9,17,80
+ORD11148,2026-07-31,18:14,West,Chinese,1.7 km,2,435,Foggy ,Low,Electric Scooter,1.1,4.0,24,42
+ORD10034,2026-09-13,14:16,West,South Indian,5.2,2,284.00,Clear,MEDIUM,Bike,0.3,4.3,23,48
+ORD10788,2026-05-31,22:10,South,Cafe,3100 m,5,635,Clear,Low,Bike,5.7,4.3,16,24
+ORD10924,2026-03-22,12:49,North,South Indian,3.4,1,211,CLEAR,High,Motorbike,7.5,4.9,12,28
+ORD11044,2026-08-25,13:53,North,North Indian,9.4,5,988,Clear,Jam,Bike,3.4,4.4,27,85
+ORD11495,2026-01-07,20:50,Central,Chinese,2.8,4,857,Clear,High,Scooter,4.2,4.2,25,30
+ORD11244,2026-08-16,12:51,East,Chinese,5.3 km,2,138,Cloudy,Jam,Bike,0.4,4.6,18,48
+ORD10580,19/09/2026,19:53,South,  Chinese,5.3,2,353,Cloudy ,Low,Bike,7.4,,15,26
+ORD10482,2026-02-23,20:33,Central,North Indian,2.8,2,319,Cloudy,High,electric scooter,6.2,4.5,26,42
+ORD10932,2026-02-05,13:09,NORTH,Chinese,2.6 km,2,220.00,Stormy,Medium,Electric Scooter,3.8,4.4,15,38
+ORD10357,2026-06-01,20:53,north,North Indian,3.4,2,241,Stormy,Medium,Electric Scooter ,,4.9,26,54
+ORD11249,2026-05-13,13:23,South,fast food,10.2,1,118,Clear,Medium,Bike,3.7,4.3,10,42
+ORD10760,2026-04-18,15:21,North,Cafe,4.4,4,825,Rainy,High,Bike,4.0,3.8,17,45
+ORD10093,2026-01-29,18:55,Central,Fast Food,2.9,3,510,Rainy,High,Bike,3.7,4.4,15,32
+ORD11176,28 Mar 2026,20:37,North,Cafe,1.7,3,548,Clouds,Medium,Scooter,0.9,4.2,13,24
+ORD11416,2026-05-10,18:38,South,Cafe,7.4,4,944,Cloudy,Low,Bike,3.7,45,19,42
+ORD11342,11/09/2026,18:45,Central,Chinese,7.1,1,253,Clear,Medium,Bike,1.2,4.2,,?
+ORD11473,2026-02-14,14:10,North,Chinese,2.7,4,742,Clear,Medium,Scooter,3.9,4.5,20,
+ORD10804,2026-05-10,13:55,West,Fast Food,9.6,5,759.00,Clouds,Traffic Jam,Bike,6.4,4.4,20,76
+ORD10746,2026-01-20,21:31,East,Biryani,1.9,4,839,Rainy,,Motorbike,4.5,4.7,28,43
+ORD10280,2026-03-28,12:12,Central,Biryani,3.3,5,Rs. 1060,Rainny,Low,Scooter,7.9,4.5,35,51
+ORD10765,2026-01-07,14:17,East,North Indian,3.0,3,Rs. 463,Rainy,Low,Bike,6.0,4.2,24,46
+ORD10605,2026-09-14,13:44,East,Chinese,4900 m,5,632,clear,Medium,Electric Scooter,0.9,4.4,27,46
+ORD10220,13 Mar 2026,15:05,West,North Indian,3.0,1,142,Rainy,Medium,Scooter,2.7,4.5,25,47
+ORD11374,09 Jun 2026,17:40,Central,North Indian,1.0,4,869,Foggy,Jam,Bike,0.8,4.6,26,41
+ORD11399,20 Apr 2026,11:46,South,North Indian,7.3,0,532,Clear,Low,Bike,0.8,4.2,27,45
+ORD10401,2026-02-12,20:07,West,South Indian,4.9,1,147,Cloudy,MEDIUM,Electric Scooter,,4.0,13,24
+ORD10258,20/01/2026,20:12,EAST,Chinese,3.7,4,571,Clear ,High,Bike ,3.1,4.9,27,47
+ORD10945,06/09/2026,20:43,Central,Biryani,13.3 km,4,577,Clear,Medium,Bike,,4.3,29,76
+ORD11097,2026-01-06,13:59,Central,Cafe,3.2,1,229.00,Clear,High,Bicycle,3.0,,10,30
+ORD11220,2026-04-24,19:06,Central,Cafe,7.2,1,202,Rainy,High,Electric Scooter,8.0,3.8,14,48
+ORD10049,22 Sep 2026,21:17,South,North Indian,1.3,3,193,Cloudy,High,Bike,1.9,4.7,26,45 min
+ORD11162,2026-04-23,19:59,Central,Chinese,3.0,1,196,Clear,,Bike,6.0,4.1,21,31
+ORD10495,2026-07-24,19:47,West,Biryani,6.6,4,636,  Cloudy,High,Bike,0.0,4.2,29,62
+ORD10773,2026-08-01,11:48,South,Chinese,3.2,2,298,Clear,null,Electric Scooter,7.2,3.7,20,34
+ORD10551,03/02/2026,22:22,Central,Cafe,6.3,1,₹159,Cloudy,Medium,Bike,null,4.1,14,36 min
+ORD11487,2026-06-15,21:35,North,Biryani,4.5,2,235,Rainy,Medium,Bike,5.3,3.6,29,55
+ORD10202,24 Jul 2026,18:12,Central,North Indian,5.4,2,354,Clear,,Bike,6.1,,22,49
+ORD10313,12 Sep 2026,18:46,Central,Fast Food,4.2,2,311,Cloudy,Low,Scooter,3.0,3.9,14,26
+ORD10291,2026-03-26,12:54,Central,CAFE,10.5,2,495,Rainy,Jam,Bike,?,4.5,8,64
+ORD11214,2026-05-04,18:58,West,  Cafe,4.0,1,130,null,LOW,Bike,5.9,0,null,32
+ORD10764,2026-09-17,22:31,North,Fast Food,2.2,2,266,Rainy,Low,Motorbike,4.8,4.6,14,31
+ORD11137,01/05/2026,20:09,South,North Indian,2.5,2,249,Clear,High,BIKE,0.6,4.8,17,35
+ORD10950,2026-08-04,22:47,north,CHINESE,2.3,6,845.00,Clear,Jam,Bicycle,3.5,4.9,28,40
+ORD10184,2026-07-30,12:39,Central,North Indian ,2.4,2,416,Foggy,High,Scooter,3.7,4.4,22,39
+ORD11177,2026-03-30,12:01,Central,  Chinese,5.4,4,757,Clear,  High,Bike,4.0,4.2,21,41
+ORD11350,2026-09-05,18:22,East,North Indian,NA,4,807,Cloudy,Medium,Bike,3.5,4.9,29,52
+ORD11069,14/03/2026,13:27,Central,South Indian,13.4,2,197.00,Foggy,Low,Scooter,0.5,4.1,14,53
+ORD11469,2026-07-04,18:53,East,North Indian,5.6,5,899,Foggy,?,Bicycle,6.7,4.1,33,61
+ORD11031,2026-01-24,19:31,South,  Fast Food,5.0,6,Rs. 1316,Clear,medium,Bike,1.8,4.3,23,46
+ORD10251,2026-03-04,21:18,West,Chinese,4.5,2,235,cloudy,Jam,Bike,6.8,4.9,22,41
+ORD10824,24/02/2026,22:54,South,Cafe,7800 m,3,455,Clear,  Medium,BIKE,2.7,4.6,17,45
+ORD11100,23 Jul 2026,18:12,  Central,South Indian,1.3,3,533,Cloudy,Medium,Scooter,4.6,3.6,15,28
+ORD11034,2026-03-13,20:31,West,Biryani,4.0,2,384,Rainny,Low,Bike,5.7,4.6,27,49
+ORD10941,14/03/2026,11:11,Central,North Indian ,1600 m,2,Rs. 326,Cloudy,High ,Bicycle,7.1,4.8,25,40
+ORD10392,2026-08-08,14:31,East,Biryani ,4.3 km,3,325,CLEAR,Jam,SCOOTER,4.8,4.9,?,53
+ORD11457,04/09/2026,12:09,Central,Chinese,6.5,2,Rs. 627,Cloudy,,Bike,4.6,4.1,26,65
+ORD11093,2026-05-05,17:30,South,Biryani,4.7,3,537,Clear,Jam,SCOOTER,2.8,,30,57
+ORD11192,2026-03-19,13:09,South,Fast Food,2.6,4,839,Clear,High,Scooter,3.1,3.8,15,29
+ORD10905,2026-04-16,18:44,East,Chinese,12.6,3,575,Rainny,,Scooter,1.2,3.8,21,65
+ORD10731,2026-05-21,13:00,South,North Indian,1.7,2,314,Cloudy,Low,Bike,7.5,,22,24
+ORD10555,2026-04-27,22:15,West,North Indian,3.3,4,874,  Stormy,Medium,Bike,5.5,3.6,30,55
+ORD10367,2026-05-01,15:39,East ,Fast Food,2.1,4,680,NA,High,Scooter,4.9,4.2,20,31 min
+ORD10346,2026-04-06,20:20,North,Biryani,1.4 km,2,121,Clear,HIGH,Bike,5.5,4.1,22,30
+ORD10536,2026-05-28,20:19,South,Biryani,2.6,1,119,Clear,NA,,,4.2,28,44
+ORD11423,07/01/2026,17:33,West,Cafe,3.8,5,547,NA,Medium,,3.0,5.0,14,30
+ORD11210,2026-06-09,13:58,South,Chinese,1.5,4,712,Clear,High,Scooter,5.9,4.0,21,NA
+ORD11373,18/01/2026,20:55,Central,Chineese,2.8 km,4,867.00,Cloudy,Traffic Jam,Scooter,1.0,4.9,22,42
+ORD10920,2026-02-15,15:48,Central,Biryani,2.1 km,3,557,Rainy,High,Bike,3.4,4.8,30,48
+ORD10212,21 Feb 2026,13:03,East,Fast Food,2.6,3,452,Rainy,Medium,SCOOTER,4.5,3.9,14,30
+ORD10503,15/04/2026,18:28,East,  Biryani,3.7,2,242,Clear,Low,Bike,2.7,4.4,23,31
+ORD10538,2026-09-18,12:22,West,Biryani,1.4,2,335.00,Rainy ,Jam,NA,7.1,4.7,24,37
+ORD11221,17/01/2026,14:29,Central,South Indian,7.0,2,494,Cloudy,Medium,Scooter,0.0,4.6,19,45
+ORD10176,2026-04-14,13:30,Central,Fast Food,7600 m,2,338,Rainny,Medium,Scooter,7.7,4.5,16,46 min
